@@ -91,7 +91,10 @@ function renderTwitchText(text, emotesTag){
 function twitchOnce(){
   var nick = "justinfan" + Math.floor(Math.random()*90000 + 10000);
   var ws;
-  try { ws = new WebSocket("wss://irc-ws.chat.twitch.tv:443"); } catch(e){ return; }
+  try { ws = new WebSocket("wss://irc-ws.chat.twitch.tv:443"); }
+  catch(e){ setTimeout(twitchOnce, 8000); return; }
+  var joined = false;
+  var openTimer = setTimeout(function(){ try{ ws.close(); }catch(e){} }, 12000);
   ws.onopen = function(){
     ws.send("PASS oauth:" + nick + "\r\n");
     ws.send("NICK " + nick + "\r\n");
@@ -102,6 +105,7 @@ function twitchOnce(){
     String(ev.data).split("\r\n").forEach(function(line){
       if(!line) return;
       if(line.indexOf("PING") === 0){ ws.send("PONG :tmi.twitch.tv\r\n"); return; }
+      if(line.indexOf("RECONNECT") >= 0){ try{ ws.close(); }catch(e){} return; }
       var tags = {};
       var rest = line;
       if(rest.charAt(0) === "@"){
@@ -112,6 +116,7 @@ function twitchOnce(){
         });
         rest = rest.slice(sp+1);
       }
+      if(rest.indexOf(" JOIN ") >= 0 && !joined){ joined = true; clearTimeout(openTimer); }
       var mid = rest.indexOf(" PRIVMSG ");
       var nid = rest.indexOf(" USERNOTICE ");
       if(mid > 0){
@@ -126,22 +131,30 @@ function twitchOnce(){
       }
     });
   };
-  ws.onclose = function(){ setTimeout(twitchOnce, 8000); };
+  ws.onclose = function(){ clearTimeout(openTimer); setTimeout(twitchOnce, 8000); };
   ws.onerror = function(){ try{ ws.close(); }catch(e){} };
 }
 
-/* ---------- Kick (best effort via Centrifugo) ---------- */
+/* ---------- Kick (via Centrifugo, channel id from the public API) ---------- */
 function kickContent(c){
   return esc(String(c).replace(/\[emote:\d+:([^\]]+)\]/g, "$1"));
 }
 function kickOnce(){
+  var retried = false;
+  function retry(){ if(retried) return; retried = true; setTimeout(kickOnce, 10000); }
   fetch("https://kick.com/api/v1/channels/" + KICK_SLUG)
-    .then(function(r){ return r.json(); })
+    .then(function(r){ if(!r.ok) throw new Error("kick api " + r.status); return r.json(); })
     .then(function(j){
-      var roomId = j && j.chatroom && j.chatroom.id;
-      if(!roomId) return;
+      var roomId = j && (
+        (j.chatroom && j.chatroom.id) ||
+        (j.data && j.data.chatroom && j.data.chatroom.id) ||
+        null);
+      if(!roomId){ retry(); return; }
+      var channel = "chatrooms." + roomId + ".v2";
       var ws;
-      try { ws = new WebSocket("wss://ws.kick.com/connection/websocket"); } catch(e){ return; }
+      try { ws = new WebSocket("wss://ws.kick.com/connection/websocket"); }
+      catch(e){ retry(); return; }
+      var openTimer = setTimeout(function(){ try{ ws.close(); }catch(e){} }, 10000);
       ws.onopen = function(){
         ws.send(JSON.stringify({connect:{token:"",name:""}, id:1}));
       };
@@ -149,13 +162,16 @@ function kickOnce(){
         var m;
         try { m = JSON.parse(String(ev.data)); } catch(e){ return; }
         if(m.ping){ ws.send(JSON.stringify({pong:{}, id:m.id})); return; }
+        if(m.disconnect){ try{ ws.close(); }catch(e){} return; }
         if(m.connect){
-          ws.send(JSON.stringify({subscribe:{channel:"chatrooms." + roomId + ".v2"}, id:2}));
+          clearTimeout(openTimer);
+          ws.send(JSON.stringify({subscribe:{channel:channel}, id:2}));
           return;
         }
-        if(m.push && m.push.channel === "chatrooms." + roomId + ".v2"){
+        if(m.push && m.push.channel === channel){
           var data = m.push.data;
           if(typeof data === "string"){ try { data = JSON.parse(data); } catch(e){ return; } }
+          if(data && data.data && data.data.content && !data.content) data = data.data;
           if(data && data.content && data.sender){
             var u = data.sender.username || "kick-user";
             var col = (data.sender.identity && data.sender.identity.color) || "#53fc18";
@@ -163,10 +179,10 @@ function kickOnce(){
           }
         }
       };
-      ws.onclose = function(){ setTimeout(kickOnce, 10000); };
+      ws.onclose = function(){ clearTimeout(openTimer); retry(); };
       ws.onerror = function(){ try{ ws.close(); }catch(e){} };
     })
-    .catch(function(){ /* silent: Twitch feed + hint remain */ });
+    .catch(function(){ retry(); });
 }
 
 twitchOnce();

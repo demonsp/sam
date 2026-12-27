@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 
-# 1) OBS profile SAM-STREAMER (global hotkeys + sane output defaults)
+# 1) OPTIONAL OBS profile SAM-STREAMER (only ADDS a profile; your current profile/settings are NOT changed)
 $srcIni = Join-Path $root 'SAM-PROFILE\SAM-STREAMER\basic.ini'
 $dstDir = Join-Path $env:APPDATA 'obs-studio\basic\profiles\SAM-STREAMER'
 New-Item -ItemType Directory -Force -Path $dstDir | Out-Null
@@ -46,4 +46,7 @@ if (Test-Path $globalIni) {
 } else {
     Write-Host 'OBS global.ini not found yet - open OBS once, then run INSTALL-EVERYTHING.bat again to add the chat dock.'
 }
-Write-Host 'Done. In OBS choose Profile > SAM-STREAMER.'
+Write-Host 'Done.'
+Write-Host 'IMPORTANT: keep YOUR OWN OBS profile and stream settings.'
+Write-Host 'In OBS: Scene Collection > Import > SAM-READY-STREAM.json'
+Write-Host '(The SAM-STREAMER profile just added is optional - only for brand-new setups.)'
