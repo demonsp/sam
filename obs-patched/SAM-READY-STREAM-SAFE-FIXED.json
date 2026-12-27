@@ -1207,10 +1207,9 @@
             "settings": {
                 "device_id": "",
                 "audio_device_id": "",
-                "video_format": "",
+                "video_format": 0,
                 "color_space": "709",
                 "video_range": "partial",
-                "use_preset": false,
                 "color_range": "partial",
                 "res_type": 1,
                 "resolution": "1920x1080",
@@ -1261,10 +1260,9 @@
             "settings": {
                 "device_id": "",
                 "audio_device_id": "",
-                "video_format": "",
+                "video_format": 0,
                 "color_space": "709",
                 "video_range": "partial",
-                "use_preset": false,
                 "color_range": "partial",
                 "res_type": 1,
                 "resolution": "1920x1080",
@@ -1395,13 +1393,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1431,13 +1430,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1467,13 +1467,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1503,13 +1504,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1540,16 +1542,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/21-FOUR-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/21-FOUR-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1568,13 +1570,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1604,13 +1607,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1640,13 +1644,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1676,13 +1681,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1713,16 +1719,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1741,13 +1747,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1777,13 +1784,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1813,13 +1821,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1850,16 +1859,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/20-THREE-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/20-THREE-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1878,13 +1887,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1914,13 +1924,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1950,13 +1961,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -1987,16 +1999,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2015,13 +2027,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2051,13 +2064,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2088,16 +2102,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/19-TWO-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/19-TWO-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2116,13 +2130,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2152,13 +2167,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2189,16 +2205,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2218,16 +2234,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/03-ENDING.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/03-ENDING.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/03-ENDING.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/03-ENDING.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2247,16 +2263,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/00-TRANSITION.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/00-TRANSITION.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/00-TRANSITION.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/00-TRANSITION.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2337,16 +2353,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/06-BREAK-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/06-BREAK-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/06-BREAK-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/06-BREAK-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2427,16 +2443,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/05-STARTING-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/05-STARTING-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/05-STARTING-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/05-STARTING-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2455,13 +2471,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2492,16 +2509,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2691,13 +2708,14 @@
             "id": "window_capture",
             "versioned_id": "window_capture",
             "settings": {
-                "capture_mode": "window",
                 "window": "",
-                "window_name": "",
-                "window_priority": 0,
                 "client_area": true,
                 "cursor": false,
-                "method": 0
+                "method": 0,
+                "priority": 0,
+                "compatibility": false,
+                "force_sdr": false,
+                "capture_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2728,16 +2746,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -2928,16 +2946,16 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/04-BREAK-A.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/04-BREAK-A.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/04-BREAK-A.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/04-BREAK-A.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
                 "fps": 30,
                 "custom_fps": false,
-                "shutdown": false,
+                "shutdown": true,
                 "restart_when_active": true,
-                "reroute_audio": true
+                "reroute_audio": false
             },
             "hotkeys": {},
             "mixers": 31,
@@ -3019,10 +3037,9 @@
             "settings": {
                 "device_id": "",
                 "audio_device_id": "",
-                "video_format": "",
+                "video_format": 0,
                 "color_space": "709",
                 "video_range": "partial",
-                "use_preset": false,
                 "color_range": "partial",
                 "res_type": 1,
                 "resolution": "1920x1080",
@@ -3072,8 +3089,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 388,
                 "css": "",
@@ -3101,8 +3118,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 288,
                 "css": "",
@@ -3130,8 +3147,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -3159,8 +3176,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 680,
                 "height": 400,
                 "css": "",
@@ -3188,8 +3205,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -3217,8 +3234,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3246,8 +3263,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3275,8 +3292,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -7354,11 +7371,11 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/starting-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/starting-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
-                "close_when_inactive": false,
+                "close_when_inactive": true,
                 "speed_percent": 100,
                 "hw_decode": false
             },
@@ -7380,11 +7397,11 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/ending-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/ending-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
-                "close_when_inactive": false,
+                "close_when_inactive": true,
                 "speed_percent": 100,
                 "hw_decode": false
             },
@@ -7406,11 +7423,11 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
-                "close_when_inactive": false,
+                "close_when_inactive": true,
                 "speed_percent": 100,
                 "hw_decode": false
             },
@@ -7432,11 +7449,11 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
-                "close_when_inactive": false,
+                "close_when_inactive": true,
                 "speed_percent": 100,
                 "hw_decode": false
             },

@@ -1,3 +1,11 @@
+## v46 — سخت‌کردن تنظیمات سورس‌ها (بر اساس سورس رسمی OBS)
+
+- مرورگرهای OVERLAY ×۱۳ (هر دو کالکشن): `shutdown_on_invisible=true` + `reroute_audio=false`. رفتار رسمی OBS (`obs-browser-source.cpp`): آیتم مخفی → DestroyBrowser، دیده‌شدن → ساخت مجدد. قبلاً فقط چت این‌گونه بود.
+- دوربین‌ها (`win-dshow`): `video_format=0` (enum `Any` از libdshowcapture) و حذف `use_preset`. منطق رسمی (`win-dshow.cpp` FormatMatches): مقدار Any با همه‌ی قابلیت‌های سخت‌افزار جور است؛ خطا فقط وقتی هیچ قابلیتی جور نباشد و فرمت هم جور نباشد. قبلاً رشته‌ی قدیمی `use_preset` در نسخه‌های جدید نادیده گرفته می‌شد.
+- Game Capture ×۲۰: کلیدهای Legacy (`capture_mode`/`window_name`/`window_priority`) حذف و کلیدهای مدرن رسمی (`window-capture.c`) صریح گذاشته شدند: `window:""`, `priority:0` (Window Match Never), `method:0`, `client_area:true`, `cursor:false`, `compatibility:false`, `force_sdr:false`, `capture_audio:false`.
+- موزیک (`ffmpeg_source`): افزودن `close_when_inactive=true` (در کنار looping/restart_on_activate موجود).
+- `fix-paths.ps1`: ساخت Junction استاندارد `C:\Users\DemonSp\Desktop\sam\SAM-STREAM-V46` به پوشه‌ی Extract‌شده‌ی واقعی (try/catch؛ بازنویسی JSON مسیر اصلی است).
+
 # نسخه v45 — افکت‌های صدا/تصویر، بالانس حجم و سکوت پیش‌فرض میکروفون
 
 > نسخه ۹ · ۲۰۲۶-۱۲-۲۷ · مبنا: v44
