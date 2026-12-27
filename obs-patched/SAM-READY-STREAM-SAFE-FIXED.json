@@ -91,7 +91,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "02 · 🔵 CAMERAS",
@@ -124,7 +127,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 02",
@@ -157,7 +163,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "02 · ⚪ OVERLAY+MIC",
@@ -190,7 +199,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -262,7 +274,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "03 · 🔵 CAMERAS",
@@ -295,7 +310,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 03",
@@ -328,7 +346,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "03 · ⚪ OVERLAY+MIC",
@@ -361,7 +382,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -433,7 +457,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "04 · 🔵 CAMERAS",
@@ -466,7 +493,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 04",
@@ -499,7 +529,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "04 · ⚪ OVERLAY+MIC",
@@ -532,7 +565,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -604,7 +640,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "05 · 🔵 CAMERAS",
@@ -637,7 +676,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 05",
@@ -670,7 +712,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "05 · ⚪ OVERLAY+MIC",
@@ -703,7 +748,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -775,7 +823,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "06 · 🔵 CAMERAS",
@@ -808,7 +859,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 06",
@@ -841,7 +895,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "06 · ⚪ OVERLAY+MIC",
@@ -874,7 +931,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -946,7 +1006,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "07 · 🔵 CAMERAS",
@@ -979,7 +1042,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 07",
@@ -1012,7 +1078,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "07 · ⚪ OVERLAY+MIC",
@@ -1045,7 +1114,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -1117,7 +1189,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -1178,7 +1253,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -1542,8 +1620,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/21-FOUR-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/21-FOUR-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1719,8 +1797,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1859,8 +1937,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/20-THREE-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/20-THREE-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1999,8 +2077,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2102,8 +2180,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/19-TWO-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/19-TWO-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2205,8 +2283,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2234,8 +2312,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/03-ENDING.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/03-ENDING.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/03-ENDING.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/03-ENDING.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2263,8 +2341,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/00-TRANSITION.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/00-TRANSITION.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/00-TRANSITION.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/00-TRANSITION.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2325,7 +2403,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -2353,8 +2434,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/06-BREAK-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/06-BREAK-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/06-BREAK-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/06-BREAK-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2415,7 +2496,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -2443,8 +2527,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/05-STARTING-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/05-STARTING-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/05-STARTING-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/05-STARTING-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2509,8 +2593,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2571,7 +2655,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "12 · 🔵 CAMERAS",
@@ -2604,7 +2691,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 12",
@@ -2637,7 +2727,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "12 · ⚪ OVERLAY+MIC",
@@ -2670,7 +2763,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -2746,8 +2842,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2808,7 +2904,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "13 · 🔵 CAMERAS",
@@ -2841,7 +2940,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "💬 CHAT · 13",
@@ -2874,7 +2976,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
                     },
                     {
                         "name": "13 · ⚪ OVERLAY+MIC",
@@ -2907,7 +3012,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -2946,8 +3054,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/04-BREAK-A.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/01-MAIN-SCENES/04-BREAK-A.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/04-BREAK-A.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/01-MAIN-SCENES/04-BREAK-A.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -3008,7 +3116,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ]
             },
@@ -3089,8 +3200,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 388,
                 "css": "",
@@ -3118,8 +3229,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 288,
                 "css": "",
@@ -3147,8 +3258,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -3176,8 +3287,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 680,
                 "height": 400,
                 "css": "",
@@ -3205,8 +3316,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -3234,8 +3345,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3263,8 +3374,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3292,8 +3403,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3352,7 +3463,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 02 · Table 2",
@@ -3385,7 +3499,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 02 · Table 3",
@@ -3418,7 +3535,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 02 · Table 4",
@@ -3451,7 +3571,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 4
@@ -3504,7 +3627,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -3537,7 +3663,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -3570,7 +3699,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 109
@@ -3672,7 +3804,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 02 MAIN 4 TABLES 1 CAM",
@@ -3705,7 +3840,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 107
@@ -3758,7 +3896,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 03 · Table 2",
@@ -3791,7 +3932,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 03 · Table 3",
@@ -3824,7 +3968,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 03 · Table 4",
@@ -3857,7 +4004,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 4
@@ -3910,7 +4060,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -3943,7 +4096,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -3976,7 +4132,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2",
@@ -4009,7 +4168,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 1 · second",
@@ -4042,7 +4204,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · second",
@@ -4075,7 +4240,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 112
@@ -4237,7 +4405,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 03 MAIN 4 TABLES 2 CAMS",
@@ -4270,7 +4441,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 108
@@ -4323,7 +4497,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 04 · Table 2",
@@ -4356,7 +4533,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 04 · Table 3",
@@ -4389,7 +4569,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 3
@@ -4442,7 +4625,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -4475,7 +4661,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -4508,7 +4697,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 108
@@ -4610,7 +4802,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 04 MAIN 3 TABLES 1 CAM",
@@ -4643,7 +4838,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 106
@@ -4696,7 +4894,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 05 · Table 2",
@@ -4729,7 +4930,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 05 · Table 3",
@@ -4762,7 +4966,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 3
@@ -4815,7 +5022,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -4848,7 +5058,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -4881,7 +5094,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2",
@@ -4914,7 +5130,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 1 · second",
@@ -4947,7 +5166,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · second",
@@ -4980,7 +5202,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 111
@@ -5142,7 +5367,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 05 MAIN 3 TABLES 2 CAMS",
@@ -5175,7 +5403,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 107
@@ -5228,7 +5459,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 06 · Table 2",
@@ -5261,7 +5495,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 2
@@ -5314,7 +5551,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -5347,7 +5587,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -5380,7 +5623,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 107
@@ -5482,7 +5728,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 06 MAIN 2 TABLES 1 CAM",
@@ -5515,7 +5764,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 105
@@ -5568,7 +5820,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     },
                     {
                         "name": "GAME · 07 · Table 2",
@@ -5601,7 +5856,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 2
@@ -5654,7 +5912,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -5687,7 +5948,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -5720,7 +5984,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2",
@@ -5753,7 +6020,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 1 · second",
@@ -5786,7 +6056,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · second",
@@ -5819,7 +6092,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 110
@@ -5981,7 +6257,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 07 MAIN 2 TABLES 2 CAMS",
@@ -6014,7 +6293,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 106
@@ -6067,7 +6349,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 08 ENDING",
@@ -6100,7 +6385,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     },
                     {
                         "name": "MUSIC · ENDING",
@@ -6133,7 +6421,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
                     }
                 ],
                 "id_counter": 103
@@ -6186,7 +6477,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 09 TRANSITION",
@@ -6219,7 +6513,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     }
                 ],
                 "id_counter": 102
@@ -6272,7 +6569,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 11 BRB b",
@@ -6305,7 +6605,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     },
                     {
                         "name": "MUSIC · BREAK B",
@@ -6338,7 +6641,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
                     }
                 ],
                 "id_counter": 104
@@ -6391,7 +6697,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 01 STARTING B",
@@ -6424,7 +6733,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     },
                     {
                         "name": "MUSIC · STARTING",
@@ -6457,7 +6769,10 @@
                         "scale_filter": "disable",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
                     }
                 ],
                 "id_counter": 104
@@ -6510,7 +6825,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 1
@@ -6563,7 +6881,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -6596,7 +6917,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -6629,7 +6953,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 5
@@ -6731,7 +7058,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 12 MAIN 1 TABLE 1 CAM",
@@ -6764,7 +7094,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 3
@@ -6817,7 +7150,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80E11432"
+                        }
                     }
                 ],
                 "id_counter": 1
@@ -6870,7 +7206,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2 · main",
@@ -6903,7 +7242,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · main",
@@ -6936,7 +7278,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 2",
@@ -6969,7 +7314,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 1 · second",
@@ -7002,7 +7350,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     },
                     {
                         "name": "CAM 3 · second",
@@ -7035,7 +7386,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 8
@@ -7197,7 +7551,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 13 MAIN 1 TABLE 2 CAMS",
@@ -7230,7 +7587,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
                     }
                 ],
                 "id_counter": 4
@@ -7283,7 +7643,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
                     },
                     {
                         "name": "OVERLAY · 10 BRB a",
@@ -7316,7 +7679,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
                     },
                     {
                         "name": "MUSIC · BREAK A",
@@ -7349,7 +7715,10 @@
                         "scale_filter": "lanczos",
                         "blend_method": "default",
                         "blend_type": "normal",
-                        "private_settings": {}
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
                     }
                 ],
                 "id_counter": 2
@@ -7371,7 +7740,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/starting-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/99-FULL-PACK/assets/music/starting-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7397,7 +7766,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/ending-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/99-FULL-PACK/assets/music/ending-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7423,7 +7792,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7449,7 +7818,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V46/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V47/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
