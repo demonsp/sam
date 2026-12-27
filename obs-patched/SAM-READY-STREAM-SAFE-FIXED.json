@@ -1226,7 +1226,31 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Color Correction",
+                    "id": "color_filter",
+                    "versioned_id": "color_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "brightness": 0.0,
+                        "contrast": 0.05,
+                        "saturation": 0.08,
+                        "gamma": 0.0,
+                        "hue_shift": 0.0
+                    }
+                },
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.1
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1256,7 +1280,31 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Color Correction",
+                    "id": "color_filter",
+                    "versioned_id": "color_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "brightness": 0.0,
+                        "contrast": 0.05,
+                        "saturation": 0.08,
+                        "gamma": 0.0,
+                        "hue_shift": 0.0
+                    }
+                },
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.1
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1285,11 +1333,60 @@
             "mixers": 31,
             "sync": 0,
             "flags": 0,
-            "volume": 1.0,
+            "volume": 0.9,
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Noise Suppression",
+                    "id": "noise_suppress_filter",
+                    "versioned_id": "noise_suppress_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "method": "rnnoise",
+                        "suppress_level": -30
+                    }
+                },
+                {
+                    "name": "Noise Gate",
+                    "id": "noise_gate_filter",
+                    "versioned_id": "noise_gate_filter",
+                    "enabled": true,
+                    "settings": {
+                        "open_threshold": -42.0,
+                        "close_threshold": -52.0,
+                        "attack_time": 25,
+                        "hold_time": 300,
+                        "release_time": 300
+                    }
+                },
+                {
+                    "name": "Compressor",
+                    "id": "compressor_filter",
+                    "versioned_id": "compressor_filter",
+                    "enabled": true,
+                    "settings": {
+                        "ratio": 3.0,
+                        "threshold": -16.0,
+                        "attack_time": 10,
+                        "release_time": 120,
+                        "output_gain": 0.0,
+                        "sidechain_source": "none"
+                    }
+                },
+                {
+                    "name": "Limiter",
+                    "id": "limiter_filter",
+                    "versioned_id": "limiter_filter",
+                    "enabled": true,
+                    "settings": {
+                        "threshold": -3.0,
+                        "release_time": 60
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1314,7 +1411,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1339,7 +1447,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1364,7 +1483,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1389,7 +1519,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1399,8 +1540,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/21-FOUR-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/21-FOUR-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1443,7 +1584,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1468,7 +1620,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1493,7 +1656,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1518,7 +1692,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1528,8 +1713,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1572,7 +1757,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1597,7 +1793,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1622,7 +1829,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1632,8 +1850,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/20-THREE-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/20-THREE-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1676,7 +1894,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1701,7 +1930,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1726,7 +1966,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1736,8 +1987,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1780,7 +2031,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1805,7 +2067,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1815,8 +2088,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/19-TWO-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/19-TWO-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1859,7 +2132,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1884,7 +2168,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -1894,8 +2189,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1923,8 +2218,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/03-ENDING.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/03-ENDING.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/03-ENDING.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/03-ENDING.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1952,8 +2247,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/00-TRANSITION.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/00-TRANSITION.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/00-TRANSITION.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/00-TRANSITION.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2042,8 +2337,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/06-BREAK-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/06-BREAK-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/06-BREAK-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/06-BREAK-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2132,8 +2427,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/05-STARTING-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/05-STARTING-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/05-STARTING-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/05-STARTING-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2176,7 +2471,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -2186,8 +2492,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2401,7 +2707,18 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.12
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -2411,8 +2728,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2611,8 +2928,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/04-BREAK-A.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/01-MAIN-SCENES/04-BREAK-A.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/04-BREAK-A.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/01-MAIN-SCENES/04-BREAK-A.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2721,7 +3038,31 @@
             "balance": 0.5,
             "enabled": true,
             "muted": false,
-            "monitoring_type": 0
+            "monitoring_type": 0,
+            "filters": [
+                {
+                    "name": "Color Correction",
+                    "id": "color_filter",
+                    "versioned_id": "color_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "brightness": 0.0,
+                        "contrast": 0.05,
+                        "saturation": 0.08,
+                        "gamma": 0.0,
+                        "hue_shift": 0.0
+                    }
+                },
+                {
+                    "name": "Sharpen",
+                    "id": "sharpness_filter",
+                    "versioned_id": "sharpness_filter_v2",
+                    "enabled": true,
+                    "settings": {
+                        "sharpness": 0.1
+                    }
+                }
+            ]
         },
         {
             "prev_ver": 503382018,
@@ -2731,8 +3072,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 388,
                 "css": "",
@@ -2760,8 +3101,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 288,
                 "css": "",
@@ -2789,8 +3130,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -2818,8 +3159,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 680,
                 "height": 400,
                 "css": "",
@@ -2847,8 +3188,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -2876,8 +3217,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -2905,8 +3246,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -2934,8 +3275,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -5681,7 +6022,7 @@
                     {
                         "name": "MIC",
                         "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
-                        "visible": true,
+                        "visible": false,
                         "locked": false,
                         "rot": 0.0,
                         "pos": {
@@ -5886,7 +6227,7 @@
                     {
                         "name": "MIC",
                         "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
-                        "visible": true,
+                        "visible": false,
                         "locked": false,
                         "rot": 0.0,
                         "pos": {
@@ -6005,7 +6346,7 @@
                     {
                         "name": "MIC",
                         "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
-                        "visible": true,
+                        "visible": false,
                         "locked": false,
                         "rot": 0.0,
                         "pos": {
@@ -6897,7 +7238,7 @@
                     {
                         "name": "MIC",
                         "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
-                        "visible": true,
+                        "visible": false,
                         "locked": false,
                         "rot": 0.0,
                         "pos": {
@@ -7013,7 +7354,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/99-FULL-PACK/assets/music/starting-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/starting-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7025,7 +7366,7 @@
             "mixers": 31,
             "sync": 0,
             "flags": 0,
-            "volume": 0.6,
+            "volume": 0.5,
             "balance": 0.5,
             "enabled": true,
             "muted": false,
@@ -7039,7 +7380,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/99-FULL-PACK/assets/music/ending-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/ending-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7051,7 +7392,7 @@
             "mixers": 31,
             "sync": 0,
             "flags": 0,
-            "volume": 0.6,
+            "volume": 0.5,
             "balance": 0.5,
             "enabled": true,
             "muted": false,
@@ -7065,7 +7406,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7077,7 +7418,7 @@
             "mixers": 31,
             "sync": 0,
             "flags": 0,
-            "volume": 0.6,
+            "volume": 0.5,
             "balance": 0.5,
             "enabled": true,
             "muted": false,
@@ -7091,7 +7432,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V44/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V45/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7103,7 +7444,7 @@
             "mixers": 31,
             "sync": 0,
             "flags": 0,
-            "volume": 0.6,
+            "volume": 0.5,
             "balance": 0.5,
             "enabled": true,
             "muted": false,
