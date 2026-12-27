@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SAM POKER — Live Chat</title>
+<style>
+  html,body{margin:0;padding:0;width:100%;height:100%;background:transparent;overflow:hidden}
+  #chat{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:6px 8px;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.35;color:#fff}
+  .msg{margin:1px 0;text-shadow:1px 0 0 #000,-1px 0 0 #000,0 1px 0 #000,0 -1px 0 #000,1px 1px 2px #000;word-wrap:break-word}
+  .u{font-weight:700}
+  .chip{font-size:10px;padding:1px 5px;border-radius:3px;margin-right:6px;font-weight:700;vertical-align:1px;text-shadow:none}
+  .tw{background:#9146FF;color:#fff}
+  .kick{background:#53fc18;color:#003300}
+  .sys{color:#ffb3b9;font-style:italic}
+  img.emote{height:1.45em;vertical-align:-0.38em;margin:0 1px}
+  #hint{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px}
+  #hint .box{background:rgba(10,0,2,.72);border:1px solid #ff3645;border-radius:10px;padding:14px 18px;max-width:86%}
+  #hint img{width:54px;height:54px}
+  #hint .t{font-weight:700;letter-spacing:.12em;color:#ffb3b9;font-size:13px}
+  #hint .s{font-size:11px;color:#ddd;line-height:1.5}
+</style>
+</head>
+<body>
+<div id="chat"></div>
+<div id="hint">
+  <div class="box">
+    <img src="../99-FULL-PACK/assets/logo.png" alt="">
+    <div class="t">SAM POKER • LIVE CHAT</div>
+    <div class="s">Connecting to Twitch &amp; Kick chat…<br>
+    برای چت ادغام‌شده کامل (Twitch + Kick + YouTube) آدرس allch.at را در تنظیمات این سورس وارد کنید.<br>
+    <span style="opacity:.75">Right-click source → Properties → URL: paste your allch.at overlay link</span></div>
+  </div>
+</div>
+<script>
+(function(){
+"use strict";
+var TWITCH_CHANNEL = "sampoker2026";
+var KICK_SLUG = "sampoker2026";
+var chatEl = document.getElementById("chat");
+var hintEl = document.getElementById("hint");
+var gotMsg = false;
+
+function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function fit(){
+  var h = window.innerHeight || 400;
+  chatEl.style.fontSize = (h < 320 ? 12 : (h > 620 ? 17 : 14)) + "px";
+}
+window.addEventListener("resize", fit); fit();
+
+function addMsg(platform, user, color, html, isSys){
+  if(!gotMsg){ gotMsg = true; hintEl.style.display = "none"; }
+  var d = document.createElement("div");
+  d.className = "msg" + (isSys ? " sys" : "");
+  var chip = platform ? '<span class="chip ' + platform + '">' + (platform === "tw" ? "TWITCH" : "KICK") + "</span>" : "";
+  if(isSys){
+    d.innerHTML = chip + html;
+  } else {
+    d.innerHTML = chip + '<span class="u" style="color:' + esc(color || "#fff") + '">' + esc(user) + "</span>: " + html;
+  }
+  chatEl.appendChild(d);
+  while(chatEl.children.length > 60) chatEl.removeChild(chatEl.firstChild);
+  chatEl.scrollTop = chatEl.scrollHeight;
+}
+
+/* ---------- Twitch (anonymous read-only IRC) ---------- */
+function renderTwitchText(text, emotesTag){
+  if(!emotesTag) return esc(text);
+  var ranges = [];
+  emotesTag.split("/").forEach(function(part){
+    var p = part.split(":");
+    if(p.length < 2) return;
+    var id = p[0];
+    p[1].split(",").forEach(function(r){
+      var ab = r.split("-");
+      if(ab.length === 2) ranges.push({s: parseInt(ab[0],10), e: parseInt(ab[1],10), id: id});
+    });
+  });
+  if(!ranges.length) return esc(text);
+  ranges.sort(function(a,b){ return a.s - b.s; });
+  var out = "", pos = 0;
+  ranges.forEach(function(r){
+    if(r.s < pos) return;
+    out += esc(text.slice(pos, r.s));
+    out += '<img class="emote" src="https://static-cdn.jtvnw.net/emoticons/v2/' + r.id + '/default/dark/1.0">';
+    pos = r.e + 1;
+  });
+  out += esc(text.slice(pos));
+  return out;
+}
+function twitchOnce(){
+  var nick = "justinfan" + Math.floor(Math.random()*90000 + 10000);
+  var ws;
+  try { ws = new WebSocket("wss://irc-ws.chat.twitch.tv:443"); }
+  catch(e){ setTimeout(twitchOnce, 8000); return; }
+  var joined = false;
+  var openTimer = setTimeout(function(){ try{ ws.close(); }catch(e){} }, 12000);
+  ws.onopen = function(){
+    ws.send("PASS oauth:" + nick + "\r\n");
+    ws.send("NICK " + nick + "\r\n");
+    ws.send("CAP REQ :twitch.tv/tags twitch.tv/commands\r\n");
+    ws.send("JOIN #" + TWITCH_CHANNEL + "\r\n");
+  };
+  ws.onmessage = function(ev){
+    String(ev.data).split("\r\n").forEach(function(line){
+      if(!line) return;
+      if(line.indexOf("PING") === 0){ ws.send("PONG :tmi.twitch.tv\r\n"); return; }
+      if(line.indexOf("RECONNECT") >= 0){ try{ ws.close(); }catch(e){} return; }
+      var tags = {};
+      var rest = line;
+      if(rest.charAt(0) === "@"){
+        var sp = rest.indexOf(" ");
+        rest.slice(1, sp).split(";").forEach(function(kv){
+          var eq = kv.indexOf("=");
+          if(eq > 0) tags[kv.slice(0,eq)] = kv.slice(eq+1);
+        });
+        rest = rest.slice(sp+1);
+      }
+      if(rest.indexOf(" JOIN ") >= 0 && !joined){ joined = true; clearTimeout(openTimer); }
+      var mid = rest.indexOf(" PRIVMSG ");
+      var nid = rest.indexOf(" USERNOTICE ");
+      if(mid > 0){
+        var txt = rest.slice(rest.indexOf(" :", mid) + 2);
+        var user = tags["display-name"] || (rest.split("!")[0].replace(/^:/,""));
+        addMsg("tw", user, tags.color || "#bfbfbf", renderTwitchText(txt, tags.emotes));
+      } else if(nid > 0){
+        var who = tags["msg-param-displayName"] || tags.login || "";
+        var mid2 = tags["msg-id"] || "";
+        if(who && (mid2 === "raid" || mid2.indexOf("sub") === 0 || mid2 === "giftpaidupgrade"))
+          addMsg("tw", "", "", esc(who + (mid2 === "raid" ? " raided the stream!" : " — thanks for the support!")), true);
+      }
+    });
+  };
+  ws.onclose = function(){ clearTimeout(openTimer); setTimeout(twitchOnce, 8000); };
+  ws.onerror = function(){ try{ ws.close(); }catch(e){} };
+}
+
+/* ---------- Kick (via Centrifugo, channel id from the public API) ---------- */
+function kickContent(c){
+  return esc(String(c).replace(/\[emote:\d+:([^\]]+)\]/g, "$1"));
+}
+function kickOnce(){
+  var retried = false;
+  function retry(){ if(retried) return; retried = true; setTimeout(kickOnce, 10000); }
+  fetch("https://kick.com/api/v1/channels/" + KICK_SLUG)
+    .then(function(r){ if(!r.ok) throw new Error("kick api " + r.status); return r.json(); })
+    .then(function(j){
+      var roomId = j && (
+        (j.chatroom && j.chatroom.id) ||
+        (j.data && j.data.chatroom && j.data.chatroom.id) ||
+        null);
+      if(!roomId){ retry(); return; }
+      var channel = "chatrooms." + roomId + ".v2";
+      var ws;
+      try { ws = new WebSocket("wss://ws.kick.com/connection/websocket"); }
+      catch(e){ retry(); return; }
+      var openTimer = setTimeout(function(){ try{ ws.close(); }catch(e){} }, 10000);
+      ws.onopen = function(){
+        ws.send(JSON.stringify({connect:{token:"",name:""}, id:1}));
+      };
+      ws.onmessage = function(ev){
+        var m;
+        try { m = JSON.parse(String(ev.data)); } catch(e){ return; }
+        if(m.ping){ ws.send(JSON.stringify({pong:{}, id:m.id})); return; }
+        if(m.disconnect){ try{ ws.close(); }catch(e){} return; }
+        if(m.connect){
+          clearTimeout(openTimer);
+          ws.send(JSON.stringify({subscribe:{channel:channel}, id:2}));
+          return;
+        }
+        if(m.push && m.push.channel === channel){
+          var data = m.push.data;
+          if(typeof data === "string"){ try { data = JSON.parse(data); } catch(e){ return; } }
+          if(data && data.data && data.data.content && !data.content) data = data.data;
+          if(data && data.content && data.sender){
+            var u = data.sender.username || "kick-user";
+            var col = (data.sender.identity && data.sender.identity.color) || "#53fc18";
+            addMsg("kick", u, col, kickContent(data.content));
+          }
+        }
+      };
+      ws.onclose = function(){ clearTimeout(openTimer); retry(); };
+      ws.onerror = function(){ try{ ws.close(); }catch(e){} };
+    })
+    .catch(function(){ retry(); });
+}
+
+twitchOnce();
+kickOnce();
+})();
+</script>
+</body>
+</html>

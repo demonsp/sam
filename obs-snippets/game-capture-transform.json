@@ -1,0 +1,22 @@
+{
+  "comment": "مقادیر صحیح transform برای سورس بازی (Window Capture) در فایل صحنه OBS. bounds_type=1 یعنی OBS_BOUNDS_STRETCH (پرکردن دقیق کادر). این همان تنظیمی است که در فایل‌های FIXED اعمال شده.",
+  "bounds_type_enum": {
+    "0": "OBS_BOUNDS_NONE - بدون کادر",
+    "1": "OBS_BOUNDS_STRETCH - کشیدن دقیق تا اندازه کادر (پر می‌کند، ممکن است کمی بکشد)",
+    "2": "OBS_BOUNDS_SCALE_INNER - جا شدن داخل کادر بدون تغییر نسبت تصویر (فضای خالی می‌ماند)",
+    "3": "OBS_BOUNDS_SCALE_OUTER - پرکردن کادر با بریدن اضافه‌ها (بدون کشیدگی)",
+    "4": "OBS_BOUNDS_SCALE_TO_WIDTH",
+    "5": "OBS_BOUNDS_SCALE_TO_HEIGHT",
+    "6": "OBS_BOUNDS_MAX_ONLY"
+  },
+  "source_name_example": "GAME · 03 · Table 1",
+  "scene_item": {
+    "bounds_type": 1,
+    "bounds": { "x": 688.0, "y": 408.0 },
+    "scale_filter": "lanczos",
+    "locked": false,
+    "pos": { "x": 26.0, "y": 164.0 },
+    "align": 5
+  },
+  "note": "اندازه bounds همان اندازه کادر در Overlay است و ثابت می‌ماند؛ با Stretch، تغییر اندازه پنجره بازی صحنه OBS را تغییر نمی‌دهد (قانون کم‌ریسک)."
+}
