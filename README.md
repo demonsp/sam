@@ -2,12 +2,16 @@
 
 ریپازیتوری پروژه‌ی استریم برند **SAM POKER** (تم قرمز/عنکبوتی/پوکر) برای OBS.
 
-## نسخه v42 آماده — بازگشت لوگوی اصلی + گروه‌بندی رنگی سورس‌ها + تاگل چت
+## نسخه v43 آماده — ترنزیشن سینمایی جدید (بدون تارهای شلوغ)
 
 **دانلود مستقیم ZIP کامل v41:**
-https://raw.githubusercontent.com/demonsp/sam/arena/eded9175-sam/releases/SAM-STREAM-READY-v42-FIXED.zip
+https://raw.githubusercontent.com/demonsp/sam/arena/eded9175-sam/releases/SAM-STREAM-READY-v43-FIXED.zip
 
-مسیر استفاده: Extract در `Desktop\sam\SAM-STREAM-V42` → اجرای `INSTALL-EVERYTHING.bat` (پروفایل OBS ‏SAM-STREAMER + داک SAM CHAT خودکار نصب می‌شود) → ایمپورت کالکشن → ایمپورت پروفایل Stream Deck XL → انتخاب یک‌باره‌ی وسایل (پنجره بازی، سه دوربین، میکروفون) و استریم‌کی → **فقط Start Stream**.
+مسیر استفاده: Extract در `Desktop\sam\SAM-STREAM-V43` → اجرای `INSTALL-EVERYTHING.bat` (پروفایل OBS ‏SAM-STREAMER + داک SAM CHAT خودکار نصب می‌شود) → ایمپورت کالکشن → ایمپورت پروفایل Stream Deck XL → انتخاب یک‌باره‌ی وسایل (پنجره بازی، سه دوربین، میکروفون) و استریم‌کی → **فقط Start Stream**.
+
+تازه‌های v43:
+
+- **ترنزیشن سینمایی جدید**: پرده‌های ابریشمی تیره با لبه نور قرمز، چند نخ ظریف، غبار نور و لوگوی درخشان در اوج — تارهای شلوغ و فیک قبلی کامل حذف شدند (همان زمان‌بندی ۳٫۶ ثانیه، بدون نیاز به هیچ تنظیم OBS).
 
 تازه‌های v42:
 
@@ -35,5 +39,5 @@ https://raw.githubusercontent.com/demonsp/sam/arena/eded9175-sam/releases/SAM-ST
 
 ## وضعیت
 
-- مبنای v42، پکیج v41 است؛ هر دو JSON کامل به‌روزرسانی و داخل ZIP جدید قرار گرفته‌اند.
+- مبنای v43، پکیج v42 است؛ هر دو JSON کامل به‌روزرسانی و داخل ZIP جدید قرار گرفته‌اند.
 - انتخاب پنجره بازی، دوربین‌ها، میکروفون و استریم‌کی وابسته به پی‌سی/حساب است و یک بار بعد از ایمپورت انجام می‌شود؛ بقیه‌ی همه‌چیز آماده است.
