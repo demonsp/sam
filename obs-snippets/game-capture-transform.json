@@ -1,0 +1,15 @@
+{
+  "comment": "نمونه‌ی مقادیر صحیح transform برای منبع Game Capture در فایل صحنه‌ی OBS (SAM-READY-STREAM.json). bounds_type=2 یعنی Stretch to bounds.",
+  "source_name_example": "GAME CAPTURE",
+  "transform": {
+    "pos": [0, 0],
+    "rot": 0,
+    "scale": [1, 1],
+    "alignment": 0,
+    "bounds_type": 2,
+    "bounds_alignment": 0,
+    "bounds": [1920, 1080]
+  },
+  "scale_filtering": "Lanczos",
+  "note": "اگر نسبت تصویر بازی با کادر یکی نیست، bounds_type را به 1 (Fit to bounds) تغییر دهید تا کج‌شدگی نداشته باشد."
+}
