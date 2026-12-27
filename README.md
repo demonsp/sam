@@ -2,32 +2,32 @@
 
 ریپازیتوری پروژه‌ی استریم برند **SAM POKER** (تم قرمز/عنکبوتی/پوکر) برای OBS.
 
-## نسخه v40 آماده — چت ادغام‌شده + سه دوربین + هاتکی کامل + Stream Deck XL
+## نسخه v41 آماده — چت بدون تنظیم + نصب خودکار + ممیزی عمیق
 
-**دانلود مستقیم ZIP کامل v40:**
-https://raw.githubusercontent.com/demonsp/sam/arena/eded9175-sam/releases/SAM-STREAM-READY-v40-FIXED.zip
+**دانلود مستقیم ZIP کامل v41:**
+https://raw.githubusercontent.com/demonsp/sam/arena/eded9175-sam/releases/SAM-STREAM-READY-v41-FIXED.zip
 
-بعد از ایمپورت کالکشن در OBS فقط انتخاب وسایل می‌ماند (پنجره بازی، هر سه دوربین، میکروفون) + یک بار واردکردن آدرس چت و استریم‌کی. از آن به بعد: **فقط Start Stream**.
+مسیر استفاده: Extract در `Desktop\sam\SAM-STREAM-V41` → اجرای `INSTALL-EVERYTHING.bat` (پروفایل OBS ‏SAM-STREAMER + داک SAM CHAT خودکار نصب می‌شود) → ایمپورت کالکشن → ایمپورت پروفایل Stream Deck XL → انتخاب یک‌باره‌ی وسایل (پنجره بازی، سه دوربین، میکروفون) و استریم‌کی → **فقط Start Stream**.
 
-تازه‌های v40:
+تازه‌های v41:
 
-- **چت یکپارچه Twitch + Kick + YouTube** در قاب Chat هر صحنه اصلی (سرویس رایگان allch.at؛ بهترین انتخاب برای اینترنت ایران — راهنمای تنظیم داخل ZIP و داک بالا).
-- **CAM 3 + سوییچ بین سه زاویه دوربین** با دکمه‌های CAM 1/2/3 و CAM OFF (کیبورد: F9 تا F12، اسلات دوم Shift+F9 تا F12).
-- **هاتکی کامل** داخل کالکشن: صحنه‌ها Alt+1..، میکروفون F8، دوربین‌ها؛ و در پروفایل **SAM-STREAMER**: استریم Ctrl+Shift+F9 و… (نصب با `INSTALL-OBS-PROFILE.bat`).
-- **پروفایل Stream Deck XL** دوصفحه‌ای «SAM POKER LIVE»: ‏STREAM، RECORD، MIC (با نمایش وضعیت)، هر ۱۳ صحنه، دوربین‌ها، TAKE، VCAM، STUDIO، SHOT — فایل `SAM-STREAMER-XL.streamDeckProfile` داخل ZIP.
+- **چت ادغام‌شده‌ی Twitch + Kick بدون هیچ تنظیمی**: صفحه‌ی داخلی `CHAT/chat-fallback.html` برای کانال‌های ‏SamPoker2026 از لحظه‌ی ایمپورت پیام‌ها را در یک لیست نشان می‌دهد (داخل قاب Chat و در داک SAM CHAT). ارتقای اختیاری به فید هاست‌شده‌ی allch.at (شامل YouTube) در راهنما توضیح داده شده.
+- **ممیزی قاب‌ها**: قاب‌های خالی «Live Stream» (صحنه ۰۵) و «Supporters» (صحنه‌های ۱۲/۱۳) حذف شدند؛ همه‌ی قاب‌ها حالا سورس دارند.
+- **لوگوی شفاف**: پس‌زمینه‌ی مشکی لوگو حذف شد تا روی صحنه‌ها مربع مشکی دیده نشود.
+- نام صحنه‌ی ۰۲ یکدست شد: «02 MAIN 4 TABLES 1 CAM» (+ هماهنگی scene_order و دک استریم‌دک).
 
-همه اصلاحات v39 سر جایش است: بازی دقیقاً کادر خودش را پر می‌کند (قانون کم‌ریسک)، کمرا 1080p30 + Lanczos، صحنه‌های یک‌میز و BRB a، نسخه SAFE هماهنگ، ترنزیشن کامل 1080p.
+همه‌ی امکانات v40 سر جایش است: ‏CAM 3 و سوییچ سه زاویه دوربین (F9–F12)، هاتکی کامل صحنه‌ها/میکروفون/دوربین‌ها، پروفایل OBS با هاتکی سراسری، پروفایل دوصفحه‌ای Stream Deck XL ( ‏STREAM، ‏MIC با وضعیت، هر ۱۳ صحنه، دوربین‌ها، TAKE… ) و همه‌ی اصلاحات v39.
 
 - راهنمای فارسی کامل: `docs/obs-fixes-fa.md`
   - مشاهده: https://github.com/demonsp/sam/blob/arena/eded9175-sam/docs/obs-fixes-fa.md
 - JSONهای اصلاح‌شده (مشاهده/بکاپ؛ ایمپورت اصلی از ZIP بالاست):
   - `obs-patched/SAM-READY-STREAM-FIXED.json`
   - `obs-patched/SAM-READY-STREAM-SAFE-FIXED.json`
+- صفحه‌ی چت داخلی: `obs-patched/CHAT/chat-fallback.html`
 - پروفایل Stream Deck XL: ‏`obs-patched/stream-deck/SAM-STREAMER-XL.streamDeckProfile`
-- پروفایل OBS: ‏`obs-patched/SAM-PROFILE/SAM-STREAMER/basic.ini`
-- نمونه transform: `obs-snippets/game-capture-transform.json`
+- پروفایل OBS + نصب‌کننده: ‏`obs-patched/SAM-PROFILE/`
 
 ## وضعیت
 
-- مبنای v40، پکیج v39 FIXED است؛ هر دو JSON (اصلی Stinger و SAFE با Fade) کامل به‌روزرسانی و داخل ZIP جدید قرار گرفته‌اند.
-- انتخاب پنجره بازی، دوربین‌ها و میکروفون داخل فایل ذخیره نمی‌شود و برای هر کامپیوتر بعد از ایمپورت انتخاب می‌شود.
+- مبنای v41، پکیج v40 است؛ هر دو JSON کامل به‌روزرسانی و داخل ZIP جدید قرار گرفته‌اند.
+- انتخاب پنجره بازی، دوربین‌ها، میکروفون و استریم‌کی وابسته به پی‌سی/حساب است و یک بار بعد از ایمپورت انجام می‌شود؛ بقیه‌ی همه‌چیز آماده است.
