@@ -1,3 +1,9 @@
+## v53 — مسیر آزاد بدون احراز: وب‌هوک کریپتو + رکورد/هدف/کانفیتی
+
+- سرور: `POST /webhook/nowpayments` (سکرت `nowpayments-ipn-secret.txt`، HMAC-SHA512 روی JSON مرتب‌شده با separators فشرده، هدر x-nowpayments-sig، فقط payment_status=finished، dedupe با payment_id در state)، `POST /webhook/oxapay` (کلید مرچنت `oxapay-merchant-key.txt`، HMAC روی بدنه‌ی خام، هدر HMAC، فقط status=Paid و غیر payout، پاسخ متنی دقیق ok، dedupe با track_id). نام/پیام اختیاری از order_id با قالب «نام|پیام». تبدیل ارز: USD/USDT/USDC/EUR با نرخ `alert-config.json` (هوای تازه‌خوانی در هر درخواست)، IRR÷۱۰.
+- رکورد: هر دونیت (هر مسیر) با مبلغ تومانِ تبدیل‌شده با رکورد جلسه مقایسه می‌شود؛ اولین دونیت رکورد را بی‌صدا ثبت می‌کند، بزرگ‌تر بعدی الرت record (با لیبل تومان) را بعد از الرت دونیت پخش می‌کند؛ در `.sam-alerts-state.json` ماندگار.
+- ویجت: رویدادهای goal/record + بوم کانفیتی (burst برای tier5/raid/gift/goal/record) + پشتیبانی amountLabel + دکمه‌های تست G/R. مدیا: sam-goal/sam-record (GIF/WAV/JPG). راهنما بازنویسی: دارمت legacy شد؛ مسیرهای NOWPayments/OxaPay/Jarchi با قدم‌های تونل HTTPS (ngrok).
+
 ## v52 — الرت اختصاصی SAM (ویجت لوکال + مدیا + سرور دارمت)
 
 - سورس الرت v51 (placeholder عمومی) با ویجت اختصاصی `ALERTS/sam-alerts.html` جایگزین شد؛ نام سورس و آیتم‌ها «🚨 SAM ALERTS · CUSTOM»، فایل لوکال، بقیه‌ی تنظیمات (shutdown=false, reroute_audio=true, 1920×1080) حفظ شد. طراحی: کارت ۱۲۴۰px بالا-وسط، مدالیون لوگو+حلقه‌ی مخروطی، عنکبوت روی نخ (z-index بالای حلقه، brightness بالا، ماسک شعاعی)، تار گوشه‌ها با ماسک v50، ابریشم تیره، تایپ Cinzel/Bebas/Orbitron از fonts.css پکیج، کارت‌های آس/چیپ/تاس برحسب رویداد، نوار رده و جرقه؛ مدت/شدت برحسب رده‌ی مبلغ (≤۵۰k/۲۰۰k/۱M/۵M/>۵M تومان). تریگرها: SSE سرور لوکال، `?event=...`، `?demo=1`، postMessage، دکمه/کلید در حالت test.
