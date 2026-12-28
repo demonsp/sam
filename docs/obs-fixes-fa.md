@@ -1,3 +1,10 @@
+## v52 — الرت اختصاصی SAM (ویجت لوکال + مدیا + سرور دارمت)
+
+- سورس الرت v51 (placeholder عمومی) با ویجت اختصاصی `ALERTS/sam-alerts.html` جایگزین شد؛ نام سورس و آیتم‌ها «🚨 SAM ALERTS · CUSTOM»، فایل لوکال، بقیه‌ی تنظیمات (shutdown=false, reroute_audio=true, 1920×1080) حفظ شد. طراحی: کارت ۱۲۴۰px بالا-وسط، مدالیون لوگو+حلقه‌ی مخروطی، عنکبوت روی نخ (z-index بالای حلقه، brightness بالا، ماسک شعاعی)، تار گوشه‌ها با ماسک v50، ابریشم تیره، تایپ Cinzel/Bebas/Orbitron از fonts.css پکیج، کارت‌های آس/چیپ/تاس برحسب رویداد، نوار رده و جرقه؛ مدت/شدت برحسب رده‌ی مبلغ (≤۵۰k/۲۰۰k/۱M/۵M/>۵M تومان). تریگرها: SSE سرور لوکال، `?event=...`، `?demo=1`، postMessage، دکمه/کلید در حالت test.
+- مدیا: `ALERTS/custom/` — برای ۶ رویداد (follow/sub/resub/gift/raid/cheer) و ۵ رده‌ی دونیت: GIF (پوستر=فریم میانی ویجت در حالت media، زوم ملایم+فید، ۵۶۰px، پالت ۹۶ رنگ، ~۵۵۰KB)، WAV سینتی‌سایز با پایتون (آرپژ/بوم/جرقه متناسب رده)، JPG پوستر. مجموع پوشه ~۷٫۹MB.
+- سرور: `ALERTS/sam-alert-server.py` (stdlib خالص): `/alerts`، `/control`، `/events` (SSE)، `/health`، `POST /trigger|/webhook`؛ پولر دارمت روی `POST /api/v2/Donates/All` با توکن `ALERTS/daramet-token.txt` (Bearer و fallback خام)، سینک اول بدون پخش قدیمی، dedupe با `.sam-alerts-state.json`. تست زنده: health/trigger/webhook و دریافت واقعی SSE در کلاینت تأیید شد.
+- QA بصری: اسکرین‌شات‌های media/live/control با Chromium رندر و بازبینی شدند (اصلاح: ارتفاع کارت/پدینگ پایین برای پیام، z-order و opacity کی‌فریم عنکبوت). اپدیت‌های متنی START-HERE/README-IMPORT/README-FIXED-FA و بازنویسی ALERTS-GUIDE-FA.txt.
+
 ## v51 — سورس مشترک ALERTS WIDGET در همه صحنه‌ها + راهنمای الرت/گیفت و رده‌های مبلغ
 
 - یک سورس مرورگر مشترک جدید «🚨 ALERTS WIDGET» (uuid ثابت در هر دو فایل) به sources اضافه شد و به‌عنوان آیتم جلویی (آخر آرایه‌ی items، طبق semantics رندر libobs) در ۱۱ صحنه‌ی غیرترنزیشن درج شد؛ رنگ آیتم صورتی `#80FF2E88`، id_counterها به‌روزرسانی شدند. سورس واحد در چند صحنه معتبر است لذا لینک ویجت فقط یک بار در Properties سورس وارد می‌شود.
