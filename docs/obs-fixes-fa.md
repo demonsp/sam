@@ -1,3 +1,9 @@
+## v54 — خودکارسازی کامل: دیده‌بان کیف پول + شنونده‌ی توییچ + تنظیمات پنل
+
+- دیده‌بان کیف پول در سرور (stdlib): USDT-TRC20 از TronGrid (`/v2/accounts/{addr}/transactions/trc20?only_to=true`، قرارداد رسمی USDT، قیمت دلاری از token_info.price، کلید اختیاری tronApiKey)، BTC از Blockstream (`/api/address/{addr}/txs`، جمع خروجی‌های ورودی منهای self-spend، قیمت CoinGecko با کش ۱۰ دقیقه). اولین پول هر کیف پول فقط snapshot می‌شود (بدون پخش تاریخچه)؛ dedupe با txid در state. پارسرها توابع خالص‌اند و با نمونه‌های واقعی آفلاین تست شدند (شبکه‌ی سندباکس به TronGrid/Blockstream مسدود است؛ اتصال زنده روی PC کاربر انجام می‌شود).
+- شنونده‌ی توییچ: سوکت TLS به `irc.chat.twitch.tv:6697`، لاگین ناشناس justinfan + `CAP REQ twitch.tv/tags` + JOIN؛ تگ‌ها و USERNOTICE (sub/resub با ماه، subgift/anonsubgift با count، raid با viewerCount، giftpaid/primepaidupgrade) و PRIVMSG با bits → الرت. PING→PONG، reconnect با backoff. فالو از IRC ناشناس در دسترس نیست (مستند در راهنما).
+- پنل کنترل: فرم تنظیمات (آدرس‌ها/کانال/نرخ) با `POST /config` (اعتبارسنجی سبک، نوشتن alert-config.json، به‌روزرسانی فوری وضعیت health)، خط وضعیت غنی از /health. راهنما به «فقط ۳ قدم» خلاصه شد.
+
 ## v53 — مسیر آزاد بدون احراز: وب‌هوک کریپتو + رکورد/هدف/کانفیتی
 
 - سرور: `POST /webhook/nowpayments` (سکرت `nowpayments-ipn-secret.txt`، HMAC-SHA512 روی JSON مرتب‌شده با separators فشرده، هدر x-nowpayments-sig، فقط payment_status=finished، dedupe با payment_id در state)، `POST /webhook/oxapay` (کلید مرچنت `oxapay-merchant-key.txt`، HMAC روی بدنه‌ی خام، هدر HMAC، فقط status=Paid و غیر payout، پاسخ متنی دقیق ok، dedupe با track_id). نام/پیام اختیاری از order_id با قالب «نام|پیام». تبدیل ارز: USD/USDT/USDC/EUR با نرخ `alert-config.json` (هوای تازه‌خوانی در هر درخواست)، IRR÷۱۰.
