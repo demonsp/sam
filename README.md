@@ -2,6 +2,13 @@
 
 ریپازیتوری پروژه‌ی استریم برند **SAM POKER** (تم قرمز/عنکبوتی/پوکر) برای OBS.
 
+## نسخه v60 آماده — همه‌ی اصلاحات v59 + لانچر بدون نیاز به ایمپورت دوباره
+
+**دانلود مستقیم ZIP کامل v60:**
+https://raw.githubusercontent.com/demonsp/sam/arena/13eef484-sam/releases/SAM-STREAM-READY-v60-FIXED.zip
+
+شامل همه‌ی اصلاحات v59 (دوربین Cover تمام‌قاب، میزها با Window Capture، پرده‌ی ترنزیشن تمیز وسط) به‌علاوه: لانچر (`assign-table-windows.ps1`) حالا موتور ضبط را هم داخل **فایل زنده‌ی کالکشن** از Game Capture به Window Capture تبدیل می‌کند؛ پس اگر کالکشن v55–v58 را ایمپورت کرده‌ای، ایمپورت دوباره لازم نیست: پوشه را Extract کن، میزها را در ClubGG باز کن، `START-OBS.bat` را بزن. اگر باز هم میزی سیاه ماند، `DIAGNOSE.bat` را اجرا کن و متن `DIAGNOSE-RESULT.txt` را بفرست.
+
 ## نسخه v59 آماده — دوربین تمام‌قاب (Cover)، میزها با Window Capture، پرده‌ی تمیز
 
 **دانلود مستقیم ZIP کامل v59:**

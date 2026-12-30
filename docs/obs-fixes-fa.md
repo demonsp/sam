@@ -1,3 +1,7 @@
+## v60 — لانچر موتور ضبط را در فایل زنده هم تبدیل می‌کند
+
+- assign-table-windows.ps1 هنگام ویرایش فایل زنده، سورس‌های Table با id=game_capture را به window_capture ‏(versioned_id + settings استاندارد) تبدیل و هم‌زمان عنوان میز را می‌نویسد؛ آپگرید از ایمپورت‌های v55–v58 بدون Re-Import ممکن می‌شود. JSONهای shipped از v59 به بعد window_capture هستند (v60 از نظر JSON فقط مسیر پوشه عوض شده).
+
 ## v59 — دوربین Cover، میزها Window Capture، پرده‌ی ترنزیشن بدون هم‌پوشانی
 
 - دوربین: bounds_type آیتم‌های dshow_input از 2 (scale inner/fit → letterbox) به 3 (scale outer/cover) در هر ۳۶ آیتم؛ قاب کامل پر می‌شود.
