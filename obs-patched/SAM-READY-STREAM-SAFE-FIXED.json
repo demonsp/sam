@@ -11,6 +11,12 @@
             "name": "01 STARTING B +AD"
         },
         {
+            "name": "01 STARTING B +CHAT"
+        },
+        {
+            "name": "01 STARTING B +CHAT +AD"
+        },
+        {
             "name": "02 MAIN 4 TABLES 1 CAM"
         },
         {
@@ -119,6 +125,12 @@
             "name": "08 ENDING +AD"
         },
         {
+            "name": "08 ENDING +CHAT"
+        },
+        {
+            "name": "08 ENDING +CHAT +AD"
+        },
+        {
             "name": "09 TRANSITION"
         },
         {
@@ -126,6 +138,18 @@
         },
         {
             "name": "11 BRB b +AD"
+        },
+        {
+            "name": "11 BRB b +CHAT"
+        },
+        {
+            "name": "11 BRB b +CHAT +AD"
+        },
+        {
+            "name": "22 ALERTS TEST"
+        },
+        {
+            "name": "22 ALERTS TEST +AD"
         }
     ],
     "groups": [],
@@ -1952,8 +1976,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/21-FOUR-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/21-FOUR-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/21-FOUR-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -1981,8 +2005,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2010,8 +2034,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/20-THREE-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/20-THREE-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/20-THREE-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2039,8 +2063,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2068,8 +2092,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/19-TWO-TABLES.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/19-TWO-TABLES.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/19-TWO-TABLES.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2097,8 +2121,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2126,8 +2150,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/03-ENDING.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/03-ENDING.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/03-ENDING.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/03-ENDING.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2155,8 +2179,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/00-TRANSITION.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/00-TRANSITION.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/00-TRANSITION.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/00-TRANSITION.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2284,8 +2308,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/06-BREAK-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/06-BREAK-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/06-BREAK-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/06-BREAK-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2413,8 +2437,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/05-STARTING-B.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/05-STARTING-B.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/05-STARTING-B.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/05-STARTING-B.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2442,8 +2466,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -2690,8 +2714,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -3044,8 +3068,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 388,
                 "css": "",
@@ -3073,8 +3097,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 454,
                 "height": 288,
                 "css": "",
@@ -3102,8 +3126,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -3131,8 +3155,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 680,
                 "height": 400,
                 "css": "",
@@ -3160,8 +3184,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 592,
                 "height": 366,
                 "css": "",
@@ -3189,8 +3213,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3218,8 +3242,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -3247,8 +3271,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -7456,7 +7480,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/99-FULL-PACK/assets/music/starting-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/99-FULL-PACK/assets/music/starting-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7482,7 +7506,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/99-FULL-PACK/assets/music/ending-01.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/99-FULL-PACK/assets/music/ending-01.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7508,7 +7532,7 @@
             "versioned_id": "ffmpeg_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/99-FULL-PACK/assets/music/break-04.ogg",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/99-FULL-PACK/assets/music/break-04.ogg",
                 "looping": true,
                 "restart_on_activate": true,
                 "clear_on_media_end": false,
@@ -7534,8 +7558,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/ALERTS/sam-alerts.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/ALERTS/sam-alerts.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/ALERTS/sam-alerts.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/ALERTS/sam-alerts.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -7796,8 +7820,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -8136,8 +8160,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/AD-PLACEHOLDER.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/AD-PLACEHOLDER.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/AD-PLACEHOLDER.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/AD-PLACEHOLDER.html",
                 "width": 368,
                 "height": 140,
                 "css": "",
@@ -8270,8 +8294,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -8299,8 +8323,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -8708,8 +8732,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -9117,8 +9141,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -9146,8 +9170,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -9591,8 +9615,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -10036,8 +10060,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -10065,8 +10089,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -10546,8 +10570,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -11027,8 +11051,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/CHAT/chat-fallback.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
                 "width": 500,
                 "height": 828,
                 "css": "",
@@ -11056,8 +11080,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -11573,8 +11597,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20565,8 +20589,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20594,8 +20618,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20623,8 +20647,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20652,8 +20676,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20681,8 +20705,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20710,8 +20734,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20739,8 +20763,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20768,8 +20792,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20797,8 +20821,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20826,8 +20850,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20855,8 +20879,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20884,8 +20908,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20913,8 +20937,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20942,8 +20966,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -20971,8 +20995,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -21000,8 +21024,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -21029,8 +21053,8 @@
             "versioned_id": "browser_source",
             "settings": {
                 "is_local_file": true,
-                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
-                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V72/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
                 "width": 1920,
                 "height": 1080,
                 "css": "",
@@ -21049,6 +21073,2500 @@
             "enabled": true,
             "muted": false,
             "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "💬 CHAT · 01",
+            "uuid": "5bc7d538-9f7a-40e1-8228-ec03ff4155b9",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "width": 500,
+                "height": 828,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "01 · ⚪ OVERLAY+MIC +CHAT",
+            "uuid": "d6b0e17d-0dd7-455d-82f1-24ba61b8fd79",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 102,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 01 STARTING B +CHAT",
+                        "source_uuid": "22e397dc-4518-422f-b6d9-91e4d6e1f427",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 103,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "MUSIC · STARTING",
+                        "source_uuid": "77d24efd-4f7a-4456-a698-8aa8d912bf90",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 104,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
+                    }
+                ],
+                "id_counter": 104
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "OVERLAY · 01 STARTING B +CHAT",
+            "uuid": "22e397dc-4518-422f-b6d9-91e4d6e1f427",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
+                "width": 1920,
+                "height": 1080,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "01 STARTING B +CHAT",
+            "uuid": "0cdebb9c-1dea-4bc6-ade1-1cdaa6868ca7",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 105,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "01 · ⚪ OVERLAY+MIC +CHAT",
+                        "source_uuid": "d6b0e17d-0dd7-455d-82f1-24ba61b8fd79",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "💬 CHAT · 01",
+                        "source_uuid": "5bc7d538-9f7a-40e1-8228-ec03ff4155b9",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1390.0,
+                            "y": 168.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 500.0,
+                            "y": 828.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🚨 SAM ALERTS · CUSTOM",
+                        "source_uuid": "6bd091c0-2cb6-48d5-bc08-9ce9fc4af523",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_1",
+                        "alt": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "01 · ⚪ OVERLAY+MIC +CHAT +AD",
+            "uuid": "9f42ad40-9890-4c51-84ae-eef1a9c70915",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 102,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 01 STARTING B +CHAT",
+                        "source_uuid": "22e397dc-4518-422f-b6d9-91e4d6e1f427",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 103,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "MUSIC · STARTING",
+                        "source_uuid": "77d24efd-4f7a-4456-a698-8aa8d912bf90",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 104,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
+                    }
+                ],
+                "id_counter": 104
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "01 STARTING B +CHAT +AD",
+            "uuid": "4c019420-5d10-44b2-82c0-b14b636d8b98",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 105,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "01 · ⚪ OVERLAY+MIC +CHAT +AD",
+                        "source_uuid": "9f42ad40-9890-4c51-84ae-eef1a9c70915",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "💬 CHAT · 01",
+                        "source_uuid": "5bc7d538-9f7a-40e1-8228-ec03ff4155b9",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1390.0,
+                            "y": 168.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 500.0,
+                            "y": 828.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "📢 AD / SPONSOR",
+                        "source_uuid": "356c375b-da61-4f31-a7a6-19daef5ed882",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1526.0,
+                            "y": 8.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 368.0,
+                            "y": 140.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🚨 SAM ALERTS · CUSTOM",
+                        "source_uuid": "6bd091c0-2cb6-48d5-bc08-9ce9fc4af523",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 4,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_1",
+                        "alt": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "💬 CHAT · 08",
+            "uuid": "1506280a-67f5-482a-aaff-666fabfdf9c3",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "width": 500,
+                "height": 828,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "08 · ⚪ OVERLAY+MIC +CHAT",
+            "uuid": "6649ed09-1002-4a5a-a0a1-a63b924e0549",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 102,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 08 ENDING +CHAT",
+                        "source_uuid": "f1480c83-f4c8-4953-9cdd-60e7e6dbba0b",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "MUSIC · ENDING",
+                        "source_uuid": "522bddad-a186-4467-8d75-4febc2862189",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 103,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
+                    }
+                ],
+                "id_counter": 103
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "OVERLAY · 08 ENDING +CHAT",
+            "uuid": "f1480c83-f4c8-4953-9cdd-60e7e6dbba0b",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/03-ENDING-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/03-ENDING-CHAT.html",
+                "width": 1920,
+                "height": 1080,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "08 ENDING +CHAT",
+            "uuid": "766f7d26-09f6-4cb5-aeb6-bd6aba01c85d",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 104,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "08 · ⚪ OVERLAY+MIC +CHAT",
+                        "source_uuid": "6649ed09-1002-4a5a-a0a1-a63b924e0549",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "💬 CHAT · 08",
+                        "source_uuid": "1506280a-67f5-482a-aaff-666fabfdf9c3",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1390.0,
+                            "y": 168.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 500.0,
+                            "y": 828.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🚨 SAM ALERTS · CUSTOM",
+                        "source_uuid": "6bd091c0-2cb6-48d5-bc08-9ce9fc4af523",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_8",
+                        "alt": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "08 · ⚪ OVERLAY+MIC +CHAT +AD",
+            "uuid": "e271da94-ed3d-49d7-8659-92c5e41fccd6",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 102,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 08 ENDING +CHAT",
+                        "source_uuid": "f1480c83-f4c8-4953-9cdd-60e7e6dbba0b",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "MUSIC · ENDING",
+                        "source_uuid": "522bddad-a186-4467-8d75-4febc2862189",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 103,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
+                    }
+                ],
+                "id_counter": 103
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "08 ENDING +CHAT +AD",
+            "uuid": "fd67f579-e507-4331-bc7e-0afc73e6fbb0",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 104,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "08 · ⚪ OVERLAY+MIC +CHAT +AD",
+                        "source_uuid": "e271da94-ed3d-49d7-8659-92c5e41fccd6",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "💬 CHAT · 08",
+                        "source_uuid": "1506280a-67f5-482a-aaff-666fabfdf9c3",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1390.0,
+                            "y": 168.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 500.0,
+                            "y": 828.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "📢 AD / SPONSOR",
+                        "source_uuid": "356c375b-da61-4f31-a7a6-19daef5ed882",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1526.0,
+                            "y": 8.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 368.0,
+                            "y": 140.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🚨 SAM ALERTS · CUSTOM",
+                        "source_uuid": "6bd091c0-2cb6-48d5-bc08-9ce9fc4af523",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 4,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_8",
+                        "alt": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "💬 CHAT · 11",
+            "uuid": "93bccec0-9079-40a7-a02d-b217ecf3be59",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/CHAT/chat-fallback.html",
+                "width": 500,
+                "height": 828,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "11 · ⚪ OVERLAY+MIC +CHAT",
+            "uuid": "44f7a880-7463-4d3b-8cb5-b49df00a06ae",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 102,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 11 BRB b +CHAT",
+                        "source_uuid": "8f4d59df-ad0c-449d-9307-3ba00f9326d5",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 103,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "MUSIC · BREAK B",
+                        "source_uuid": "5acdcac8-f16d-4f7d-9853-b3c9b7799081",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 104,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
+                    }
+                ],
+                "id_counter": 104
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "OVERLAY · 11 BRB b +CHAT",
+            "uuid": "8f4d59df-ad0c-449d-9307-3ba00f9326d5",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
+                "width": 1920,
+                "height": 1080,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "11 BRB b +CHAT",
+            "uuid": "d30fe8b9-3b02-4b18-8a99-eb5c96af0c7b",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 105,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "11 · ⚪ OVERLAY+MIC +CHAT",
+                        "source_uuid": "44f7a880-7463-4d3b-8cb5-b49df00a06ae",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "💬 CHAT · 11",
+                        "source_uuid": "93bccec0-9079-40a7-a02d-b217ecf3be59",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1390.0,
+                            "y": 168.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 500.0,
+                            "y": 828.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🚨 SAM ALERTS · CUSTOM",
+                        "source_uuid": "6bd091c0-2cb6-48d5-bc08-9ce9fc4af523",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_MINUS",
+                        "alt": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "11 · ⚪ OVERLAY+MIC +CHAT +AD",
+            "uuid": "2e138aca-a79c-4f5f-94ab-a5cc5a211d48",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": false,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 102,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 11 BRB b +CHAT",
+                        "source_uuid": "8f4d59df-ad0c-449d-9307-3ba00f9326d5",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 103,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "MUSIC · BREAK B",
+                        "source_uuid": "5acdcac8-f16d-4f7d-9853-b3c9b7799081",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 104,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FFC21C"
+                        }
+                    }
+                ],
+                "id_counter": 104
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "11 BRB b +CHAT +AD",
+            "uuid": "e56fe585-2914-4b84-877e-d8c0c4c8df5e",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 105,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "11 · ⚪ OVERLAY+MIC +CHAT +AD",
+                        "source_uuid": "2e138aca-a79c-4f5f-94ab-a5cc5a211d48",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "💬 CHAT · 11",
+                        "source_uuid": "93bccec0-9079-40a7-a02d-b217ecf3be59",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1390.0,
+                            "y": 168.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 500.0,
+                            "y": 828.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "📢 AD / SPONSOR",
+                        "source_uuid": "356c375b-da61-4f31-a7a6-19daef5ed882",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1526.0,
+                            "y": 8.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 368.0,
+                            "y": 140.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🚨 SAM ALERTS · CUSTOM",
+                        "source_uuid": "6bd091c0-2cb6-48d5-bc08-9ce9fc4af523",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 4,
+                        "group_item_backup": false,
+                        "scale_filter": "disable",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_MINUS",
+                        "alt": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "OVERLAY · 22 ALERTS TEST",
+            "uuid": "9c85bb57-0168-4579-8cf9-f4c58833f546",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST.html",
+                "width": 1920,
+                "height": 1080,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "OVERLAY · 22 ALERTS TEST +AD",
+            "uuid": "57c2967c-2832-4208-b918-dd3206a57613",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": true,
+                "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST-AD.html",
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST-AD.html",
+                "width": 1920,
+                "height": 1080,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": true,
+                "restart_when_active": true,
+                "reroute_audio": false
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "🧪 SAM ALERTS · TEST",
+            "uuid": "dff5499e-61d2-41ea-9fa1-c7b8780a39b4",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": false,
+                "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V73/ALERTS/sam-alerts.html?test=1",
+                "width": 1920,
+                "height": 1080,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": false,
+                "restart_when_active": true,
+                "reroute_audio": true
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "🎛 ALERTS CONTROL",
+            "uuid": "2209c35a-1cd4-4d18-bdc8-7a50d626531d",
+            "id": "browser_source",
+            "versioned_id": "browser_source",
+            "settings": {
+                "is_local_file": false,
+                "url": "http://127.0.0.1:8765/control",
+                "width": 640,
+                "height": 820,
+                "css": "",
+                "fps": 30,
+                "custom_fps": false,
+                "shutdown": false,
+                "restart_when_active": true,
+                "reroute_audio": true
+            },
+            "hotkeys": {},
+            "mixers": 31,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false,
+            "monitoring_type": 2
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "22 · ⚪ OVERLAY+MIC",
+            "uuid": "17a234aa-c628-4bf9-b210-fe5864fd3760",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 0,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 22 ALERTS TEST",
+                        "source_uuid": "9c85bb57-0168-4579-8cf9-f4c58833f546",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
+                    }
+                ],
+                "id_counter": 3
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "22 ALERTS TEST",
+            "uuid": "bd50686e-0ac0-49ac-aef4-82eeee334d68",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 10,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "🎛 ALERTS CONTROL",
+                        "source_uuid": "2209c35a-1cd4-4d18-bdc8-7a50d626531d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 40.0,
+                            "y": 180.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 640.0,
+                            "y": 820.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    },
+                    {
+                        "name": "22 · ⚪ OVERLAY+MIC",
+                        "source_uuid": "17a234aa-c628-4bf9-b210-fe5864fd3760",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "🧪 SAM ALERTS · TEST",
+                        "source_uuid": "dff5499e-61d2-41ea-9fa1-c7b8780a39b4",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_EQUAL",
+                        "alt": true
+                    }
+                ],
+                "libobs.show_scene_item.6": [
+                    {
+                        "key": "OBS_KEY_F6"
+                    }
+                ],
+                "libobs.hide_scene_item.6": [
+                    {
+                        "key": "OBS_KEY_F6",
+                        "shift": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "22 · ⚪ OVERLAY+MIC +AD",
+            "uuid": "89256b33-4082-4359-b896-027418f597cf",
+            "id": "group",
+            "versioned_id": "group",
+            "settings": {
+                "items": [
+                    {
+                        "name": "MIC",
+                        "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 0,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF8A3D"
+                        }
+                    },
+                    {
+                        "name": "OVERLAY · 22 ALERTS TEST +AD",
+                        "source_uuid": "57c2967c-2832-4208-b918-dd3206a57613",
+                        "visible": true,
+                        "locked": true,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#802D7DE8"
+                        }
+                    }
+                ],
+                "id_counter": 3
+            },
+            "hotkeys": {},
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
+        },
+        {
+            "prev_ver": 503382018,
+            "name": "22 ALERTS TEST +AD",
+            "uuid": "18a63fb2-4fc0-40fd-9eea-52be12119c7a",
+            "id": "scene",
+            "versioned_id": "scene",
+            "settings": {
+                "id_counter": 10,
+                "custom_size": false,
+                "items": [
+                    {
+                        "name": "🎛 ALERTS CONTROL",
+                        "source_uuid": "2209c35a-1cd4-4d18-bdc8-7a50d626531d",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 40.0,
+                            "y": 180.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 640.0,
+                            "y": 820.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 1,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    },
+                    {
+                        "name": "22 · ⚪ OVERLAY+MIC +AD",
+                        "source_uuid": "89256b33-4082-4359-b896-027418f597cf",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 2,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#808E44EC"
+                        }
+                    },
+                    {
+                        "name": "📢 AD / SPONSOR",
+                        "source_uuid": "356c375b-da61-4f31-a7a6-19daef5ed882",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 1526.0,
+                            "y": 8.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 1,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 368.0,
+                            "y": 140.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 3,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#801FB955"
+                        }
+                    },
+                    {
+                        "name": "🧪 SAM ALERTS · TEST",
+                        "source_uuid": "dff5499e-61d2-41ea-9fa1-c7b8780a39b4",
+                        "visible": true,
+                        "locked": false,
+                        "rot": 0.0,
+                        "pos": {
+                            "x": 0.0,
+                            "y": 0.0
+                        },
+                        "scale": {
+                            "x": 1.0,
+                            "y": 1.0
+                        },
+                        "align": 5,
+                        "bounds_type": 0,
+                        "bounds_align": 0,
+                        "bounds_crop": false,
+                        "bounds": {
+                            "x": 1920.0,
+                            "y": 1080.0
+                        },
+                        "crop_left": 0,
+                        "crop_top": 0,
+                        "crop_right": 0,
+                        "crop_bottom": 0,
+                        "id": 4,
+                        "group_item_backup": false,
+                        "scale_filter": "lanczos",
+                        "blend_method": "default",
+                        "blend_type": "normal",
+                        "private_settings": {
+                            "color-preset": 1,
+                            "color": "#80FF2E88"
+                        }
+                    }
+                ]
+            },
+            "hotkeys": {
+                "OBSBasic.SelectScene": [
+                    {
+                        "key": "OBS_KEY_EQUAL",
+                        "alt": true
+                    }
+                ],
+                "libobs.show_scene_item.6": [
+                    {
+                        "key": "OBS_KEY_F6"
+                    }
+                ],
+                "libobs.hide_scene_item.6": [
+                    {
+                        "key": "OBS_KEY_F6",
+                        "shift": true
+                    }
+                ]
+            },
+            "mixers": 0,
+            "sync": 0,
+            "flags": 0,
+            "volume": 1.0,
+            "balance": 0.5,
+            "enabled": true,
+            "muted": false
         }
     ],
     "transitions": [
