@@ -2,6 +2,18 @@
 
 ریپازیتوری پروژه‌ی استریم برند **SAM POKER** (تم قرمز/عنکبوتی/پوکر) برای OBS.
 
+## نسخه v56 آماده — بازشدن همیشه‌درست بدون یادآوری
+
+**دانلود مستقیم ZIP کامل v56:**
+https://raw.githubusercontent.com/demonsp/sam/arena/13eef484-sam/releases/SAM-STREAM-READY-v56-FIXED.zip
+
+مسیر استفاده: Extract در پوشه‌ی تازه‌ی `Desktop\sam\SAM-STREAM-V56` → اجرای `INSTALL-EVERYTHING.bat` → ایمپورت کالکشن روی **پروفایل فعلی خودتان** → ایمپورت پروفایل Stream Deck XL → انتخاب وسایل → از این به بعد فقط `START-OBS.bat`.
+
+تازه‌های v56:
+
+- **فیکس‌های دائمی ویندوز در خود نصب‌کننده** (`apply-system-fixes.ps1`، سطح کاربر HKCU، idempotent): لایه‌ی RUNASADMIN برای obs64.exe (OBS همیشه ادمین باز می‌شود)، ترجیح گرافیک High performance برای OBS و ClubGG (پیداشده خودکار)، روشن‌کردن Xbox Game Bar/Game Mode. دیگر لازم نیست قدم‌های ادمین/گرافیک را یادت بماند.
+- **لانچر `START-OBS.bat`/`start-obs.ps1`**: فیکس‌ها را تازه می‌کند (حالت Quick) و OBS را با UAC ادمین باز می‌کند (با fallback و هشدار)، و اگر نسخه‌ی OBS قدیمی‌تر از ۳۲ باشد هشدار به‌روزرسانی می‌دهد.
+
 ## نسخه v55 آماده — رفع سیاه‌شدن تصویر بازی (ClubGG)
 
 **دانلود مستقیم ZIP کامل v55:**

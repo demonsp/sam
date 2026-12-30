@@ -1,3 +1,8 @@
+## v56 — دائمی‌کردن فیکس‌های سیستم + لانچر START-OBS
+
+- `apply-system-fixes.ps1`: ‏RUNASADMIN در ‏AppCompatFlags\Layers برای obs64.exe (حفظ توکن‌های قبلی)، ‏GpuPreference=2 در UserGpuPreferences برای OBS و ClubGG (جست‌وجوی خودکار مسیر ClubGG؛ در حالت Quick فقط پروسس در حال اجرا)، GameBar AllowAutoGameMode/AutoGameModeEnabled و GameDVR AppCaptureEnabled = 1، هشدار نسخه‌ی OBS < 32. همه HKCU و try/catch (نصب هرگز fail نمی‌شود). از install-profile.ps1 به‌عنوان قدم ۳ صدا زده می‌شود.
+- `start-obs.ps1` + `START-OBS.bat`: اعمال Quick فیکس‌ها، پیدا کردن OBS (مسیرهای استاندارد + uninstall registry + PATH)، اجرای ‏Start-Process -Verb RunAs با fallback معمولی + هشدار. پروفایل OBS دست نمی‌خورد (لانچر کالکشن را دستکاری نمی‌کند؛ آخرین کالکشن انتخاب‌شده باز می‌شود).
+
 ## v55 — تبدیل سورس‌های GAME به Game Capture اختصاصی ClubGG (رفع تصویر سیاه)
 
 - علت سیاهی: Window Capture (`method=0` خودکار) روی ClubGG فریم سیاه می‌داد و کاربر با هر سه روش دستی هم درستش نکرد. سورس رسمی `plugins/win-capture/game-capture.c` (master) بررسی شد: `capture_mode` رشته‌ای (`"window"`)، `window` با قالب title:class:exe، `priority` int با enum‏ CLASS=0/TITLE=1/EXE=2 (‏`libobs/util/windows/window-helpers.h`)، کلیدهای anti_cheat_hook و sli_compatibility.
