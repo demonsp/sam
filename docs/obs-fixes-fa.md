@@ -1,3 +1,12 @@
+## v71 — پنجره‌های minimize میزها خودکار restore می‌شوند
+
+کاربرwindowed بازی می‌کند و فول‌اسکرین نمی‌کند (و قبلاً هم مشکلی نداشته)؛ گله‌اش از راهنمای «میزها را minimize نکرده باز کن» بود. بررسی لانچر: شمارش پنجره‌ها یک میز minimize را جزو میزها حساب می‌کرد ولی Rect آن (−32000,−32000) بود؛ هم ترتیب Sort را به‌هم می‌زد (اول می‌نشست = Table 1) و هم چون پنجره‌ی minimize‌شده توسط ویندوز رندر نمی‌شود، Window Capture برایش فقط سیاه نشان می‌داد.
+
+- enumerator حالا برای هر پنجره `hwnd` و پرچم `iconic` (IsIconic) هم برمی‌گرداند (`Build-WinList`).
+- لانچر قبل از assign، هر پنجره‌ی میزِ iconic (به‌جز لابی) را با `ShowWindow(SW_RESTORE)` برمی‌گرداند، ۶۰۰ms صبر می‌کند و دوباره enumerate می‌کند تا Rect/Area واقعی برای sort و drop-largest استفاده شود. در گزارش با خط `Restored minimized table window: ...` ثبت می‌شود.
+- diagnose هم در dump پنجره‌ها `iconic=0/1` نشان می‌دهد.
+- فول‌اسکرین لازم نیست؛ capture روی پنجره‌ی windowed مثل قبل کار می‌کند. محدودیت باقی‌مانده فقط ذاتی است: minimize کردن میز **وسط** استریم رندرش را متوقف می‌کند تا restore شود.
+
 ## v70 — میزهای مشترک، صحنه‌های بدون میز/+AD، فیکس ریشه‌ای لانچر
 
 از DIAGNOSE-RESULT111 کاربر (روی پوشه‌ی قدیمی v67) علت قطعی خرابی START-OBS مشخص شد: خط وسط اجرا — `Exception setting "capture_audio": The property 'capture_audio' cannot be found on this object` روی هر فایل پکیج، و `RESULT: nothing assigned`. سورس‌های Table 2+ در فایل زنده‌ی قدیمی اصلاً خاصیت `capture_audio` نداشتند و انتساب مستقیم در PowerShell وقتی خاصیت نباشد استثنا پرتاب می‌کند؛ `Set-Prop` فقط برای چند خاصیت دیگر استفاده شده بود. در v70 هر سه خاصیت `window/priority/capture_audio` با Set-Prop ثبت می‌شوند.
