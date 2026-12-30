@@ -1,3 +1,10 @@
+## v64 — رفع سیاهی میز در صحنه (preview در Properties سالم، صحنه سیاه)
+
+- علت‌های یافت‌شده روی سورس‌های window_capture پکیج: (۱) کلید اشتباه `capture_cursor` به جای `cursor` واقعی OBS (سورس OBS: defaults cursor=true، client_area=true، method=AUTO) — یعنی کرسر همیشه روشن می‌ماند؛ (۲) method روی Automatic که بسته به کلاس پنجره BitBlt/WGC انتخاب می‌کند — روی ClubGG (Electron، رندر روی GPU و پنجره‌ی پوشیده پشت OBS) ناپایدار؛ (۳) Force SDR خاموش — با نمایشگر HDR/Advanced Color، WGC فریم HDR می‌دهد که در کانوس SDR OBS سیاه رندر می‌شود در حالی که preview خود سورس سالم است؛ (۴) repair لانچر فقط pos/bounds را ریست می‌کرد، نه scale/crop/rot/visible آیتم‌های آسیب‌دیده در فایل زنده.
+- فیکس: هر ۲۰ سورس میز در هر دو JSON (و هر دو شاخه‌ی assign در فایل زنده): `method=2` (WGC)، `client_area=true`، `force_sdr=true`، `cursor=false`، `priority=2`، صدا فقط Table 1. مقادیر enum از سورس رسمی OBS (plugins/win-capture/window-capture.c) تأیید شد: AUTO=0, BitBlt=1, WGC=2؛ کلیدها: method/cursor/client_area/force_sdr/capture_audio.
+- repair عمیق‌تر: ریست scale/rot/visible/crop_* هم برای آیتم‌های گروه GAME/CAMERAS، آیتم گروه‌ها و آیتم CHAT.
+- diagnose: dump تنظیمات کپچر هر سورس + خلاصه‌ی خطوط مرتبط از آخرین لاگ OBS.
+
 ## v63 — تعمیر خودکار layout در لانچر + میانبر دسکتاپ
 
 - گزارش کاربر: تکه‌های دوربین روی قاب چت (آیتم CAM جابه‌جا/تکراری در فایل زنده) + میزهای سیاه (احتمالاً بازشدن OBS خارج از لانچر بعد از تغییر عنوان میزها).
