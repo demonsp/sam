@@ -2,6 +2,18 @@
 
 ریپازیتوری پروژه‌ی استریم برند **SAM POKER** (تم قرمز/عنکبوتی/پوکر) برای OBS.
 
+## نسخه v55 آماده — رفع سیاه‌شدن تصویر بازی (ClubGG)
+
+**دانلود مستقیم ZIP کامل v55:**
+https://raw.githubusercontent.com/demonsp/sam/arena/13eef484-sam/releases/SAM-STREAM-READY-v55-FIXED.zip
+
+مسیر استفاده: Extract در پوشه‌ی تازه‌ی `Desktop\sam\SAM-STREAM-V55` → اجرای `INSTALL-EVERYTHING.bat` → ایمپورت کالکشن روی **پروفایل فعلی خودتان** → ایمپورت پروفایل Stream Deck XL → انتخاب وسایل → **فقط Start Stream**.
+
+تازه‌های v55:
+
+- **تبدیل هر ۲۰ سورس 🎮 GAME از Window Capture به Game Capture** با پیش‌تنظیم اختصاصی ClubGG (اسکیما از سورس رسمی obs-studio تأیید شد): `capture_mode="window"`، پنجره‌ی `::ClubGG.exe`، اولویت EXE (هر پنجره‌ی میز خودکار، بدون انتخاب دستی)، `anti_cheat_hook=true`، `sli_compatibility=true`. Window Capture روی ClubGG فریم سیاه می‌داد؛ Game Capture مسیر رندر خود بازی را می‌گیرد.
+- اگر روی یک کامپیوتر خاص باز هم سیاه بود: به‌روزرسانی OBS و درایور گرافیک ← اجرای ادمین برای OBS و ClubGG ← تنظیم گرافیک ویندوز روی High performance برای هر دو ← در نهایت Display Capture با برش Alt.
+
 ## نسخه v54 آماده — الرت کاملاً خودکار (فقط ۳ قدم از شما)
 
 **دانلود مستقیم ZIP کامل v54:**

@@ -1,3 +1,8 @@
+## v55 — تبدیل سورس‌های GAME به Game Capture اختصاصی ClubGG (رفع تصویر سیاه)
+
+- علت سیاهی: Window Capture (`method=0` خودکار) روی ClubGG فریم سیاه می‌داد و کاربر با هر سه روش دستی هم درستش نکرد. سورس رسمی `plugins/win-capture/game-capture.c` (master) بررسی شد: `capture_mode` رشته‌ای (`"window"`)، `window` با قالب title:class:exe، `priority` int با enum‏ CLASS=0/TITLE=1/EXE=2 (‏`libobs/util/windows/window-helpers.h`)، کلیدهای anti_cheat_hook و sli_compatibility.
+- تغییر: هر ۲۰ سورس window_capture ← game_capture با settings‏ {capture_mode:"window", window:"::ClubGG.exe", priority:2, anti_cheat_hook:true, sli_compatibility:true, بقیه false}؛ uuid/نام/گروه‌ها دست‌نخورده (رفع ارجاع سالم، uuid یکتا). ممیزی داخلی: ۸۸ سورس، بازی‌ها ۲۰، آیتم حل‌نشده صفر.
+
 ## v54 — خودکارسازی کامل: دیده‌بان کیف پول + شنونده‌ی توییچ + تنظیمات پنل
 
 - دیده‌بان کیف پول در سرور (stdlib): USDT-TRC20 از TronGrid (`/v2/accounts/{addr}/transactions/trc20?only_to=true`، قرارداد رسمی USDT، قیمت دلاری از token_info.price، کلید اختیاری tronApiKey)، BTC از Blockstream (`/api/address/{addr}/txs`، جمع خروجی‌های ورودی منهای self-spend، قیمت CoinGecko با کش ۱۰ دقیقه). اولین پول هر کیف پول فقط snapshot می‌شود (بدون پخش تاریخچه)؛ dedupe با txid در state. پارسرها توابع خالص‌اند و با نمونه‌های واقعی آفلاین تست شدند (شبکه‌ی سندباکس به TronGrid/Blockstream مسدود است؛ اتصال زنده روی PC کاربر انجام می‌شود).
