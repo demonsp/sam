@@ -1,3 +1,9 @@
+## v58 — لانچر فایل زنده‌ی کالکشن در AppData را ویرایش می‌کند (رفع باگ v57)
+
+- باگ v57: اسکریپت فقط JSONهای ریشه‌ی پکیج را ویرایش می‌کرد؛ OBS کالکشن ایمپورت‌شده را در `%APPDATA%\obs-studio\basic\scenes\<SceneCollection>.json` نگه می‌دارد و از فایل پکیج نمی‌خواند.
+- v58: نام کالکشن فعال از global.ini (`SceneCollection=`) خوانده می‌شود؛ همه‌ی JSONهای scenes (که game_capture+Table دارند) + JSONهای پکیج ویرایش می‌شوند. start-obs قبل از assign، OBS را با CloseMainWindow می‌بندد (poll تا 12 ثانیه؛ اگر بسته نشد abort با پیام فارسی/انگلیسی)، assign به‌صورت زیرپروسس جدا اجرا می‌شود (exit داخل اسکریپت فراخوانی‌شده با &، هاست را می‌کشد)، بعد OBS elevated باز می‌شود.
+- راستی‌آزمایی round-trip: تعداد سورس/صحنه و نام‌ها و settings دوربین‌ها قبل/بعد مقایسه می‌شود؛ در صورت مغایرت از .bak-tables برمی‌گردد. گزارش کامل در TABLE-ASSIGN-RESULT.txt.
+
 ## v57 — تخصیص خودکار پنجره‌های میز ClubGG + دوربین 720p50 + لانچر ضدخطا
 
 - علت میزهای سیاه: هر ۴ سورس Game Capture روی `::ClubGG.exe` با اولویت EXE بودند؛ OBS برای هر چهارتا همان اولین پنجره‌ی ClubGG را برمی‌گزاشت. راه‌حل: `assign-table-windows.ps1` با EnumWindows (P/Invoke) پنجره‌های قابل‌مشاهده‌ی ClubGG را فهرست می‌کند، پنجره‌های بزرگ (بیش از ۵۵٪ صفحه = لابی) را حذف و برحسب (Top,Left) مرتب می‌کند و عنوان‌ها را در سورس‌های «GAME · … · Table N» می‌نویسد (priority=TITLE=1)؛ قبل از OBS اجرا می‌شود (از start-obs.ps1)، بکاپ .bak-tables. نکته: ConvertTo-Json با Depth=100؛ یونیکد به‌صورت \uXXXX ذخیره می‌شود که OBS می‌خواند.
