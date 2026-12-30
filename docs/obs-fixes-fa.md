@@ -1,3 +1,11 @@
+## v85 — نگهبان میز زنده (OBS WebSocket): تشخیص میز در هر زمان
+
+- **نیاز کاربر:** «میزها را شاید قبل از باز کردن OBS باز نکنم؛ بتواند هر زمان تشخیص بدهد.» لانچر آفلاین فقط هنگام اجرا bind می‌کند؛ پاسخ درست watcher است، نه bind با exe-only (که همه‌ی اسلات‌ها را به اولین پنجره می‌بندد — باگ v55).
+- **سازوکار:** ‏START-OBS و install-profile قبل از لانچ OBS کانفیگ ‏obs-websocket را فعال می‌کنند (‎plugin_config/obs-websocket/config.json‎: ‏server_enabled=true، پورت ۴۴۵۵، auth_required=true، رمز تولیدشده در ‎SAM-WEBSOCKET.txt‎ پکیج، bind ‏127.0.0.1 در صورت پشتیبانی، بکاپ .sam-backup؛ اگر OBS باز باشد صریحاً به ران بعدی موکول می‌شود). بعد از لانچ موفق، start-obs نگهبان را مینیمایز استارت می‌کند (گارد تک‌نمونه با CIM).
+- **sam-table-watch.ps1:** هر ۲ ثانیه پنجره‌های ClubGG را با عین منطق assign می‌خواند (SamWinEnum کپی‌شده، حذف لابی با عنوان دقیق ClubGG، حذف بزرگ‌ترین‌ها تا ۴، restore مینیمایز، sort ‏Top,Left، فرمت ‎title::exe‎) و روی تغییر امضا، برای Table 1–4 تنظیمات زنده‌ی OBS را با GetSourceSettings/SetSourceSettings آپدیت می‌کند (فقط در صورت تفاوت؛ بقیه‌ی پراپرتی‌ها مثل capture_audio دست‌نخورده برمی‌گردند). اتصال، تنبل و با throttle ‏۱۰ ثانیه‌ای و لاگ حداقلی مدیریت می‌شود؛ در خطا reconnect خودکار.
+- **تست پروتکل:** سرور ساختگی obs-websocket در پایتون (WebSocket دستی + Hello/Identify با challenge/salt) در برابر آینه‌ی منطق نگهبان: auth درست، فقط تغییرات Set شدند (میز سومِ دیربازشده هم درست bind شد)، پراپرتی‌های hardening حفظ شدند: PASS. (PS در سندباکس قابل اجرا نیست؛ کد نگهبان ASCII خالص و از الگوهای استاندارد ClientWebSocket استفاده می‌کند و همه‌ی خطاهایش محصورند تا لانچر را خراب نکند.)
+- audit v85: ۴۳/۱۹۳، ۰ ایراد (spec بدون تغییر هندسه).
+
 ## v84 — ALL-IN-ONE.bat (یک کلیک) + بازبینی ترکیبی صحنه‌ی 07
 
 - **ALL-IN-ONE.bat جدید:** زنجیره‌ی کامل با یک دابل‌کلیک اجرا می‌شود: ‏install-profile.ps1 ← fix-paths.ps1 (مسیرها + اطمینان کالکشن + assign کامل شامل rebuild و canonical تک‌فایل v83 + فعال‌سازی + سینک THIS-PC) ← start-obs.ps1 (assign نهایی و لانچ OBS با UAC). وجود هر سه اسکریپت ارجاع‌شده و ترتیب اجرا در بات assert شد. در خطا (errorlevel) پیام و بازشدن TABLE-ASSIGN-RESULT.txt انجام می‌شود.
