@@ -1,3 +1,10 @@
+## v59 — دوربین Cover، میزها Window Capture، پرده‌ی ترنزیشن بدون هم‌پوشانی
+
+- دوربین: bounds_type آیتم‌های dshow_input از 2 (scale inner/fit → letterbox) به 3 (scale outer/cover) در هر ۳۶ آیتم؛ قاب کامل پر می‌شود.
+- میزها: Game Capture در حالت window برای پنجره‌های یک پروسس، هوک را روی اولین پنجره قفل می‌کرد (گزارش کاربر: تعویض دستی میز در Properties هم روی صفحه‌ی قبلی می‌ماند). سورس‌ها به window_capture ‏{window:"::ClubGG.exe", priority:2, capture_cursor:false} برگشتند؛ اسکریپت assign هر دو id را قبول می‌کند و عنوان‌ها را در فایل زنده می‌نویسد.
+- ترنزیشن: .panel width:54% → هم‌پوشانی ۸٪ وسط + #seam نورانی. اصلاح: width:50.5%، بافت silk با اندازه‌ی 1920px روی هر پرده (پیوسته در محل اتصال)، سایه‌ی لبه‌ی داخلی نرم، seam opacity=0. ویدیو از HTML با __setTime در Chromium (192 فریم PNG با آلفا) رندر و روی مشکی کامپوزیت + VP9 انکود شد (انکود آلفای VP9 در هر دو بیلد ffmpeg موجود نبود — تست‌شده: libvpx آلفا را سایلنت دراپ می‌کند؛ FFV1/ProRes لاسلس ۱۲۰MB+). فریم‌های خروجی نهایی decode و بازبینی شدند: بدون ستون وسط، بدون حلقه‌ی قرمز روشن.
+- DIAGNOSE.bat/diagnose.ps1: گزارش فقط‌خواندنی (پنجره‌های ClubGG، global.ini SceneCollection، اتصال فعلی همه‌ی GAMEها در فایل زنده و پکیج) در DIAGNOSE-RESULT.txt.
+
 ## v58 — لانچر فایل زنده‌ی کالکشن در AppData را ویرایش می‌کند (رفع باگ v57)
 
 - باگ v57: اسکریپت فقط JSONهای ریشه‌ی پکیج را ویرایش می‌کرد؛ OBS کالکشن ایمپورت‌شده را در `%APPDATA%\obs-studio\basic\scenes\<SceneCollection>.json` نگه می‌دارد و از فایل پکیج نمی‌خواند.
