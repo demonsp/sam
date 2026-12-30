@@ -1,3 +1,13 @@
+## v83 — علت «فقط 07 خراب / START-END ساده»: دوقلوی کهنه در scenes؛ اجبار تک‌فایل canonical
+
+- **اندازه‌گیری با رندر واقعی (headless Chromium، viewport ‏1920×1080):** اوورلی صحنه‌ی 07 ‎2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html‎: قاب گیم (26,164)+(26,592) ‏900×408، قاب دوربین (946,164)+(946,592) ‏420×408، قاب چت (1386,164) ‏508×836 — دقیقاً برابر آیتم‌های spec ‏07. اوورلی‌های ‎05-STARTING-B-CHAT/03-ENDING-CHAT/06-BREAK-B-CHAT.html‎: قاب چت ‎.win‎ در (1386,164) ‏508×836؛ آیتم چت spec در (1390,168) ‏500×828 داخل آن. نتیجه: spec در هر دو مورد درست است؛ چت START/END/BRB از قبل داخل خود اوورلی (قاب در HTML + آیتم چت هم‌مکان) انجام شده بود.
+- **علت باقی‌مانده:** OBS کالکشن فعال را با نام داخلی resolve می‌کند؛ چند فایل ‎*.json‎ با نام داخلی ‎SAM POKER READY‎ در ‎basic\scenes‎ (مثلاً فایل ایمپورت‌شده‌ی THIS-PC کنار SAM_POKER_READY.json) یعنی OBS ممکن است دوقلوی کهنه را باز کند که بازسازی روی فایل دیگری انجام شده. علائمش دقیقاً همین‌ها بود: صحنه‌های سالمِ فایل بازشده درست، 07 خراب و START/END/BRB ساده (چون در فایل کهنه‌ی کاربر از قبل همین‌طور بودند).
+- **رفع (assign):** ردیابی ‎$script:samAll‎ (همه فایل‌های overlap در scenes) و ‎$script:samBuilt‎ (موفق‌به‌نوشتن)؛ بعد از حلقه: کپی built به ‎SAM_POKER_READY.json‎ canonical، انتقال بقیه به ‎*.sam-old‎، ست‌کردن ‎SceneCollection=SAM POKER READY‎ در basic.ini (وقتی OBS بسته است، با بکاپ). اگر هیچ فایلی built نشود، چیزی جابه‌جا نمی‌شود (حذف فایل کاربر هرگز).
+- **هشدار مسیر:** اگر پوشه‌ی scenes پیدا نشود خط ‎WARNING ... NOT FOUND‎ در نتیجه چاپ می‌شود (OBS پرتابل/Store با کانفیگ دیگر) تا در دیاگنوز دیده شود.
+- **قابلیت مشاهده:** همه BATها ‏`FOLDER: %~dp0` چاپ می‌کنند؛ START-OBS.bat بعد از اجرا TABLE-ASSIGN-RESULT.txt را باز می‌کند. پوشه‌ی در حال اجرا باید SAM-STREAM-V83 باشد.
+- **شبیه‌سازی S4:** دو دوقلوی SAM خراب + Other.json → بعد از اجبار canonical: فقط SAM_POKER_READY.json ‏(برابر spec، deviceها حفظ) + ‏Other.json دست‌نخورده + دوقلو ‎.sam-old‎ + ‏ini فعال: PASS. سناریوی نبود canonical هم PASS.
+- audit v83: ۴۳/۱۹۳، ۰ ایراد (هندسه‌ی spec بدون تغییر).
+
 ## v82 — چک پیش‌انتشار کامل؛ تله‌ی write-skip بازسازی رفع شد
 
 - **چک درخواستی کاربر («قبل از نصب یک چک بکن»)** به‌صورت کامل اجرا شد: تطابق MD5 ‏pristine/main/کپی‌های ریپو، نبود ارجاع V79/V80 در اسکریپت‌ها و JSONها، ترتیب init ‏$report، وجود منطق بستن OBS، هر سه بلوک spec در diagnose، prefixهای fix-paths، محتوای ZIP (۱۸۱ ورودی، بدون THIS-PC/RESULT/backup)، و وجود هر ۸۹ هدف URL/media در spec داخل پکیج (۰ missing).
