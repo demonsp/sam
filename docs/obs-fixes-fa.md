@@ -1,3 +1,13 @@
+## v91 — تشخیص خودکار دوربین (PnP → OBS device_id) در لانچر و نگهبان زنده
+
+- **نیاز کاربر:** «خودش دوربین‌ها را تشخیص بده و خودکار اد بده». قبلاً CAMها device_id خالی داشتند و کاربر باید یک بار در OBS از Properties انتخاب می‌کرد (انتخابش در rebuild حفظ می‌شد).
+- **روش:** `Get-SamVideoDevices` در assign و watcher (و نسخه‌ی تشخیصی در diagnose) با `Get-PnpDevice -Class Camera` (fallback: کلاس‌های Camera/Image) دوربین‌های با وضعیت OK را می‌خواند و InstanceId را به فرمت مونیکر DirectShow خود OBS تبدیل می‌کند: `@device:pnp:\?\` + (lowercase + همه‌ی `\`ها به `#`) + `#{65e8773d-8f56-463c-b694-404a3340f172}`. دوربین‌های مجازی (OBS Virtual Camera / Studio Effects / نام Virtual) فقط وقتی استفاده می‌شوند که هیچ دوربین فیزیکی نباشد؛ dedupe بر اساس device_id.
+- **assign (آفلاین):** در Rebuild-FromSpec بعد از transplant انتخاب‌های قبلی، برای هر CAM با device_id خالی به‌ترتیب CAM 1..4 از لیست آزاد (device_idهایی که سورس دیگری استفاده نکرده) پر می‌شود؛ یادداشت هر تخصیص در TABLE-ASSIGN-RESULT.txt می‌آید. انتخاب دستی موجود هیچ‌وقت overwrite نمی‌شود.
+- **watcher (زنده):** ‏Apply-CameraAuto91 هر ۳۰ ثانیه (کش enumeration شصت‌ثانیه‌ای) تنظیمات CAM 1..4 را از OBS می‌خواند (GetInputSettings با fallback به GetSourceSettings) و اسلات‌های خالی را با SetInputSettings پر می‌کند؛ لاگ در TABLE-WATCH.log.
+- **diagnose:** بخش CAMERA AUTO-DETECT لیست دوربین‌های تشخیص‌داده‌شده و device_id فعلی هر CAM در فایل فعال را چاپ می‌کند تا جابه‌جایی احتمالی دو دوربین قابل دیدن باشد. محدودیت صادقانه: ترتیب خودکارsystem-order است؛ اگر CAM1/CAM2 کاربر برعکس از آب درآمد، یک بار در OBS عوضش می‌کند و از آن به بعد transplant حفظش می‌کند.
+- **تست‌ها:** mirror پایتون از تبدیل InstanceId و قوانین پرکردن (فقط خالی‌ها، حفظ دستی، رد مجازی، fallback مجازی) PASS؛ mirror چیدمان v90 روی v91 PASS؛ audit و full-audit صفر ایراد. ZIP ‏‎SAM-STREAM-READY-v91-FIXED.zip‎ ‏۱۸۴ ورودی، ‏34,362,758 بایت، MD5 ‏`9a8ed5c7d715c7bd6a829046f90b2973`.
+- روی ویندوز کاربر اجرا نشده (سندباکس PowerShell ندارد)؛ معیار پذیرش: ALL-IN-ONE روی v91 ← در TABLE-ASSIGN-RESULT.txt خطوط Camera auto-detected ← هر دو دوربین در 07 تصویر دارند.
+
 ## v90 — علت واقعی spill دوربین: bounds_type=3 کلیپ نمی‌کند (رندر 725px در اسلات 420px)؛ کراپ وسط‌چین همه‌ی CAMها
 
 - **شواهد (اسکرین‌شات‌های کاربر روی v89، صحنه‌ی 07):** گیم درست شده بود ولی فید CAM1/CAM2 از قاب چپ/راست بیرون می‌زد؛ داخل سوراخ Table و CHAT هم کناره‌های تصویر دوربین دیده می‌شد و گوشه‌های فید از کادر رد می‌شدند. در صحنه‌ی 03 (اسکرین‌شات آخر کاربر) همه‌چیز تمیز بود.
