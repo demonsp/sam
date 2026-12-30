@@ -1,0 +1,4 @@
+version=v96
+url=https://raw.githubusercontent.com/demonsp/sam/arena/13eef484-sam/releases/SAM-STREAM-READY-v96-FIXED.zip
+md5=bbe0549a1dab352d880b62c5f260d34e
+size=34361369
