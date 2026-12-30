@@ -1,3 +1,9 @@
+## v57 — تخصیص خودکار پنجره‌های میز ClubGG + دوربین 720p50 + لانچر ضدخطا
+
+- علت میزهای سیاه: هر ۴ سورس Game Capture روی `::ClubGG.exe` با اولویت EXE بودند؛ OBS برای هر چهارتا همان اولین پنجره‌ی ClubGG را برمی‌گزاشت. راه‌حل: `assign-table-windows.ps1` با EnumWindows (P/Invoke) پنجره‌های قابل‌مشاهده‌ی ClubGG را فهرست می‌کند، پنجره‌های بزرگ (بیش از ۵۵٪ صفحه = لابی) را حذف و برحسب (Top,Left) مرتب می‌کند و عنوان‌ها را در سورس‌های «GAME · … · Table N» می‌نویسد (priority=TITLE=1)؛ قبل از OBS اجرا می‌شود (از start-obs.ps1)، بکاپ .bak-tables. نکته: ConvertTo-Json با Depth=100؛ یونیکد به‌صورت \uXXXX ذخیره می‌شود که OBS می‌خواند.
+- دوربین: frame_interval از 333333 (30fps) به 200000 (50fps) و رزولوشن سفارشی 1280x720 — سینک با برق ۵۰ هرتز و رفع استروب. آیتم‌های CAM از قبل bounds_type=2 (fill) بودند.
+- لانچر: transcript به %TEMP%\sam-start-obs.log، بدنه‌ی try/catch، فال‌بک bat به اجرای مستقیم obs64.exe با RunAs؛ مسیر Steam هم در جست‌وجو اضافه شد.
+
 ## v56 — دائمی‌کردن فیکس‌های سیستم + لانچر START-OBS
 
 - `apply-system-fixes.ps1`: ‏RUNASADMIN در ‏AppCompatFlags\Layers برای obs64.exe (حفظ توکن‌های قبلی)، ‏GpuPreference=2 در UserGpuPreferences برای OBS و ClubGG (جست‌وجوی خودکار مسیر ClubGG؛ در حالت Quick فقط پروسس در حال اجرا)، GameBar AllowAutoGameMode/AutoGameModeEnabled و GameDVR AppCaptureEnabled = 1، هشدار نسخه‌ی OBS < 32. همه HKCU و try/catch (نصب هرگز fail نمی‌شود). از install-profile.ps1 به‌عنوان قدم ۳ صدا زده می‌شود.
