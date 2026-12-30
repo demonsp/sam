@@ -295,9 +295,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -320,7 +320,7 @@
       "crop_top": 0,
       "crop_right": 86,
       "crop_bottom": 0,
-      "id": 4,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -331,7 +331,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -367,9 +367,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -392,7 +392,7 @@
       "crop_top": 0,
       "crop_right": 86,
       "crop_bottom": 0,
-      "id": 6,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -730,117 +730,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 6,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -863,7 +755,7 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 7,
+      "id": 9,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -874,7 +766,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -910,9 +802,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -935,7 +827,115 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 9,
+      "id": 7,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 6,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -1237,9 +1237,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -1262,7 +1262,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 5,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -1273,7 +1273,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -1309,9 +1309,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -1334,7 +1334,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 5,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -1636,117 +1636,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -1769,7 +1661,7 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 6,
+      "id": 8,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -1780,7 +1672,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -1816,9 +1708,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -1841,7 +1733,115 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 8,
+      "id": 6,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -2107,9 +2107,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -2132,7 +2132,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 2,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -2143,7 +2143,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -2179,9 +2179,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -2204,7 +2204,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 4,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -2470,117 +2470,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 2,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -2603,7 +2495,7 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 5,
+      "id": 7,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -2614,7 +2506,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -2650,9 +2542,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -2675,7 +2567,115 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 7,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -3506,8 +3506,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/21-FOUR-TABLES.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/21-FOUR-TABLES.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/21-FOUR-TABLES.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/21-FOUR-TABLES.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3535,8 +3535,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3564,8 +3564,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/20-THREE-TABLES.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/20-THREE-TABLES.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/20-THREE-TABLES.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/20-THREE-TABLES.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3593,8 +3593,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3622,8 +3622,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/19-TWO-TABLES.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/19-TWO-TABLES.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/19-TWO-TABLES.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/19-TWO-TABLES.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3651,8 +3651,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3680,8 +3680,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/00-TRANSITION.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/00-TRANSITION.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/00-TRANSITION.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/00-TRANSITION.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -4125,8 +4125,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -4193,9 +4193,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -4218,7 +4218,7 @@
       "crop_top": 0,
       "crop_right": 31,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -4229,7 +4229,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -4265,9 +4265,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -4290,7 +4290,7 @@
       "crop_top": 0,
       "crop_right": 31,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -4481,8 +4481,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -4549,117 +4549,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 1,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 2,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -4682,7 +4574,7 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 4,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -4693,7 +4585,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -4729,9 +4621,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -4754,7 +4646,115 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 6,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 1,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -5051,8 +5051,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 454,
     "height": 388,
     "css": "",
@@ -5080,8 +5080,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 454,
     "height": 288,
     "css": "",
@@ -5109,8 +5109,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 592,
     "height": 366,
     "css": "",
@@ -5138,8 +5138,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 680,
     "height": 400,
     "css": "",
@@ -5167,8 +5167,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 592,
     "height": 366,
     "css": "",
@@ -5196,8 +5196,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -5225,8 +5225,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -5254,8 +5254,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -5283,7 +5283,7 @@
    "versioned_id": "ffmpeg_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/99-FULL-PACK/assets/music/starting-01.ogg",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/99-FULL-PACK/assets/music/starting-01.ogg",
     "looping": true,
     "restart_on_activate": true,
     "clear_on_media_end": false,
@@ -5309,7 +5309,7 @@
    "versioned_id": "ffmpeg_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/99-FULL-PACK/assets/music/ending-01.ogg",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/99-FULL-PACK/assets/music/ending-01.ogg",
     "looping": true,
     "restart_on_activate": true,
     "clear_on_media_end": false,
@@ -5335,7 +5335,7 @@
    "versioned_id": "ffmpeg_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/99-FULL-PACK/assets/music/break-04.ogg",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/99-FULL-PACK/assets/music/break-04.ogg",
     "looping": true,
     "restart_on_activate": true,
     "clear_on_media_end": false,
@@ -5361,8 +5361,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/ALERTS/sam-alerts.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/ALERTS/sam-alerts.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/ALERTS/sam-alerts.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/ALERTS/sam-alerts.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -5390,8 +5390,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -5458,9 +5458,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -5483,7 +5483,7 @@
       "crop_top": 0,
       "crop_right": 459,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -5494,7 +5494,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -5530,9 +5530,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -5555,7 +5555,7 @@
       "crop_top": 0,
       "crop_right": 459,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -5746,8 +5746,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/AD-PLACEHOLDER.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/AD-PLACEHOLDER.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/AD-PLACEHOLDER.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/AD-PLACEHOLDER.html",
     "width": 368,
     "height": 140,
     "css": "",
@@ -5775,8 +5775,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -5804,8 +5804,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -5836,7 +5836,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
+      "name": "🎥 FRAME 1 · CAM 1",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
@@ -6052,8 +6052,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -6084,7 +6084,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
+      "name": "🎥 FRAME 1 · CAM 1",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
@@ -6264,8 +6264,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -6293,8 +6293,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -6325,43 +6325,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 26.0,
-       "y": 397.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 658.0,
-       "y": 370.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -6387,6 +6351,42 @@
       "crop_right": 0,
       "crop_bottom": 0,
       "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 397.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 658.0,
+       "y": 370.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -6577,8 +6577,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -6609,43 +6609,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 26.0,
-       "y": 322.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 924.0,
-       "y": 520.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 1,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -6671,6 +6635,42 @@
       "crop_right": 1,
       "crop_bottom": 0,
       "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 322.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 924.0,
+       "y": 520.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -6825,8 +6825,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -6854,8 +6854,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -6886,14 +6886,14 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "name": "🎥 FRAME 3 · CAM 3",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 26.0,
-       "y": 202.0
+       "x": 365.0,
+       "y": 592.0
       },
       "scale": {
        "x": 1.0,
@@ -6911,7 +6911,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 0,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -6922,7 +6922,7 @@
       }
      },
      {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -6958,14 +6958,14 @@
       }
      },
      {
-      "name": "CAM 3",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 365.0,
-       "y": 592.0
+       "x": 26.0,
+       "y": 202.0
       },
       "scale": {
        "x": 1.0,
@@ -6983,7 +6983,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 2,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -7174,8 +7174,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7206,13 +7206,13 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "name": "🎥 FRAME 3 · CAM 3",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 26.0,
+       "x": 1284.0,
        "y": 410.0
       },
       "scale": {
@@ -7231,7 +7231,7 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 0,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -7242,7 +7242,7 @@
       }
      },
      {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -7278,13 +7278,13 @@
       }
      },
      {
-      "name": "CAM 3",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 1284.0,
+       "x": 26.0,
        "y": 410.0
       },
       "scale": {
@@ -7303,7 +7303,7 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 2,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -7458,8 +7458,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -7487,8 +7487,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7519,50 +7519,14 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 26.0,
-       "y": 202.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 658.0,
-       "y": 370.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "name": "🎥 FRAME 4 · CAM 4",
+      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 704.0,
-       "y": 202.0
+       "y": 592.0
       },
       "scale": {
        "x": 1.0,
@@ -7580,7 +7544,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -7591,7 +7555,7 @@
       }
      },
      {
-      "name": "CAM 3",
+      "name": "🎥 FRAME 3 · CAM 3",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
@@ -7627,14 +7591,14 @@
       }
      },
      {
-      "name": "CAM 4",
-      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 704.0,
-       "y": 592.0
+       "y": 202.0
       },
       "scale": {
        "x": 1.0,
@@ -7652,7 +7616,43 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 202.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 658.0,
+       "y": 370.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -7843,8 +7843,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7875,50 +7875,14 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 225.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 725.0,
-       "y": 408.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 1,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "name": "🎥 FRAME 4 · CAM 4",
+      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 970.0,
-       "y": 164.0
+       "y": 592.0
       },
       "scale": {
        "x": 1.0,
@@ -7936,7 +7900,7 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -7947,7 +7911,7 @@
       }
      },
      {
-      "name": "CAM 3",
+      "name": "🎥 FRAME 3 · CAM 3",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
@@ -7983,14 +7947,14 @@
       }
      },
      {
-      "name": "CAM 4",
-      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 970.0,
-       "y": 592.0
+       "y": 164.0
       },
       "scale": {
        "x": 1.0,
@@ -8008,7 +7972,43 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 225.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 725.0,
+       "y": 408.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -8310,9 +8310,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -8335,7 +8335,7 @@
       "crop_top": 0,
       "crop_right": 86,
       "crop_bottom": 0,
-      "id": 4,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -8346,7 +8346,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -8382,9 +8382,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -8407,7 +8407,7 @@
       "crop_top": 0,
       "crop_right": 86,
       "crop_bottom": 0,
-      "id": 6,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -8781,117 +8781,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 6,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -8914,7 +8806,7 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 7,
+      "id": 9,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -8925,7 +8817,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -8961,9 +8853,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -8986,7 +8878,115 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 9,
+      "id": 7,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 6,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -9324,9 +9324,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -9349,7 +9349,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 5,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -9360,7 +9360,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -9396,9 +9396,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -9421,7 +9421,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 5,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -9759,117 +9759,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1432.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 462.0,
-       "y": 250.0
-      },
-      "crop_left": 0,
-      "crop_top": 13,
-      "crop_right": 0,
-      "crop_bottom": 14,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -9892,7 +9784,7 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 6,
+      "id": 8,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -9903,7 +9795,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -9939,9 +9831,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -9964,7 +9856,115 @@
       "crop_top": 13,
       "crop_right": 0,
       "crop_bottom": 14,
-      "id": 8,
+      "id": 6,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1432.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 462.0,
+       "y": 250.0
+      },
+      "crop_left": 0,
+      "crop_top": 13,
+      "crop_right": 0,
+      "crop_bottom": 14,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -10266,9 +10266,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -10291,7 +10291,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 2,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -10302,7 +10302,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -10338,9 +10338,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -10363,7 +10363,7 @@
       "crop_top": 0,
       "crop_right": 63,
       "crop_bottom": 0,
-      "id": 4,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -10665,117 +10665,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 2,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -10798,7 +10690,7 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 5,
+      "id": 7,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -10809,7 +10701,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -10845,9 +10737,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -10870,7 +10762,115 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 7,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -11868,9 +11868,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -11893,7 +11893,7 @@
       "crop_top": 0,
       "crop_right": 31,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -11904,7 +11904,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -11940,9 +11940,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -11965,7 +11965,7 @@
       "crop_top": 0,
       "crop_right": 31,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -12231,117 +12231,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 1,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2 · main",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 2,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 3 · main",
+      "name": "🎥 FRAME 2 · CAM 3 (alt hidden)",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": false,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 946.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 420.0,
-       "y": 408.0
-      },
-      "crop_left": 269,
-      "crop_top": 0,
-      "crop_right": 270,
-      "crop_bottom": 0,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
-      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -12364,7 +12256,7 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 4,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -12375,7 +12267,7 @@
       }
      },
      {
-      "name": "CAM 1 · second",
+      "name": "🎥 FRAME 2 · CAM 1 (alt hidden)",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": false,
       "locked": false,
@@ -12411,9 +12303,9 @@
       }
      },
      {
-      "name": "CAM 3 · second",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -12436,7 +12328,115 @@
       "crop_top": 0,
       "crop_right": 270,
       "crop_bottom": 0,
-      "id": 6,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": false,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 946.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 420.0,
+       "y": 408.0
+      },
+      "crop_left": 269,
+      "crop_top": 0,
+      "crop_right": 270,
+      "crop_bottom": 0,
+      "id": 1,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -12702,9 +12702,9 @@
       }
      },
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
+      "name": "🎥 FRAME 1 · CAM 3 (alt hidden)",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "visible": false,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -12727,7 +12727,7 @@
       "crop_top": 0,
       "crop_right": 459,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -12738,7 +12738,7 @@
       }
      },
      {
-      "name": "CAM 2 · main",
+      "name": "🎥 FRAME 1 · CAM 2 (alt hidden)",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": false,
       "locked": false,
@@ -12774,9 +12774,9 @@
       }
      },
      {
-      "name": "CAM 3 · main",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
-      "visible": false,
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
@@ -12799,7 +12799,7 @@
       "crop_top": 0,
       "crop_right": 459,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -13029,7 +13029,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
+      "name": "🎥 FRAME 1 · CAM 1",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
@@ -13284,7 +13284,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
+      "name": "🎥 FRAME 1 · CAM 1",
       "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
@@ -13503,43 +13503,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 26.0,
-       "y": 397.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 658.0,
-       "y": 370.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -13565,6 +13529,42 @@
       "crop_right": 0,
       "crop_bottom": 0,
       "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 397.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 658.0,
+       "y": 370.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -13794,43 +13794,7 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 26.0,
-       "y": 322.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 924.0,
-       "y": 520.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 1,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -13856,6 +13820,42 @@
       "crop_right": 1,
       "crop_bottom": 0,
       "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 322.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 924.0,
+       "y": 520.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -14049,14 +14049,14 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "name": "🎥 FRAME 3 · CAM 3",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 26.0,
-       "y": 202.0
+       "x": 365.0,
+       "y": 592.0
       },
       "scale": {
        "x": 1.0,
@@ -14074,7 +14074,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 0,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -14085,7 +14085,7 @@
       }
      },
      {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -14121,14 +14121,14 @@
       }
      },
      {
-      "name": "CAM 3",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 365.0,
-       "y": 592.0
+       "x": 26.0,
+       "y": 202.0
       },
       "scale": {
        "x": 1.0,
@@ -14146,7 +14146,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 2,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -14376,13 +14376,13 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "name": "🎥 FRAME 3 · CAM 3",
+      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 26.0,
+       "x": 1284.0,
        "y": 410.0
       },
       "scale": {
@@ -14401,7 +14401,7 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 0,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -14412,7 +14412,7 @@
       }
      },
      {
-      "name": "CAM 2",
+      "name": "🎥 FRAME 2 · CAM 2",
       "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
@@ -14448,13 +14448,13 @@
       }
      },
      {
-      "name": "CAM 3",
-      "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 1284.0,
+       "x": 26.0,
        "y": 410.0
       },
       "scale": {
@@ -14473,7 +14473,7 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 2,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -14667,50 +14667,14 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 26.0,
-       "y": 202.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 658.0,
-       "y": 370.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "name": "🎥 FRAME 4 · CAM 4",
+      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 704.0,
-       "y": 202.0
+       "y": 592.0
       },
       "scale": {
        "x": 1.0,
@@ -14728,7 +14692,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -14739,7 +14703,7 @@
       }
      },
      {
-      "name": "CAM 3",
+      "name": "🎥 FRAME 3 · CAM 3",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
@@ -14775,14 +14739,14 @@
       }
      },
      {
-      "name": "CAM 4",
-      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 704.0,
-       "y": 592.0
+       "y": 202.0
       },
       "scale": {
        "x": 1.0,
@@ -14800,7 +14764,43 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 202.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 658.0,
+       "y": 370.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -15030,50 +15030,14 @@
     "custom_size": false,
     "items": [
      {
-      "name": "CAM 1",
-      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 225.0,
-       "y": 164.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 3,
-      "bounds_align": 0,
-      "bounds_crop": false,
-      "bounds": {
-       "x": 725.0,
-       "y": 408.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 1,
-      "crop_bottom": 0,
-      "id": 0,
-      "group_item_backup": false,
-      "scale_filter": "lanczos",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {
-       "color-preset": 1,
-       "color": "#802D7DE8"
-      }
-     },
-     {
-      "name": "CAM 2",
-      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "name": "🎥 FRAME 4 · CAM 4",
+      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 970.0,
-       "y": 164.0
+       "y": 592.0
       },
       "scale": {
        "x": 1.0,
@@ -15091,7 +15055,7 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 1,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -15102,7 +15066,7 @@
       }
      },
      {
-      "name": "CAM 3",
+      "name": "🎥 FRAME 3 · CAM 3",
       "source_uuid": "5c3718bc-7d26-46b2-be48-63733f7cd9c9",
       "visible": true,
       "locked": false,
@@ -15138,14 +15102,14 @@
       }
      },
      {
-      "name": "CAM 4",
-      "source_uuid": "f6cd89e0-d90e-4b65-a922-ef0a9b21dd07",
+      "name": "🎥 FRAME 2 · CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 970.0,
-       "y": 592.0
+       "y": 164.0
       },
       "scale": {
        "x": 1.0,
@@ -15163,7 +15127,43 @@
       "crop_top": 0,
       "crop_right": 1,
       "crop_bottom": 0,
-      "id": 3,
+      "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "🎥 FRAME 1 · CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 225.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 3,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 725.0,
+       "y": 408.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 1,
+      "crop_bottom": 0,
+      "id": 0,
       "group_item_backup": false,
       "scale_filter": "lanczos",
       "blend_method": "default",
@@ -15354,8 +15354,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/21-FOUR-TABLES-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15383,8 +15383,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15412,8 +15412,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/20-THREE-TABLES-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15441,8 +15441,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15470,8 +15470,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/19-TWO-TABLES-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15499,8 +15499,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15528,8 +15528,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15557,8 +15557,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15586,8 +15586,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15615,8 +15615,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15644,8 +15644,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15673,8 +15673,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15702,8 +15702,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15731,8 +15731,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15760,8 +15760,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15789,8 +15789,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15818,8 +15818,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15847,8 +15847,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -15876,8 +15876,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15905,8 +15905,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -15934,8 +15934,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/03-ENDING-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/03-ENDING-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/03-ENDING-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/03-ENDING-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -15963,8 +15963,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/CHAT/chat-fallback.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/CHAT/chat-fallback.html",
     "width": 500,
     "height": 828,
     "css": "",
@@ -15992,8 +15992,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -16021,8 +16021,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -16050,8 +16050,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/08-NEW-TABLE-LAYOUTS/22-ALERTS-TEST-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -16079,7 +16079,7 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": false,
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V91/ALERTS/sam-alerts.html?test=1",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V92/ALERTS/sam-alerts.html?test=1",
     "width": 1920,
     "height": 1080,
     "css": "",
