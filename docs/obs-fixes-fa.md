@@ -1,3 +1,9 @@
+## v65 — سخت‌گیرانه‌سازی کپچر روی همه‌ی سورس‌ها (نه فقط میزهای باز)
+
+- گزارش کاربر: تغییر دستی Automatic→Modern (WGC) روی یک سورس، صحنه‌ی همان سورس را درست کرد ولی بقیه سیاه ماندند؛ حق هم داشت. هر Table یک سورس مستقل OBS است (۲۰ عدد) و Properties فقط همان یکی را تغییر می‌دهد.
+- فیکس: در assign، سخت‌گیرانه‌سازی (method=2, client_area, force_sdr, cursor=false, priority=2, capture_audio فقط Table 1، حذف capture_cursor قدیمی) برای همه‌ی سورس‌های window_capture با نام Table N انجام می‌شود، مستقل از اینکه پنجره‌اش این ران باز باشد یا نه؛ انتساب پنجره فقط اگر باز باشد. شمارنده‌های جدا (assigned/hardened) و شرط نوشتن فایل به‌روز شد.
+- نکته‌ی جانبی از اسکرین‌شات: زوم/پن خودِ کانوس پیش‌نمایش به‌هم ریخته بود (میز ۳ بیرون کادر) — فقط view است؛ راه‌حل: راست‌کلیک پیش‌نمایش ← Preview Scaling ← Scale to Window.
+
 ## v64 — رفع سیاهی میز در صحنه (preview در Properties سالم، صحنه سیاه)
 
 - علت‌های یافت‌شده روی سورس‌های window_capture پکیج: (۱) کلید اشتباه `capture_cursor` به جای `cursor` واقعی OBS (سورس OBS: defaults cursor=true، client_area=true، method=AUTO) — یعنی کرسر همیشه روشن می‌ماند؛ (۲) method روی Automatic که بسته به کلاس پنجره BitBlt/WGC انتخاب می‌کند — روی ClubGG (Electron، رندر روی GPU و پنجره‌ی پوشیده پشت OBS) ناپایدار؛ (۳) Force SDR خاموش — با نمایشگر HDR/Advanced Color، WGC فریم HDR می‌دهد که در کانوس SDR OBS سیاه رندر می‌شود در حالی که preview خود سورس سالم است؛ (۴) repair لانچر فقط pos/bounds را ریست می‌کرد، نه scale/crop/rot/visible آیتم‌های آسیب‌دیده در فایل زنده.
