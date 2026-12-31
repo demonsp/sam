@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAM POKER — گالری ایده‌های تازهٔ ۴ (v136)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0204;color:#f5e9ea;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 18px 70px}
+  h1{font-size:25px;margin:0 0 4px;color:#ffb3b9}
+  .hint{color:#d8b7bc;font-size:14px;margin:0 0 8px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:18px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  .idea{background:#150409;border:1px solid #571824;border-radius:16px;padding:16px}
+  .idea h2{font-size:17px;margin:0 0 10px;color:#ffb3b9}
+  .idea h2 .no{display:inline-block;background:#c81e35;color:#fff;border-radius:8px;padding:0 9px;margin-left:6px;font-size:14px}
+  .cap{font-size:13.5px;color:#d8b7bc;margin:10px 2px 0}
+  .cap b{color:#ffb3b9}
+  .st{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid rgba(255,55,55,.45);
+    background:radial-gradient(120% 75% at 50% 0%,rgba(255,45,45,.15),rgba(0,0,0,0) 55%),linear-gradient(160deg,#1c0509,#070103 62%,#150309)}
+  .crn{position:absolute;width:96px;height:70px;opacity:.55;pointer-events:none;background:radial-gradient(ellipse 100% 100% at 0% 0%,rgba(255,120,120,.4) 0%,transparent 70%)}
+  .crn.tl{top:0;left:0}.crn.tr{top:0;right:0;transform:scaleX(-1)}.crn.bl{bottom:0;left:0;transform:scaleY(-1)}.crn.br{bottom:0;right:0;transform:scale(-1)}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,80,80,.06);line-height:1;pointer-events:none}
+  .wm{position:absolute;top:6%;right:5.5%;font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:clamp(15px,2.4vw,26px);letter-spacing:.07em;color:#fff;text-shadow:0 0 16px rgba(255,30,30,.65)}
+  .wm b{color:#ff3b4e}
+  .bebas{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif}
+  .card{position:absolute;background:radial-gradient(130% 60% at 50% 0%,rgba(255,45,45,.16),rgba(0,0,0,0) 60%),linear-gradient(165deg,#21060b,#0b0204 55%,#190409);
+    border:1px solid rgba(255,55,55,.55);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.55),inset 0 0 44px rgba(0,0,0,.7)}
+  .lbl{letter-spacing:.3em;color:#ffb3b9;text-shadow:0 0 10px rgba(255,0,0,.6)}
+  .big{color:#fff;text-shadow:0 0 20px rgba(255,30,30,.85);line-height:1.1}
+  .row{display:flex;justify-content:space-between;font-size:clamp(10px,1.5vw,16px);padding:3px 2px;border-bottom:1px dashed rgba(255,120,120,.25);color:#f3dfe2}
+  .row b{color:#ff8080}
+  h3.ch{margin:0 0 8px;text-align:center;font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;letter-spacing:.3em;color:#ffb3b9;font-size:clamp(12px,1.8vw,19px)}
+  @keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.15)}}
+  @keyframes flash49{0%,100%{opacity:1}50%{opacity:.25}}
+  .ctr{left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;padding:4% 6%}
+  /* 1 new table flash */
+  .nt{width:64%}
+  .nt .t{font-size:clamp(20px,3.6vw,42px);color:#fff;text-shadow:0 0 24px rgba(255,30,30,.9);animation:flash49 1.2s ease-in-out infinite}
+  /* 2 hands tonight */
+  .hd{width:56%}
+  .hd .n{font-size:clamp(24px,4.2vw,48px)}
+  /* 3 bubble */
+  .bb{width:64%;border-color:rgba(255,150,150,.85)}
+  .bb .t{font-size:clamp(20px,3.6vw,42px);color:#ff5a6e;text-shadow:0 0 24px rgba(255,30,30,.95);animation:beat 1s ease-in-out infinite}
+  /* 4 hall of fame */
+  .hf{width:62%}
+  /* 5 challenge */
+  .cq{width:66%}
+  .cq .bar{height:14px;border-radius:7px;background:rgba(255,120,120,.2);overflow:hidden;margin-top:10px}
+  .cq .bar i{display:block;height:100%;width:66%;background:linear-gradient(90deg,#c81e35,#ff5a6e,#ffb3b9)}
+  /* 6 session timer */
+  .se{width:56%}
+  .se .n{font-size:clamp(22px,3.8vw,44px)}
+  /* 7 follower goal */
+  .fg{width:68%}
+  .fg .bar{height:16px;border-radius:8px;background:rgba(255,120,120,.2);overflow:hidden;margin-top:10px}
+  .fg .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c81e35,#ff5a6e,#ffb3b9);transition:width 1.4s ease}
+  /* 8 AFK */
+  .af{width:60%}
+  .af .t{font-size:clamp(26px,4.6vw,54px);letter-spacing:.18em}
+  /* 9 clip now */
+  .cp{width:62%}
+  .cp .t{font-size:clamp(20px,3.8vw,44px);color:#ff5a6e;text-shadow:0 0 24px rgba(255,30,30,.95);animation:flash49 1s ease-in-out infinite}
+  /* 10 emote wall */
+  .ew{left:4%;right:4%;bottom:7%;padding:3% 4%;display:flex;justify-content:space-around;font-size:clamp(18px,3vw,34px)}
+  /* 11 back countdown */
+  .bk{width:58%}
+  .bk .n{font-size:clamp(30px,5.4vw,62px);letter-spacing:.08em}
+  /* 12 launcher guard */
+  .lg{width:68%}
+  .lg .t{font-size:clamp(16px,2.6vw,30px);color:#fff}
+  .lg .ok{color:#53fc18;text-shadow:0 0 14px #53fc18}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>گالری ایده‌های تازهٔ ۴ — دور v136</h1>
+  <p class="hint">دستهٔ چهارم ایده‌های نو (شماره‌گذاری از ۱). این دور ایده‌ی «چراغ وضعیت میزها» با راه‌حل کامل «صحنهٔ بین میزها» ساخته و داخل پکیج آمد (پیش‌نمایشش جدا در چت هست). هیچ‌کدام از این ۱۲ تا داخل پکیج نیستند؛ انتخاب‌های گالری‌های ۱ تا ۳ هم بازند.</p>
+
+  <div class="grid">
+
+  <div class="idea"><h2><span class="no">۱</span>فلش «میز جدید باز شد»</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr nt"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">TABLE 2 OPENED</div><div class="t bebas">میز جدید! ♠</div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px)">NLH 50/100 — GOOD LUCK</div></div></div>
+    <p class="cap">لحظه‌ای که میز بعدی از لابی باز می‌شود، یک فلش کوتاه برندمحور روی صفحه می‌درخشد (از همان وضعیت زنده‌ی v136). (از واچر می‌آید.)</p></div>
+
+  <div class="idea"><h2><span class="no">۲</span>دست‌های بازی‌شدهٔ امشب (Hands Tonight)</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr hd"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">HANDS PLAYED TONIGHT</div><div class="n big bebas" id="hdN">312</div></div></div>
+    <p class="cap">شمارنده‌ی دست‌هایی که امشب بازی شده؛ عدد پیشرفت استریم را نشان می‌دهد (با دکمه/خودکار از واچر پنجره‌ها).</p></div>
+
+  <div class="idea"><h2><span class="no">۳</span>هشدار «نزدیک پولیم!» (Bubble)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr bb"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">ON THE BUBBLE ⚠</div><div class="t bebas">نزدیک پولیم!</div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px)">3 PLAYERS TO THE MONEY</div></div></div>
+    <p class="cap">وقتی فقط چند نفر تا جایزه فاصله است، صحنه خودش این هشدار را نشان می‌دهد (به شمارنده‌ی بازیکنان گالری ۱ وصل می‌شود).</p></div>
+
+  <div class="idea"><h2><span class="no">۴</span>تابلوی افتخار (Hall of Fame)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn bl"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr hf"><h3 class="ch">HALL OF FAME</h3>
+        <div class="row"><span>🏆 بزرگ‌ترین برد — ARIA</span><b>48,000,000 T</b></div>
+        <div class="row"><span>♠ بهترین کامبک — KAVEH</span><b>+12.4M</b></div>
+        <div class="row"><span>♥ طولانی‌ترین استریم</span><b>6:42:10</b></div>
+      </div></div>
+    <p class="cap">رکوردهای ماندگار روی ENDING؛ تاریخچه‌ی کانال را جلوی چشم می‌آورد و برای کلیپ/استوری خوراک خوبی است.</p></div>
+
+  <div class="idea"><h2><span class="no">۵</span>چالش امشب (Tonight's Challenge)</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr cq"><div class="lbl bebas" style="font-size:clamp(11px,1.7vw,18px)">TONIGHT'S CHALLENGE</div><div style="font-size:clamp(13px,2vw,22px);color:#fff;margin-top:6px">۳ برد پشت سر هم = جایزه ویژه 🎁</div><div class="bar"><i></i></div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px);margin-top:8px">۲ از ۳ — ادامه داره…</div></div></div>
+    <p class="cap">چالش شبانه با نوار پیشرفت؛ چت را درگیر «برد بعدی» می‌کند. متن چالش و جایزه از تنظیمات ساده.</p></div>
+
+  <div class="idea"><h2><span class="no">۶</span>تایمر مدت استریم (Session Timer)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr se"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">STREAMING FOR</div><div class="n big bebas" id="seT">02:14:37</div></div></div>
+    <p class="cap">از لحظه‌ی شروع استریم می‌شمارد؛ حس «چقدره داریم بازی می‌کنیم» و رکورد جلسه را زنده نگه می‌دارد.</p></div>
+
+  <div class="idea"><h2><span class="no">۷</span>نوار هدف فالوئر (کنار هدف مالی)</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr fg"><div class="lbl bebas" style="font-size:clamp(11px,1.7vw,18px)">FOLLOWER GOAL — ۷۳٪</div><div class="bar"><i id="fgBar"></i></div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px);margin-top:8px">۷۳۰ از ۱٬۰۰۰ فالوئر</div></div></div>
+    <p class="cap">هدف مالی در کانفیگ هست؛ این نسخه‌ی جدا برای فالوئر است (دو نوار هم‌زمان). اعداد از تنظیمات ساده.</p></div>
+
+  <div class="idea"><h2><span class="no">۸</span>کارت Away (وقتی دور از کیبوردی)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn bl"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr af"><div class="t bebas big">AWAY ♠</div><div class="lbl bebas" style="font-size:clamp(10px,1.4vw,15px)">برمی‌گردم — چت رو نگه دارید!</div></div></div>
+    <p class="cap">وقتی دست از بازی می‌کشی (غذا/استراحت سریع)، یک کارت تمیز روی صحنه می‌آید به‌جای نمای خشک دسکتاپ. با هات‌کی روشن/خاموش.</p></div>
+
+  <div class="idea"><h2><span class="no">۹</span>فلش «الان کلیپ کن!» (Clip-Now)</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr cp"><div class="lbl bebas" style="font-size:clamp(11px,1.7vw,18px)">CLIP IT! 🎬</div><div class="t bebas">این لحظه رو کلیپ کن!</div></div></div>
+    <p class="cap">لحظه‌های طلایی را با یک دکمه فلش می‌زند تا بیننده/ادیتور دقیق بداند کجا را برش بزند (به Replay Buffer OBS وصل می‌شود).</p></div>
+
+  <div class="idea"><h2><span class="no">۱۰</span>دیوار ایموت (Emote Wall)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="slide" style="position:absolute;left:0;right:0;bottom:0">
+      <div class="card ew" style="position:relative;left:auto;top:auto;transform:none"><span>🕷️</span><span>♠</span><span>♥</span><span>♦</span><span>♣</span><span>🕷️</span><span>♠</span></div></div></div>
+    <p class="cap">وقتی هایپ چت به اوج رسید، ردیف ایموت‌های برند (عنکبوت/خال‌ها) پایین صفحه می‌رقصد؛ جشن بصری لحظه‌های بزرگ.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۱</span>شمارش «برمی‌گردیم» از وقفه (Back in 10…)</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr bk"><div class="lbl bebas" style="font-size:clamp(11px,1.7vw,18px)">BACK IN</div><div class="n big bebas" id="bkN">10</div></div></div>
+    <p class="cap">۱۰ ثانیه‌ی آخر وقفه با شمارش بزرگ روی BRB؛ بیننده دقیقاً می‌داند کی برگردی و دست از دست نمی‌رود.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۲</span>نگهبان خودکار لانچر (نسخهٔ آینده)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ctr lg"><div class="t">🛡️ لانچر شناسایی شد — پوشش برند فعال است</div><div class="lbl bebas" style="font-size:clamp(10px,1.4vw,15px);margin-top:8px"><span class="ok">●</span> GAME CAPTURE COVERED — STREAM SAFE</div></div></div>
+    <p class="cap">قدم بعدیِ ایده‌ی و136: اگر عنوان پنجره‌ی میز «لانچر» شد، واچر خودش صحنه‌ی بین میزها را در OBS عوض/نمایان کند — تو حتی کات هم نمی‌زنی. نیازمند تست روی ویندوز واقعی، برای همین فعلاً «ایده» است.</p></div>
+
+  </div>
+  <p class="hint" style="margin-top:26px">شماره‌ی هر ایده‌ای را که پسندیدی بگو (مثلاً «گالری ۴، شماره ۶») تا کامل بسازمش و داخل پکیج بگذارم. انتخاب‌های گالری‌های ۱ تا ۳ هم بازند.</p>
+</div>
+<script>
+(function(){try{
+  var pad=function(x){return (x<10?'0':'')+x;};
+  var seS=2*3600+14*60+37, seEl=document.getElementById('seT');
+  if(seEl) setInterval(function(){ seS++; seEl.textContent=pad(Math.floor(seS/3600))+':'+pad(Math.floor(seS%3600/60))+':'+pad(seS%60); },1000);
+  var hd=312, hdEl=document.getElementById('hdN');
+  if(hdEl) setInterval(function(){ if(Math.random()<0.5){ hd++; hdEl.textContent=hd; } },3000);
+  var fg=document.getElementById('fgBar');
+  if(fg) requestAnimationFrame(function(){ fg.style.width='73%'; });
+  var bk=10, bkEl=document.getElementById('bkN');
+  if(bkEl) setInterval(function(){ bk=bk<=0?10:bk-1; bkEl.textContent=bk; },1000);
+}catch(e){}})();
+</script>
+</body>
+</html>
