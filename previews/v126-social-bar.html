@@ -16,9 +16,12 @@
   .embers i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ff5a3c;opacity:.7;animation:float 9s ease-in-out infinite}
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-46px)}}
   .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:20px}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,42,60,.10);pointer-events:none;line-height:1;z-index:0}
+  .suit.spade{top:4%;right:5%;font-size:110px}
+  .suit.heart{bottom:5%;left:5%;font-size:76px}
   .brandmark{display:flex;align-items:center;gap:14px;direction:ltr}
-  .brandmark .ring{width:58px;height:58px;border-radius:50%;border:2px solid #ff2a3c;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#5a0d16,#200408);box-shadow:0 0 24px rgba(255,42,60,.45),inset 0 0 14px rgba(255,42,60,.35)}
-  .brandname{font-family:'Arial Black',Arial,sans-serif;font-size:30px;letter-spacing:.24em;color:#fff;text-shadow:0 0 18px rgba(255,42,60,.65)}
+  .brandmark .ring{width:58px;height:58px;border-radius:50%;border:3px dashed rgba(255,240,240,.92);outline:2px solid #ff2a3c;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#5a0d16,#200408);box-shadow:0 0 24px rgba(255,42,60,.45),inset 0 0 14px rgba(255,42,60,.35)}
+  .brandname{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:29px;letter-spacing:.30em;color:#fff;text-shadow:0 0 18px rgba(255,42,60,.65)}
   .brandname span{color:#ff2a3c}
   /* ===== the proposed piece: glass social bar ===== */
   .socialbar{position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;max-width:96%;gap:12px;direction:ltr;padding:16px 20px;border-radius:20px;
@@ -33,7 +36,7 @@
   .sep{width:1px;height:34px;background:linear-gradient(transparent,rgba(255,90,105,.6),transparent)}
   .chip{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:13px;cursor:pointer;user-select:none;
     background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);color:#eef1f4;text-decoration:none;
-    font:600 15px Arial,sans-serif;white-space:nowrap;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,opacity .3s ease}
+    font-family:'Bebas Neue','Arial Narrow',Arial,sans-serif;font-size:17px;letter-spacing:.10em;white-space:nowrap;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,opacity .3s ease}
   .chip svg{width:19px;height:19px;fill:#fff;flex:none;filter:drop-shadow(0 0 6px rgba(255,255,255,.35))}
   .chip .net{font-weight:800;letter-spacing:.06em}
   .chip .hnd{color:#ffb3ba;font-weight:400}
@@ -82,6 +85,7 @@
       <i style="left:78%;top:70%;animation-delay:.7s"></i><i style="left:86%;top:82%;animation-delay:2.1s"></i>
       <i style="left:64%;top:86%;animation-delay:2.8s"></i><i style="left:36%;top:88%;animation-delay:1.9s"></i>
     </div>
+    <div class="suit spade">&#9824;</div><div class="suit heart">&#9829;</div>
     <div class="centercol">
       <div class="brandmark">
         <div class="ring">

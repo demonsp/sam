@@ -16,7 +16,7 @@
   .web.br{bottom:-40px;right:-40px;transform:rotate(180deg)}
   .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px 20px 90px}
   .ring{width:64px;height:64px;border-radius:50%;border:2px solid #ff2a3c;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#5a0d16,#200408);box-shadow:0 0 24px rgba(255,42,60,.45)}
-  .bigtitle{font-family:'Arial Black',Arial,sans-serif;font-size:44px;letter-spacing:.18em;color:#fff;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.65)}
+  .bigtitle{font-family:'Bebas Neue','Arial Narrow','Arial Black',Arial,sans-serif;font-size:52px;letter-spacing:.22em;color:#fff;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.65)}
   .bigtitle span{color:#ff2a3c}
   .smalline{font:600 14px Arial;letter-spacing:.3em;color:#ff8a94}
   /* bottom strip — mirrors package .socials (theme.css) */
@@ -27,7 +27,7 @@
   .socialbar::after{content:"";position:absolute;top:0;bottom:0;left:-170px;width:120px;background:linear-gradient(100deg,transparent,rgba(255,120,130,.16),transparent);transform:skewX(-18deg);animation:shine 6s ease-in-out infinite;pointer-events:none}
   @keyframes shine{0%,55%{left:-170px}85%,100%{left:112%}}
   .s-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:13px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);
-    color:#eef1f4;font:600 14px Arial,sans-serif;white-space:nowrap;animation:rise .55s cubic-bezier(.2,.8,.25,1) backwards}
+    color:#eef1f4;font-family:'Bebas Neue','Arial Narrow',Arial,sans-serif;font-size:16px;letter-spacing:.10em;white-space:nowrap;animation:rise .55s cubic-bezier(.2,.8,.25,1) backwards}
   .s-chip .net{font-weight:800;letter-spacing:.05em}
   .s-chip[data-net="twitch"] .net{color:#b98cff}
   .s-chip[data-net="kick"] .net{color:#53fc18}
@@ -36,6 +36,9 @@
   .s-chip .hnd{color:#ffb3ba;font-weight:400}
   .s-chip:nth-child(1){animation-delay:.05s}.s-chip:nth-child(2){animation-delay:.17s}.s-chip:nth-child(3){animation-delay:.29s}
   @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,42,60,.10);pointer-events:none;line-height:1}
+  .suit.spade{top:5%;right:4%;font-size:96px}
+  .suit.heart{bottom:12%;left:4%;font-size:66px}
   .msgchips{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;max-width:96%}
   .note{max-width:860px;font-size:12.5px;line-height:2;color:#93a0aa;text-align:center}
   .note b{color:#ffb3ba}
@@ -49,6 +52,7 @@
   <div class="stage">
     <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
     <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <div class="suit spade">&#9824;</div><div class="suit heart">&#9829;</div>
     <div class="centercol">
       <div class="ring"><svg width="36" height="36" viewBox="0 0 24 24" fill="#ff2a3c"><path d="M12 2l1.2 4.2L17 3.4l-.6 4.4L20.5 6l-2.7 3.5 4.2 1-4.2 1 2.7 3.5-4.1-1.8.6 4.4-3.8-2.8L12 21l-1.2-6.2-3.8 2.8.6-4.4-4.1 1.8 2.7-3.5-4.2-1 4.2-1L3.5 6l4.1 1.8L7 3.4l3.8 2.8z"/></svg></div>
       <div class="bigtitle">STARTING <span>SOON</span></div>
@@ -65,6 +69,7 @@
   <div class="stage">
     <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.8 6a1.2 1.2 0 1 1-1.2 1.2A1.2 1.2 0 0 1 17.8 6z"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
     <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <div class="suit spade">&#9824;</div><div class="suit heart">&#9829;</div>
     <div class="centercol">
       <div class="ring"><svg width="36" height="36" viewBox="0 0 24 24" fill="#ff2a3c"><path d="M12 2l1.2 4.2L17 3.4l-.6 4.4L20.5 6l-2.7 3.5 4.2 1-4.2 1 2.7 3.5-4.1-1.8.6 4.4-3.8-2.8L12 21l-1.2-6.2-3.8 2.8.6-4.4-4.1 1.8 2.7-3.5-4.2-1 4.2-1L3.5 6l4.1 1.8L7 3.4l3.8 2.8z"/></svg></div>
       <div class="bigtitle">SHORT <span>BREAK</span></div>
@@ -81,6 +86,7 @@
   <div class="stage">
     <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
     <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <div class="suit spade">&#9824;</div><div class="suit heart">&#9829;</div>
     <div class="centercol">
       <div class="ring"><svg width="36" height="36" viewBox="0 0 24 24" fill="#ff2a3c"><path d="M12 2l1.2 4.2L17 3.4l-.6 4.4L20.5 6l-2.7 3.5 4.2 1-4.2 1 2.7 3.5-4.1-1.8.6 4.4-3.8-2.8L12 21l-1.2-6.2-3.8 2.8.6-4.4-4.1 1.8 2.7-3.5-4.2-1 4.2-1L3.5 6l4.1 1.8L7 3.4l3.8 2.8z"/></svg></div>
       <div class="bigtitle">THANK <span>YOU</span></div>

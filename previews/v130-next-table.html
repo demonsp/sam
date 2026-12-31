@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>پیش‌نمایش ایده v130 — کارت «میز بعدی» SAM POKER</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#060607;font-family:Tahoma,Arial,sans-serif;color:#f0f2f4;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+  h1{font-size:19px;font-weight:700;margin-bottom:6px}
+  .sub{font-size:13px;color:#9aa3ab;margin-bottom:22px;text-align:center;line-height:1.9}
+  .stage{position:relative;width:min(1180px,96vw);aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid #3a1116;
+    background:radial-gradient(ellipse 90% 70% at 50% 35%,#3d0a10 0%,#1c0508 55%,#0a0a0c 100%);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .web{position:absolute;width:320px;height:320px;opacity:.15;pointer-events:none}
+  .web.tl{top:-40px;left:-40px}
+  .web.br{bottom:-40px;right:-40px;transform:rotate(180deg)}
+  .embers i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ff5a3c;opacity:.7;animation:float 9s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-46px)}}
+  .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:20px;transform-origin:center center}
+  /* ===== the proposed piece: fully SAM POKER branded next-table card ===== */
+  .ntcard{position:relative;width:min(800px,93%);direction:ltr;padding:20px 28px 34px;border-radius:24px;overflow:hidden;
+    background:linear-gradient(160deg,rgba(52,9,15,.90),rgba(16,4,7,.95));
+    border:1px solid rgba(255,42,60,.75);
+    box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 40px -8px rgba(255,42,60,.75),inset 0 1px 0 rgba(255,255,255,.10);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .ntcard::after{content:"";position:absolute;top:0;bottom:0;left:-180px;width:130px;
+    background:linear-gradient(100deg,transparent,rgba(255,120,130,.12),transparent);transform:skewX(-18deg);animation:shine 4.6s ease-in-out infinite;pointer-events:none}
+  @keyframes shine{0%,50%{left:-180px}82%,100%{left:115%}}
+  .ntcard.pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.25) both}
+  @keyframes pop{0%{opacity:0;transform:scale(.84) translateY(20px)}60%{transform:scale(1.03)}100%{opacity:1;transform:scale(1)}}
+  .cweb{position:absolute;width:190px;height:190px;opacity:.30;pointer-events:none}
+  .cweb.tl{top:-24px;left:-24px}
+  .cweb.br{bottom:-24px;right:-24px;transform:rotate(180deg)}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,42,60,.12);pointer-events:none;line-height:1}
+  .suit.diamond{top:6px;right:20px;font-size:84px}
+  .suit.club{bottom:30px;left:20px;font-size:58px}
+  .toprow{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;position:relative;z-index:2}
+  .wordmark{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:17px;letter-spacing:.42em;color:#fff;text-shadow:0 0 14px rgba(255,42,60,.8)}
+  .wordmark b{color:#ff2a3c}
+  .tierpill{font:800 10.5px Arial;letter-spacing:.22em;color:#ffd7db;border:2px dashed rgba(255,255,255,.75);border-radius:999px;padding:6px 14px;background:rgba(255,42,60,.16)}
+  .mainrow{display:flex;align-items:center;gap:24px;position:relative;z-index:2}
+  .medal{width:96px;height:96px;flex:none;border-radius:50%;display:grid;place-items:center;
+    background:radial-gradient(circle at 35% 30%,#7a1220,#2a0409 75%);
+    border:6px dashed rgba(255,240,240,.92);
+    box-shadow:0 0 30px -4px rgba(255,42,60,.8),inset 0 0 18px rgba(0,0,0,.65)}
+  .medal .glyph{font-family:Georgia,serif;font-size:46px;color:#fff;line-height:1;text-shadow:0 2px 10px rgba(255,42,60,.9)}
+  .texts{min-width:0}
+  .kicker{font:700 13px Arial;letter-spacing:.34em;color:#ff8a94;margin-bottom:7px}
+  .title{font-family:'Arial Black',Arial,sans-serif;font-size:38px;line-height:1;letter-spacing:.04em;color:#fff;text-shadow:0 4px 22px rgba(0,0,0,.65),0 0 18px rgba(255,42,60,.45)}
+  .subline{margin-top:9px;font:400 16px Arial;color:#d8dde3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .subline b{color:#fff}
+  .ribbon{position:absolute;left:0;right:0;bottom:0;height:27px;display:flex;align-items:center;justify-content:center;
+    font:800 10.5px Arial;letter-spacing:.32em;color:#fff;background:linear-gradient(90deg,#6d0a1a,#e01e35 50%,#6d0a1a)}
+  .chiprow-demo{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;direction:ltr}
+  .typebtn{background:#1a0d10;color:#ffd7db;border:1px solid #6e1b25;border-radius:999px;padding:9px 20px;font:700 13px Tahoma,Arial;cursor:pointer;transition:all .15s}
+  .typebtn:hover{border-color:#ff5560;color:#fff}
+  .typebtn.on{background:#c2142c;border-color:#ff5560;color:#fff;box-shadow:0 0 16px -4px #ff2a3c}
+  .note{max-width:780px;margin-top:18px;font-size:12.5px;line-height:2;color:#93a0aa;text-align:center}
+  .note b{color:#ffb3ba}
+</style>
+</head>
+<body>
+  <h1>پیش‌نمایش ایده‌ی v130 — کارت «میز بعدی»</h1>
+  <p class="sub">کارت اطلاع‌رسان برای صفحه‌های شروع/استراحت: میز بعدی کدام است و بازی چیست — کاملاً با هویت SAM POKER (چیپ پوکر، تار، خال ورق، تم قرمز).<br>هنوز وارد پکیج نشده؛ با دکمه‌ها مدل میز را عوض کنید.</p>
+
+  <div class="stage" id="stage">
+    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <div class="embers">
+      <i style="left:12%;top:72%;animation-delay:0s"></i><i style="left:22%;top:80%;animation-delay:1.4s"></i>
+      <i style="left:78%;top:70%;animation-delay:.7s"></i><i style="left:86%;top:82%;animation-delay:2.1s"></i>
+      <i style="left:64%;top:86%;animation-delay:2.8s"></i><i style="left:36%;top:88%;animation-delay:1.9s"></i>
+    </div>
+    <div class="centercol">
+      <!-- ===== proposed SAM POKER next-table card (demo data) ===== -->
+      <div class="ntcard pop" id="card">
+        <svg class="cweb tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1.2"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+        <svg class="cweb br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1.2"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+        <div class="suit diamond">&#9830;</div>
+        <div class="suit club">&#9827;</div>
+        <div class="toprow">
+          <div class="wordmark">SAM<b>POKER</b></div>
+          <div class="tierpill" id="tierpill">NLH 1/2</div>
+        </div>
+        <div class="mainrow">
+          <div class="medal"><div class="glyph" id="glyph">&#9824;</div></div>
+          <div class="texts">
+            <div class="kicker">NEXT TABLE</div>
+            <div class="title" id="title">FEATURE TABLE</div>
+            <div class="subline" id="subline"><b>NLH 1/2</b> • 6-max • starting right after the break</div>
+          </div>
+        </div>
+        <div class="ribbon">SAM POKER • GOOD LUCK</div>
+      </div>
+      <div class="chiprow-demo">
+        <button class="typebtn on" data-type="feature">فیچر تیبل</button>
+        <button class="typebtn" data-type="final">فاینال تیبل</button>
+        <button class="typebtn" data-type="cash">کش گیم</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="note">کاربرد پیشنهادی: کارت کوچکی در صفحه‌های شروع و استراحت که بگوید میز بعدی چیست (نام میز، بازی و بلایندها) تا بیننده بداند چه چیزی در راه است. متن‌ها در نسخه‌ی واقعی از تنظیمات می‌آیند. اگر تأیید کنید، با همین هویت کامل برند (چیپ پوکر، تار، خال ورق، قرمز) ساخته می‌شود؛ پیش‌نمایش‌های قبلی سر جایشان هستند تا انتخاب کنی.</p>
+
+<script>
+  var TYPES={
+    feature:{glyph:'&#9824;',title:'FEATURE TABLE',sub:'<b>NLH 1/2</b> • 6-max • starting right after the break',pill:'NLH 1/2'},
+    final:{glyph:'&#9829;',title:'FINAL TABLE',sub:'<b>6 players left</b> • payouts climbing • hold tight',pill:'FINAL 6'},
+    cash:{glyph:'&#9830;',title:'CASH GAME',sub:'<b>PLO 2/5</b> • deep stacks • no clock, just poker',pill:'PLO 2/5'}
+  };
+  var card=document.getElementById('card');
+  function setType(name){
+    var T=TYPES[name]; if(!T) return;
+    document.getElementById('glyph').innerHTML=T.glyph;
+    document.getElementById('title').textContent=T.title;
+    document.getElementById('subline').innerHTML=T.sub;
+    document.getElementById('tierpill').textContent=T.pill;
+    document.querySelectorAll('.typebtn').forEach(function(b){b.classList.toggle('on',b.dataset.type===name);});
+    card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop');
+  }
+  document.querySelectorAll('.typebtn').forEach(function(b){b.addEventListener('click',function(){setType(b.dataset.type);});});
+  function fitPreview(){
+    var st=document.getElementById('stage'), col=st.querySelector('.centercol');
+    col.style.transform='';
+    var natW=Math.max(card.offsetWidth,320), natH=col.scrollHeight;
+    var s=Math.min(1,(st.clientWidth*0.97)/natW,(st.clientHeight*0.94)/natH);
+    col.style.transform='scale('+s+')';
+  }
+  window.addEventListener('resize',fitPreview); fitPreview(); setTimeout(fitPreview,350);
+</script>
+</body>
+</html>
