@@ -21,7 +21,7 @@
   .brandname{font-family:'Arial Black',Arial,sans-serif;font-size:30px;letter-spacing:.24em;color:#fff;text-shadow:0 0 18px rgba(255,42,60,.65)}
   .brandname span{color:#ff2a3c}
   /* ===== the proposed piece: glass social bar ===== */
-  .socialbar{position:relative;display:flex;align-items:center;gap:12px;direction:ltr;padding:16px 20px;border-radius:20px;
+  .socialbar{position:relative;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;max-width:96%;gap:12px;direction:ltr;padding:16px 20px;border-radius:20px;
     background:linear-gradient(160deg,rgba(38,10,14,.78),rgba(12,8,10,.86));
     border:1px solid rgba(255,65,85,.45);
     box-shadow:0 18px 44px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(0,0,0,.4);
@@ -61,7 +61,7 @@
 </head>
 <body>
   <h1>پیش‌نمایش ایده‌ی v126 — نوار اجتماعی شیشه‌ای</h1>
-  <p class="sub">یک قطعه‌ی طراحی برای صفحات شروع / پایان / استراحت؛ هنوز وارد پکیج نشده و فقط برای نظر شماست.<br>روی هر چیپ کلیک کنید تا حالت خاموش/روشن (مثل تنظیم on/off) را ببینید.</p>
+  <p class="sub">یک قطعه‌ی طراحی برای صفحات شروع / پایان / استراحت؛ تأیید شد و در v127 وارد پکیج شد (با رفع مشکل بیرون‌زدگی از کادر).<br>روی هر چیپ کلیک کنید تا حالت خاموش/روشن (مثل تنظیم on/off) را ببینید.</p>
 
   <div class="stage play" id="stage">
     <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1">
@@ -114,7 +114,7 @@
     <button class="btn" id="replay">بازپخش انیمیشن ورود</button>
     <button class="btn" id="toggleAll">خاموش/روشن همه</button>
   </div>
-  <p class="note">اگر این مدل را تأیید کنید، دور بعد نوار اجتماعی صفحات شروع/پایان/استراحت با همین ظاهر جایگزین می‌شود و هندل‌ها/خاموش‌روشن‌ها مثل الان از <b>SETTINGS-EASY</b> و ‏user-settings.js‏ می‌آیند (یوتیوب طبق پیش‌فرض فعلی خاموش می‌ماند). اگر نه، همین پیش‌نمایش فقط در پوشه‌ی ‏previews‏ می‌ماند و هیچ فایلی از پکیج دست نمی‌خورد.</p>
+  <p class="note">این مدل تأیید شد و در v127 نوار اجتماعی صفحات شروع/پایان/استراحت با همین ظاهر جایگزین شد؛ هندل‌ها/خاموش‌روشن‌ها مثل قبل از <b>SETTINGS-EASY</b> و ‏user-settings.js‏ می‌آیند (یوتیوب طبق پیش‌فرض فعلی خاموش می‌ماند). این فایل به‌عنوان سابقه‌ی پیش‌نمایش می‌ماند؛ نسخه‌ی اصلی داخل پکیج، در ‏theme.css‏ و ‏config.js‏ است.</p>
 
 <script>
   var stage=document.getElementById('stage');
@@ -127,6 +127,17 @@
   document.getElementById('toggleAll').addEventListener('click',function(){
     document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('off');});
   });
+
+  /* v127 fix: fit the composition to the stage so nothing overflows the frame */
+  function fitPreview(){
+    var st=document.getElementById('stage'), col=st.querySelector('.centercol');
+    col.style.transform='';
+    var natW=Math.max(st.querySelector('.socialbar').offsetWidth, st.querySelector('.brandmark').offsetWidth, 320);
+    var natH=col.scrollHeight;
+    var s=Math.min(1,(st.clientWidth*0.97)/natW,(st.clientHeight*0.94)/natH);
+    col.style.transform='scale('+s+')';
+  }
+  window.addEventListener('resize',fitPreview); fitPreview(); setTimeout(fitPreview,350);
 </script>
 </body>
 </html>
