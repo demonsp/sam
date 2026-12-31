@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>SAM Transitions Pack - Player</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; font-family: Tahoma, sans-serif; }
+  #vid { width: 100vw; height: 100vh; object-fit: contain; background: #000; }
+  #bar {
+    position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%);
+    display: flex; gap: 8px; align-items: center; z-index: 5;
+  }
+  button {
+    background: rgba(20, 8, 10, 0.85); color: #ffd7de; border: 1px solid #a33;
+    border-radius: 22px; padding: 9px 18px; font-family: Tahoma, sans-serif; font-size: 14px; cursor: pointer;
+  }
+  button:hover { background: #7a1622; }
+  #name { color: #ffb3c0; font-size: 14px; text-shadow: 0 1px 4px #000; min-width: 180px; text-align: center; }
+</style>
+</head>
+<body>
+<video id="vid" playsinline></video>
+<div id="bar">
+  <button id="prevBtn">قبلی</button>
+  <span id="name"></span>
+  <button id="nextBtn">بعدی</button>
+  <button id="soundBtn">صدا: خاموش</button>
+  <button id="replayBtn">پخش دوباره</button>
+</div>
+<script>
+(function () {
+  var LIST = [
+    ['01-spider/spider-transition.webm', '🕷️ عنکبوت و تار'],
+    ['02-cards-fan/cards-fan.webm', '🃏 فن کارت‌ها (آس‌ها)'],
+    ['03-chip-cascade/chip-cascade.webm', '🎰 آبشار چیپ‌ها'],
+    ['04-felt-dive/felt-dive.webm', '🎲 شیرجه روی میز پوکر'],
+    ['05-royal-slam/royal-slam.webm', '♠️ رویال فلش'],
+    ['06-brand-emblem/brand-emblem.webm', '✨ لوگوی برند SAM']
+  ];
+  var vid = document.getElementById('vid');
+  var nameEl = document.getElementById('name');
+  var soundBtn = document.getElementById('soundBtn');
+  var idx = Math.max(0, Math.min(LIST.length - 1, parseInt(new URLSearchParams(location.search).get('n') || '0', 10) || 0));
+  var soundOn = false;
+  function load(i) {
+    idx = (i + LIST.length) % LIST.length;
+    vid.src = LIST[idx][0];
+    vid.muted = !soundOn;
+    nameEl.textContent = LIST[idx][1] + '  (' + (idx + 1) + '/' + LIST.length + ')';
+    vid.currentTime = 0;
+    vid.play().catch(function () {});
+  }
+  vid.addEventListener('ended', function () { load(idx + 1); });
+  document.getElementById('nextBtn').addEventListener('click', function () { load(idx + 1); });
+  document.getElementById('prevBtn').addEventListener('click', function () { load(idx - 1); });
+  document.getElementById('replayBtn').addEventListener('click', function () { vid.currentTime = 0; vid.play().catch(function () {}); });
+  soundBtn.addEventListener('click', function () {
+    soundOn = !soundOn;
+    vid.muted = !soundOn;
+    soundBtn.textContent = soundOn ? 'صدا: روشن' : 'صدا: خاموش';
+    if (soundOn) vid.play().catch(function () {});
+  });
+  vid.addEventListener('click', function () { load(idx + 1); });
+  load(idx);
+})();
+</script>
+</body>
+</html>

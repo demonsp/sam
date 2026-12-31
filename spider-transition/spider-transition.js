@@ -3,7 +3,7 @@
 // synced synthesized sound. Plays on load, on click, and on StreamElements
 // donation/follow/sub/cheer/member events. ?loop=1 loops, ?silent=1 mutes.
 (function () {
-  var DUR = 4.6, T_DESC = 1.7, T_SHOOT = 1.9, T_HOLD = 3.2, T_RET = 4.0;
+  var DUR = 5.0, T_DESC = 2.3, T_SHOOT = 2.58, T_HOLD = 3.55, T_RET = 4.35;
   var stage = document.getElementById('spiderStage');
   var img = document.getElementById('spiderImg');
   if (!stage || !img) return;
@@ -54,21 +54,21 @@
     s.connect(f); f.connect(g); g.connect(master); s.start(t0); s.stop(t0 + T_DESC + 0.05);
     tone(t0, T_DESC, 240, 620, 'sine', 0.04);
     // heartbeat thumps right before the shot
-    [1.52, 1.70].forEach(function (tb) { tone(t0 + tb, 0.2, 62, 34, 'sine', 0.5); });
+    [2.12, 2.36].forEach(function (tb) { tone(t0 + tb, 0.2, 62, 34, 'sine', 0.5); });
     // thwip at the shot
     var s2 = noiseSrc(), f2 = filt('highpass', 2500, 0, 0, t0 + T_SHOOT), g2 = gEnv(t0 + T_SHOOT, 0.6, 0.22);
     s2.connect(f2); f2.connect(g2); g2.connect(master); s2.start(t0 + T_SHOOT); s2.stop(t0 + T_SHOOT + 0.25);
     tone(t0 + T_SHOOT, 0.22, 1650, 270, 'sine', 0.16);
     // boom + splat on lens impact
-    tone(t0 + 2.02, 0.95, 72, 27, 'sine', 0.85);
-    var s3 = noiseSrc(), f3 = filt('lowpass', 220, 0, 0, t0 + 2.02), g3 = gEnv(t0 + 2.02, 0.45, 0.7);
-    s3.connect(f3); f3.connect(g3); g3.connect(master); s3.start(t0 + 2.02); s3.stop(t0 + 2.75);
-    var s4 = noiseSrc(), f4 = filt('highpass', 3000, 0, 0, t0 + 2.0), g4 = gEnv(t0 + 2.0, 0.45, 0.2);
-    s4.connect(f4); f4.connect(g4); g4.connect(master); s4.start(t0 + 2.0); s4.stop(t0 + 2.22);
+    tone(t0 + 2.74, 0.95, 72, 27, 'sine', 0.85);
+    var s3 = noiseSrc(), f3 = filt('lowpass', 220, 0, 0, t0 + 2.74), g3 = gEnv(t0 + 2.74, 0.45, 0.7);
+    s3.connect(f3); f3.connect(g3); g3.connect(master); s3.start(t0 + 2.74); s3.stop(t0 + 3.45);
+    var s4 = noiseSrc(), f4 = filt('highpass', 3000, 0, 0, t0 + 2.72), g4 = gEnv(t0 + 2.72, 0.45, 0.2);
+    s4.connect(f4); f4.connect(g4); g4.connect(master); s4.start(t0 + 2.72); s4.stop(t0 + 2.94);
     // shimmer pings
-    [1568, 2093, 2637, 3136].forEach(function (fq, j) { tone(t0 + 2.12 + j * 0.07, 0.55, fq, fq, 'sine', 0.05); });
+    [1568, 2093, 2637, 3136].forEach(function (fq, j) { tone(t0 + 2.85 + j * 0.07, 0.55, fq, fq, 'sine', 0.05); });
     // web-stretch creaks
-    [[2.3, 1400, 600], [2.62, 1100, 420], [2.92, 900, 380]].forEach(function (c) {
+    [[3.0, 1400, 600], [3.25, 1100, 420]].forEach(function (c) {
       tone(t0 + c[0], 0.2, c[1], c[2], 'triangle', 0.06);
     });
     // retract zip + silk ping
