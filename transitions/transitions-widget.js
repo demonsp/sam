@@ -34,31 +34,53 @@ var VOLUME = 1.0; // sound volume 0..1
   var audio = new Audio();
   audio.volume = Math.max(0, Math.min(1, VOLUME));
   var hideTimer = null, fadeTimer = null, last = -1;
+  var playing = false;
+  var queue = []; // pending clips: {t:'r',i} random | {t:'s'} SUPER (queued at front)
   var FADE_MS = 450;
-  function armTimers(durMs) {
-    if (hideTimer) clearTimeout(hideTimer);
-    if (fadeTimer) clearTimeout(fadeTimer);
-    stage.classList.remove('fading');
-    fadeTimer = setTimeout(function () { stage.classList.add('fading'); }, Math.max(0, durMs - FADE_MS));
-    hideTimer = setTimeout(function () { stage.classList.remove('playing'); stage.classList.remove('fading'); }, durMs);
-  }
   var DURATIONS = [14, 12, 12, 13, 12, 12, 12, 12, 13, 12, 12];
 
-  function playSuper() {
-    img.src = SUPER_WEBP.split('?')[0] + '?t=' + Date.now();
-    stage.classList.add('playing');
-    if (SUPER_SOUND) { audio.src = SUPER_SOUND; audio.currentTime = 0; audio.play().catch(function () {}); }
-    armTimers(34000);
+  function setSound(url) {
+    if (!url) { try { audio.pause(); } catch (e) {} return; }
+    audio.src = url; audio.currentTime = 0; audio.play().catch(function () {});
   }
-  function playRandom() {
+  function startClip(item) {
+    playing = true;
+    var durMs;
+    if (item.t === 's') {
+      img.src = SUPER_WEBP.split('?')[0] + '?t=' + Date.now();
+      setSound(SUPER_SOUND);
+      durMs = 34000;
+    } else {
+      last = item.i;
+      img.src = WEBPS[item.i].split('?')[0] + '?t=' + Date.now();
+      setSound(SOUNDS[item.i]);
+      durMs = (DURATIONS[item.i] || 12) * 1000;
+    }
+    stage.classList.remove('fading');
+    stage.classList.add('playing');
+    if (hideTimer) clearTimeout(hideTimer);
+    if (fadeTimer) clearTimeout(fadeTimer);
+    fadeTimer = setTimeout(function () { stage.classList.add('fading'); }, Math.max(0, durMs - FADE_MS));
+    hideTimer = setTimeout(function () {
+      stage.classList.remove('playing');
+      stage.classList.remove('fading');
+      playing = false;
+      if (queue.length) startClip(queue.shift());
+    }, durMs);
+  }
+  function pickRandom() {
     var i;
     do { i = Math.floor(Math.random() * WEBPS.length); } while (WEBPS.length > 1 && i === last);
-    last = i;
-    img.src = WEBPS[i].split('?')[0] + '?t=' + Date.now();
-    stage.classList.add('playing');
-    if (SOUNDS[i]) { audio.src = SOUNDS[i]; audio.currentTime = 0; audio.play().catch(function () {}); }
-    armTimers((DURATIONS[i] || 12) * 1000);
+    return i;
   }
+  function enqueue(item, front) {
+    if (!playing) { startClip(item); return; }
+    if (front) queue.unshift(item); else queue.push(item);
+    while (queue.length > 5) queue.splice(1, 1); // drop oldest, keep front (SUPER if present)
+  }
+  function playRandom() { enqueue({ t: 'r', i: pickRandom() }, false); }
+  function playSuper() { enqueue({ t: 's' }, true); }
+
   stage.addEventListener('click', playRandom);
   window.addEventListener('onEventReceived', function (ev) {
     var d = ev && ev.detail && ev.detail.listener;
@@ -68,4 +90,13 @@ var VOLUME = 1.0; // sound volume 0..1
         d === 'subscriber-latest' || d === 'member-latest' || d === 'cheer-latest' ||
         (d && d.indexOf('tip') === 0)) playRandom();
   });
+  // ?clip=N (0-based) or ?clip=super plays that clip once on load - handy for OBS source testing
+  try {
+    var q = new URLSearchParams(location.search), c = q.get('clip');
+    if (c === 'super') playSuper();
+    else if (c !== null && !isNaN(parseInt(c, 10))) {
+      var ci = parseInt(c, 10);
+      if (ci >= 0 && ci < WEBPS.length) startClip({ t: 'r', i: ci });
+    }
+  } catch (e) {}
 })();

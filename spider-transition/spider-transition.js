@@ -11,7 +11,7 @@
   var LOOP = params.get('loop') === '1';
   var SILENT = params.get('silent') === '1';
   var SRC = img.getAttribute('src') || 'spider-transition.webp';
-  var playing = false, startAt = 0, raf = null;
+  var playing = false, startAt = 0, raf = null, pending = false;
 
   // ---------------- synced sound (WebAudio synth) ----------------
   var actx = null, master = null, noiseBuf = null;
@@ -79,6 +79,7 @@
 
   // ---------------- playback ----------------
   function play() {
+    pending = false;
     ensureAudio();
     var clone = img.cloneNode();
     clone.id = 'spiderImg';
@@ -101,12 +102,12 @@
       playing = false;
       stage.classList.remove('fading');
       stage.classList.remove('playing');
-      if (LOOP) { setTimeout(play, 350); }
+      if (LOOP || pending) { var wasPending = pending; pending = false; setTimeout(play, LOOP ? 350 : 60); }
       return;
     }
     raf = requestAnimationFrame(tick);
   }
-  stage.addEventListener('click', play);
+  stage.addEventListener('click', function () { if (playing) { pending = true; } else { play(); } });
   if (params.get('autoplay') !== '0') play();
 
   // StreamElements events -> replay
@@ -114,6 +115,6 @@
     var d = ev && ev.detail && ev.detail.listener;
     if (d === 'tip-latest' || d === 'tip-recent' || d === 'follower-latest' ||
         d === 'subscriber-latest' || d === 'member-latest' || d === 'cheer-latest' ||
-        (d && d.indexOf('tip') === 0)) play();
+        (d && d.indexOf('tip') === 0)) { if (playing) { pending = true; } else { play(); } }
   });
 })();
