@@ -14,10 +14,17 @@ var WEBPS = [
   'chip-cascade.webp',
   'felt-dive.webp',
   'royal-slam.webp',
-  'brand-emblem.webp'
+  'brand-emblem.webp',
+  'dice-roll.webp',
+  'roulette.webp',
+  'slot-777.webp',
+  'jackpot-coins.webp',
+  'trophy.webp'
 ];
-var SOUNDS = ['', '', '', '', '', '']; // optional hosted mp3 URLs, same order
-var DUR = 4.6; // longest clip is 5.0s (spider); hide timer adapts per clip
+var SOUNDS = ['', '', '', '', '', '', '', '', '', '', '']; // optional hosted mp3 URLs, same order
+var SUPER_WEBP = 'sam-jackpot.webp';   // the 34s grand finale
+var SUPER_SOUND = '';                  // optional hosted mp3 for SUPER
+var SUPER_MIN = 0; // tip amount >= this plays SUPER instead (0 = never; e.g. 5000000)
 
 (function () {
   var stage = document.getElementById('packStage');
@@ -25,8 +32,15 @@ var DUR = 4.6; // longest clip is 5.0s (spider); hide timer adapts per clip
   if (!stage || !img) return;
   var audio = new Audio();
   var hideTimer = null, last = -1;
-  var DURATIONS = [5.0, 4.6, 4.6, 4.6, 4.6, 4.6];
+  var DURATIONS = [14, 12, 12, 13, 12, 12, 12, 12, 13, 12, 12];
 
+  function playSuper() {
+    img.src = SUPER_WEBP.split('?')[0] + '?t=' + Date.now();
+    stage.classList.add('playing');
+    if (SUPER_SOUND) { audio.src = SUPER_SOUND; audio.currentTime = 0; audio.play().catch(function () {}); }
+    if (hideTimer) clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () { stage.classList.remove('playing'); }, 34000);
+  }
   function playRandom() {
     var i;
     do { i = Math.floor(Math.random() * WEBPS.length); } while (WEBPS.length > 1 && i === last);
@@ -35,11 +49,13 @@ var DUR = 4.6; // longest clip is 5.0s (spider); hide timer adapts per clip
     stage.classList.add('playing');
     if (SOUNDS[i]) { audio.src = SOUNDS[i]; audio.currentTime = 0; audio.play().catch(function () {}); }
     if (hideTimer) clearTimeout(hideTimer);
-    hideTimer = setTimeout(function () { stage.classList.remove('playing'); }, (DURATIONS[i] || DUR) * 1000);
+    hideTimer = setTimeout(function () { stage.classList.remove('playing'); }, (DURATIONS[i] || 12) * 1000);
   }
   stage.addEventListener('click', playRandom);
   window.addEventListener('onEventReceived', function (ev) {
     var d = ev && ev.detail && ev.detail.listener;
+    var amount = (ev && ev.detail && (ev.detail.amount || (ev.detail.event && ev.detail.event.amount))) || 0;
+    if (SUPER_MIN > 0 && amount >= SUPER_MIN && d && d.indexOf('tip') === 0) { playSuper(); return; }
     if (d === 'tip-latest' || d === 'tip-recent' || d === 'follower-latest' ||
         d === 'subscriber-latest' || d === 'member-latest' || d === 'cheer-latest' ||
         (d && d.indexOf('tip') === 0)) playRandom();
