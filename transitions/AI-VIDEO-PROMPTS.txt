@@ -1,0 +1,88 @@
+SAM POKER — AI VIDEO PROMPTS (real-motion transitions)
+=====================================================
+چطور استفاده کنید:
+1) هر پرامپت انگلیسی را در Kling / Runway Gen-3 / Pika (یا هر مدل ویدیویی) وارد کنید.
+2) تنظیمات: نسبت تصویر 16:9، مدت 10 ثانیه (اگر مدل 5 ثانیه می‌دهد، دو بار با ادامه بسازید یا همان 5 ثانیه کافی است)، کیفیت بالا.
+3) Negative Prompt مشترک (پایین) را هم وارد کنید.
+4) خروجی MP4 هر کلیپ را بفرستید — من صدای همگام، نسخه WebM/WebP شفاف و بسته نهایی را تحویل می‌دهم.
+
+NEGATIVE PROMPT (مشترک همه):
+cartoon, CGI look, morphing, warping, extra legs, deformed legs, flickering, jittery,
+text, watermark, logo, slideshow, static image, panning over a still photo, low quality, blurry
+
+-----------------------------------------------------
+01) SPIDER — 14 sec
+A single black widow spider hangs upside-down from a silk thread against a pure black background.
+It slowly descends on the thread, its eight long legs articulating and stepping one by one,
+body swaying gently like a pendulum. It pauses, legs curling and uncurling, then suddenly
+lunges straight toward the camera, legs spreading wide, silk strands shooting from the corners,
+filling the frame. Cinematic macro photography, dramatic rim light, shallow depth of field,
+slow motion, photorealistic, 14 seconds.
+FA: عنکبوت واقعاً پایین می‌آید، پاهاش تک‌تک قدم برمی‌دارن و خم می‌شن، بعد به سمت دوربین حمله می‌کنه.
+
+02) CARDS FAN — 12 sec
+Five royal playing cards (Ace King Queen Jack Ten of spades) fly one by one through the air
+from a deck off-screen, spinning and flipping as they travel, landing one by one into a perfect
+fan shape on a dark green poker felt, edges settling with tiny bounces. Camera slowly pushes in
+until the Ace of spades fills the frame. Photorealistic, cinematic lighting, slow motion.
+
+03) CHIP CASCADE — 12 sec
+Red, blue, black and green casino poker chips rain down from above onto a dark poker felt table,
+spinning in the air, bouncing and clattering as they pile up into a growing mound.
+Each chip rotates realistically while falling. Cinematic studio lighting, photorealistic,
+slow motion, camera slowly pushes in toward the pile.
+
+04) FELT DIVE — 13 sec
+Extreme close-up camera dive across a dark green-black poker felt surface, flying fast just above
+the felt, light streaks racing past, approaching a single Ace of spades card lying in the center
+that grows larger and larger until it fills the entire frame. Seamless continuous zoom,
+cinematic, photorealistic.
+
+05) ROYAL SLAM — 12 sec
+Five royal flush cards are dealt rapidly through the air one by one onto a dark table,
+each card flipping in mid-flight and slamming down with a small bounce and dust puff,
+forming a perfect royal flush row. The final card slams with a shockwave ring and camera shake.
+Photorealistic, dramatic lighting, slow motion.
+
+06) BRAND EMBLEM — 12 sec
+A circular poker emblem logo in the center of a black background scales up with a powerful rush
+while a ring of casino chips orbits around it continuously like a halo, light rays rotating slowly
+behind, golden gleam sweeping across the logo. Camera pushes in at the end. Cinematic,
+photorealistic, majestic.
+
+07) DICE ROLL — 12 sec
+Two white casino dice tumble through the air in slow motion onto a dark green felt table,
+spinning on all axes, bouncing several times with realistic physics, dust puffs on each bounce,
+rolling and finally settling upright next to each other. Close cinematic camera, photorealistic.
+
+08) ROULETTE — 12 sec
+Top-down view of a spinning roulette wheel. A single golden ball orbits the rim in the opposite
+direction at high speed, gradually losing energy, spiraling inward and dropping into one of the
+red pockets as the wheel slows to a stop. The ball's trajectory is smooth and physically accurate.
+Cinematic lighting, photorealistic, follow the ball with a very slow push-in.
+
+09) SLOT 777 — 13 sec
+A vintage slot machine on a black background: the lever is pulled down, the three reels spin
+with symbols blurring past (7, BAR, cherries, bells), then stop one by one with a bounce,
+landing on 7-7-7. Lights flash and gold coins burst out of the machine onto the floor.
+Photorealistic, cinematic, the reel deceleration must be smooth and mechanical.
+
+10) JACKPOT COINS — 12 sec
+Shiny gold coins rain from above in slow motion, spinning and flipping through the air,
+bouncing and piling up on a dark surface while a glowing poker emblem reveals itself in the
+center behind the rain of coins. Cinematic golden lighting, photorealistic.
+
+11) TROPHY — 12 sec
+A golden champion trophy rises majestically into frame on a black background, rotating light rays
+behind it, golden confetti falling slowly around it, sparkling light gleams traveling across the
+polished gold surface. Camera slowly pushes in. Photorealistic, cinematic, regal atmosphere.
+
+12) SUPER JACKPOT FINALE — 34 sec (build in 10s blocks and stitch, or generate the rush-through ending)
+A non-stop cinematic sequence: camera dives across poker felt to an ace card, royal cards deal
+themselves in a row, casino chips rain into a pile, a black widow spider descends on its thread
+and lunges at the camera, a poker emblem appears surrounded by orbiting chips, dice tumble and
+gold coins explode, finally the emblem rushes through the camera filling the screen with light.
+Photorealistic, continuous fluid motion, epic trailer style.
+
+WAITING FOR YOUR MP4 FILES — after generation I will: sync the existing sounds, encode WebM (OBS)
++ transparent WebP (StreamElements), rebuild the packs and widgets, and deliver the final zips.
