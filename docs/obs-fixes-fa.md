@@ -943,3 +943,9 @@
 
 ## v139 — بازکردن مستقیم OBS آزاد است (شفاف‌سازی، بدون تغییر کد)
 - کاربر خواست خودش روی برنامه‌ی OBS کلیک کند و بازش کند. بررسی: میانبر دسکتاپ «SAM OBS - Start» هدفش START-OBS.bat است (راحتی)، ولی خود ‏obs64.exe‏ هیچ قفلی ندارد و مستقیم هم باز می‌شود. فرق دو مسیر فقط: بایند زنده‌ی میز جدید (واچر)، سرور الرت، پوشش میز بسته. در راهنمای داخل پکیج (START-HERE/README-FIXED) صریح شد.
+
+
+## v140 — بسته‌ی فقط-OBS
+- حذف کامل: `START-OBS.bat`، `START-SAM.bat`، `ALL-IN-ONE.bat`، `start-obs.ps1`، `sam-table-watch.ps1`، `WATCH-TABLES.bat`، پوشه‌ی `ALERTS/`، `START-SAM-ALERTS.bat`، `ALERTS-GUIDE-FA.txt`، دو صفحه‌ی `22-ALERTS-TEST`، `table-cover.js` و سیم‌کشی‌اش در ۱۷ صفحه‌ی مین، CSS ‏`.tcover` و ناب `tableCover` (کانفیگ + SETTINGS-EASY + allow-list).
+- اسکریپت‌های باقی‌مانده (install/fix-paths/assign/diagnose/update/patch/make-share/apply-system-fixes) از ارجاع‌های لانچر/واچر/الرت پاک‌سازی شدند؛ پیام‌هایشان کاربر را به INSTALL-EVERYTHING / ASSIGN-TABLES و «کلیک روی آیکون OBS» هدایت می‌کنند.
+- کالکشن‌ها دست نخورده‌اند (هیچ سورس الرتی در specها نبود)؛ فقط نام پوشه‌ی SAM-STREAM-V140 به‌روز شد.
