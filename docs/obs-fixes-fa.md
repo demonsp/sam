@@ -585,3 +585,13 @@
 به درخواست صاحب پکیج: هر ۴ سورس الرت (🚨 SAM ALERTS · CUSTOM، 🧪 SAM ALERTS · TEST، 🎛 ALERTS CONTROL، OVERLAY · 22 ALERTS TEST) و صحنه‌ی `22 ALERTS TEST` از هر دو اسپک حذف شدند و آیتم الرت از ۲۳ صحنه‌ی باقی‌مانده برداشته شد (۲۵ صحنه/۸۰ سورس ← ۲۴ صحنه/۷۵ سورس، بدون هیچ ارجاع آویزان). پوشه‌ی `ALERTS` (سرور پاوْرشل، ویجت v94 انگلیسی/انیمیشنی، کانفیگ، custom) دست‌نخورده در پکیج می‌ماند تا صاحب پکیج بعداً خودش سورس را اضافه کند.
 
 لانچر (`Repair-LiveLayout`) در مسیر تعمیر فایل‌های قدیمی هم صحنه‌ی 22 ALERTS TEST را حذف و سورس‌های الرتِ بی‌ارجاع را prune می‌کند — مسیر rebuild از روی اسپک ذاتاً تمیز است؛ پس نه تداخل، نه تکرار. تست میرور: PASS (حذف آیتم‌های الرت و صحنه‌ی تست در کیس‌های grouped/stripped هم شبیه‌سازی شد).
+
+## v99 — Elgato Virtual Camera: به‌جای ریبایند، اجرای خودکار Camera Hub
+
+اسکرین‌شات کاربر نشان داد دوربین روی Elgato Virtual Camera مانده و کارت placeholder می‌دهد («Please run Camera Hub…»)، در حالی که MX Brio و Facecam Neo/4K در دراپ‌دان OBS هستند. روشن شد که Elgato Virtual Camera زنجیره‌ی واقعی دوربین کاربر است (Facecam از مسیر Camera Hub) و «قبلاً درست بود» یعنی زمانی که Camera Hub در حال اجرا بوده. پس مشکل اتصال نیست؛ اجرا نبودن Hub است.
+
+- ریبایند v97 (assign و watcher) کاملاً حذف شد: حالا فقط اسلات خالی پر می‌شود و هیچ دستگاه وصل‌شده‌ای (از جمله Elgato Virtual Camera) جابه‌جا نمی‌شود.
+- `start-obs.ps1` قدم `Ensure-ElgatoCameraHub99` گرفت: اگر پروسس CameraHub نباشد، از مسیرهای پیش‌فرض Program Files / LocalAppData یا کلید Uninstall رجیستری پیدا و Minimized اجرا می‌شود، قبل از لانچ OBS. اگر پیدا نشود فقط NOTE در لاگ می‌آید.
+- DIAGNOSE برای اتصال VIRTUAL به‌جای «auto-rebind» حالا می‌گوید placeholder یعنی Hub اجرا نیست و خودش با لانچر اجرا می‌شود.
+
+تست v99: اسپک ۲۴/۷۵، داک چت و صحنه‌های NO CHAT سر جایشان، هیچ رشته‌ی rebind در assign/watcher/diagnose نیست، ترتیب قدم Hub قبل از finding OBS، ZIP برابر درخت (۱۸۸ فایل).
