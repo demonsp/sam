@@ -84,3 +84,9 @@
 - specها (هر ۳ فایل): ۲۱ سورس با `local_file` ناهماهنگ با `url` (۱۵ تای CUSTOM به فایل‌های قالبی ناموجود 00-CUSTOM-SOCIALS/BRAND/FRAME.html، ‏۶ تای FRAME CHAT به فایل جنریک)؛ `local_file` با مسیر url یکی شد (۶۳ اصلاح). مقایسه‌ی تست حالا معنایی (JSON) است با نرمال‌سازی local_file.
 - START-HERE-FA: قدم‌های اصلی «هر بار استریم» و بخش اشتراک‌گذاری و ادعای autostart ‏Camera Hub اصلاح شدند؛ رشته‌های «launcher assigns/rebuilds» در assign/install-profile/fix-paths هم درست شدند.
 - jsdom روی هر ۹۳ صفحه: فقط خطای محیطی شناخته‌شده‌ی fetch در chat-fallback. ارجاع‌های صفحات (به‌جز الگوی junction شناخته‌شده‌ی ../assets) صفرِ گمشده.
+
+
+## v143 FINAL — پولیش نهایی قبل از تحویل
+- عنوان‌های (v124) در ۴ بات (ASSIGN-TABLES/FIX-PATHS/INSTALL-EVERYTHING/MAKE-SHARE) و هدر خط اول ۹ اسکریپت ps1 ← v143؛ عنوان START-HERE.txt از v139 ← v143. (کامنت‌های تاریخی بدنه‌ی اسکریپت‌ها و مارکر `v124 ticker-config` در صفحات دست نخورده‌اند.)
+- بازرسی‌های جدیدِ تمیز: همه‌ی ارجاع‌های bat←ps1 موجودند؛ مسیر ترنزیشن (stinger-transition.webm) موجود است؛ هیچ رشته‌ی پوشه‌ی قدیمی (V130-V141) در فایل‌های اجرایی نیست؛ ۱۲ مسیر literal گمشده در ps1ها همگی خروجی‌های runtime هستند (لاگ‌ها/بکاپ‌ها/SAM-PATCH.zip).
+- خروجی تحویل: `SAM-STREAM-READY-FINAL.zip` (داخلی v143)؛ SAM-LATEST به همین نام اشاره می‌کند.
