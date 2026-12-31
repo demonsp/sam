@@ -1,5 +1,5 @@
-version=v143
+version=v144
 file=SAM-STREAM-READY-FINAL.zip
 url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-FINAL.zip
-md5=7a032e4497a0168aea908c62de91389d
-size=34886590
+md5=eb97df5d58fec061b4b291dabe54470e
+size=34888384

@@ -90,3 +90,10 @@
 - عنوان‌های (v124) در ۴ بات (ASSIGN-TABLES/FIX-PATHS/INSTALL-EVERYTHING/MAKE-SHARE) و هدر خط اول ۹ اسکریپت ps1 ← v143؛ عنوان START-HERE.txt از v139 ← v143. (کامنت‌های تاریخی بدنه‌ی اسکریپت‌ها و مارکر `v124 ticker-config` در صفحات دست نخورده‌اند.)
 - بازرسی‌های جدیدِ تمیز: همه‌ی ارجاع‌های bat←ps1 موجودند؛ مسیر ترنزیشن (stinger-transition.webm) موجود است؛ هیچ رشته‌ی پوشه‌ی قدیمی (V130-V141) در فایل‌های اجرایی نیست؛ ۱۲ مسیر literal گمشده در ps1ها همگی خروجی‌های runtime هستند (لاگ‌ها/بکاپ‌ها/SAM-PATCH.zip).
 - خروجی تحویل: `SAM-STREAM-READY-FINAL.zip` (داخلی v143)؛ SAM-LATEST به همین نام اشاره می‌کند.
+
+
+## v144 — باگ‌هانت ظاهری
+- پنل گُل `.g1` در ۸ فایل (1-TABLE-*-WITH-GOALS×6 + VERTICAL×2): مقادیر هاردکد و هینت حذف، `data-goal-raised/target/pct/bar` اضافه شد (8 فایل). قبل از فیکس، applyGoal هیچ عنصری را برای پر کردن پیدا نمی‌کرد.
+- چیپ‌های شبکه: هندل در span.handle پیچیده شد (config.js applySocials)؛ `.chip .handle` ellipsis + `.net{flex:none}` + `.socialbar .chip{max-width:100%}` در theme.css؛ در ۷ صفحه‌ی CUSTOM-SOCIAL سقف 261px برای سورس 273px.
+- clamp درصد: applyGoal و applyBet حالا `Math.max(0,Math.min(100,Number(pct)||0))`.
+- چک‌های ظاهری تمیز: کارت شمارش معکوس (cdcard) با وجود update-motion پنهان نمی‌شود؛ آیتم خارج از کادر (بیش از 1920/1080) نیست؛ حداقل فونت ۱۲px؛ .win ها border-box و هم‌تراز با spec.
