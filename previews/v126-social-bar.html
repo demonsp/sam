@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>پیش‌نمایش ایده v126 — نوار اجتماعی شیشه‌ای</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#060607;font-family:Tahoma,Arial,sans-serif;color:#f0f2f4;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+  h1{font-size:19px;font-weight:700;margin-bottom:6px}
+  .sub{font-size:13px;color:#9aa3ab;margin-bottom:22px;text-align:center;line-height:1.9}
+  .stage{position:relative;width:min(1180px,96vw);aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid #3a1116;
+    background:radial-gradient(ellipse 90% 70% at 50% 30%,#3d0a10 0%,#1c0508 55%,#0a0a0c 100%);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .web{position:absolute;width:340px;height:340px;opacity:.16;pointer-events:none}
+  .web.tl{top:-40px;left:-40px}
+  .web.br{bottom:-40px;right:-40px;transform:rotate(180deg)}
+  .embers i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ff5a3c;opacity:.7;animation:float 9s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-46px)}}
+  .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:20px}
+  .brandmark{display:flex;align-items:center;gap:14px;direction:ltr}
+  .brandmark .ring{width:58px;height:58px;border-radius:50%;border:2px solid #ff2a3c;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#5a0d16,#200408);box-shadow:0 0 24px rgba(255,42,60,.45),inset 0 0 14px rgba(255,42,60,.35)}
+  .brandname{font-family:'Arial Black',Arial,sans-serif;font-size:30px;letter-spacing:.24em;color:#fff;text-shadow:0 0 18px rgba(255,42,60,.65)}
+  .brandname span{color:#ff2a3c}
+  /* ===== the proposed piece: glass social bar ===== */
+  .socialbar{position:relative;display:flex;align-items:center;gap:12px;direction:ltr;padding:16px 20px;border-radius:20px;
+    background:linear-gradient(160deg,rgba(38,10,14,.78),rgba(12,8,10,.86));
+    border:1px solid rgba(255,65,85,.45);
+    box-shadow:0 18px 44px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(0,0,0,.4);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);overflow:hidden}
+  .socialbar::after{content:"";position:absolute;top:0;bottom:0;width:110px;left:-160px;
+    background:linear-gradient(100deg,transparent,rgba(255,120,130,.16),transparent);transform:skewX(-18deg);animation:shine 5.5s ease-in-out infinite}
+  @keyframes shine{0%,55%{left:-160px}85%,100%{left:110%}}
+  .barlabel{font-family:'Arial Black',Arial,sans-serif;font-size:11px;letter-spacing:.3em;color:#ff8a94;padding-right:6px;white-space:nowrap}
+  .sep{width:1px;height:34px;background:linear-gradient(transparent,rgba(255,90,105,.6),transparent)}
+  .chip{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:13px;cursor:pointer;user-select:none;
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);color:#eef1f4;text-decoration:none;
+    font:600 15px Arial,sans-serif;white-space:nowrap;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease,opacity .3s ease}
+  .chip svg{width:19px;height:19px;fill:#fff;flex:none;filter:drop-shadow(0 0 6px rgba(255,255,255,.35))}
+  .chip .net{font-weight:800;letter-spacing:.06em}
+  .chip .hnd{color:#ffb3ba;font-weight:400}
+  .chip:hover{transform:translateY(-3px);border-color:rgba(255,80,95,.85);box-shadow:0 10px 24px rgba(255,42,60,.28)}
+  .chip[data-net="twitch"]:hover svg{fill:#b98cff}
+  .chip[data-net="youtube"]:hover svg{fill:#ff6b6b}
+  .chip[data-net="kick"]:hover svg{fill:#7dff6a}
+  .chip[data-net="instagram"]:hover svg{fill:#ff9ecf}
+  .chip.off{opacity:.28;filter:grayscale(1)}
+  .chip.off .hnd{text-decoration:line-through}
+  .tag{font-size:10px;color:#8b95a0;letter-spacing:.04em}
+  .controls{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;justify-content:center}
+  .btn{background:#1a0d10;color:#ffd7db;border:1px solid #6e1b25;border-radius:10px;padding:9px 18px;font:600 13px Tahoma,Arial;cursor:pointer}
+  .btn:hover{border-color:#ff2a3c;color:#fff}
+  .note{max-width:760px;margin-top:18px;font-size:12.5px;line-height:2;color:#93a0aa;text-align:center}
+  .note b{color:#ffb3ba}
+  /* entrance animation (replayable) */
+  .play .brandmark{animation:rise .7s cubic-bezier(.2,.8,.25,1) both}
+  .play .socialbar{animation:rise .7s .15s cubic-bezier(.2,.8,.25,1) both}
+  .play .chip{animation:rise .55s cubic-bezier(.2,.8,.25,1) both}
+  .play .chip:nth-child(3){animation-delay:.32s}.play .chip:nth-child(4){animation-delay:.44s}
+  .play .chip:nth-child(5){animation-delay:.56s}.play .chip:nth-child(6){animation-delay:.68s}
+  @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+  <h1>پیش‌نمایش ایده‌ی v126 — نوار اجتماعی شیشه‌ای</h1>
+  <p class="sub">یک قطعه‌ی طراحی برای صفحات شروع / پایان / استراحت؛ هنوز وارد پکیج نشده و فقط برای نظر شماست.<br>روی هر چیپ کلیک کنید تا حالت خاموش/روشن (مثل تنظیم on/off) را ببینید.</p>
+
+  <div class="stage play" id="stage">
+    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1">
+      <path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/>
+      <path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/>
+    </svg>
+    <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1">
+      <path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/>
+      <path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/>
+    </svg>
+    <div class="embers">
+      <i style="left:12%;top:72%;animation-delay:0s"></i><i style="left:22%;top:80%;animation-delay:1.4s"></i>
+      <i style="left:78%;top:70%;animation-delay:.7s"></i><i style="left:86%;top:82%;animation-delay:2.1s"></i>
+      <i style="left:64%;top:86%;animation-delay:2.8s"></i><i style="left:36%;top:88%;animation-delay:1.9s"></i>
+    </div>
+    <div class="centercol">
+      <div class="brandmark">
+        <div class="ring">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#ff2a3c"><path d="M12 2l1.2 4.2L17 3.4l-.6 4.4L20.5 6l-2.7 3.5 4.2 1-4.2 1 2.7 3.5-4.1-1.8.6 4.4-3.8-2.8L12 21l-1.2-6.2-3.8 2.8.6-4.4-4.1 1.8 2.7-3.5-4.2-1 4.2-1L3.5 6l4.1 1.8L7 3.4l3.8 2.8z"/></svg>
+        </div>
+        <div class="brandname">SAM<span>POKER</span></div>
+      </div>
+
+      <!-- ===== proposed social bar (demo data mirrors config.js defaults) ===== -->
+      <div class="socialbar" dir="ltr">
+        <div class="barlabel">FOLLOW&nbsp;ME</div>
+        <div class="sep"></div>
+        <span class="chip" data-net="twitch" title="کلیک: خاموش/روشن">
+          <svg viewBox="0 0 24 24"><path d="M4 3h16v11l-4 4h-4l-3 3H7v-3H4V3zm2 2v10h3v3l3-3h3l3-3V5H6zm6 3h2v5h-2V8zm4 0h2v5h-2V8z"/></svg>
+          <span class="net">TWITCH</span> <span class="hnd">/ SamPoker2026</span>
+        </span>
+        <span class="chip" data-net="youtube" title="کلیک: خاموش/روشن">
+          <svg viewBox="0 0 24 24"><path d="M21.6 7.2s-.2-1.4-.8-2c-.8-.8-1.6-.8-2-.9C16 4 12 4 12 4s-4 0-6.8.3c-.4 0-1.2 0-2 .9-.6-.6-.8-2-.8-2s.2-1.6.2-3.3v-1.6c0-1.7-.2-3.4-.2-3.4zM10 14.5v-6l5.2 3-5.2 3z"/></svg>
+          <span class="net">YOUTUBE</span> <span class="hnd">/ SamPoker2026</span>
+        </span>
+        <span class="chip" data-net="kick" title="کلیک: خاموش/روشن">
+          <svg viewBox="0 0 24 24"><path d="M3 3h18v14h-5l-3 4-3-4H3V3zm3 3v8h2V9.5l1.5 2 1.5-2V6H6zm8 0v3h3v2h-3v3h-2V6h2z"/></svg>
+          <span class="net">KICK</span> <span class="hnd">/ SamPoker2026</span>
+        </span>
+        <span class="chip" data-net="instagram" title="کلیک: خاموش/روشن">
+          <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1-5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 0 12 9.5zM17.8 6a1.2 1.2 0 1 1-1.2 1.2A1.2 1.2 0 0 1 17.8 6z"/></svg>
+          <span class="net">INSTAGRAM</span> <span class="hnd">/ sampoker.official</span>
+        </span>
+      </div>
+      <div class="tag" dir="ltr">glass bar · shine sweep · staggered entrance · hover glow</div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn" id="replay">بازپخش انیمیشن ورود</button>
+    <button class="btn" id="toggleAll">خاموش/روشن همه</button>
+  </div>
+  <p class="note">اگر این مدل را تأیید کنید، دور بعد نوار اجتماعی صفحات شروع/پایان/استراحت با همین ظاهر جایگزین می‌شود و هندل‌ها/خاموش‌روشن‌ها مثل الان از <b>SETTINGS-EASY</b> و ‏user-settings.js‏ می‌آیند (یوتیوب طبق پیش‌فرض فعلی خاموش می‌ماند). اگر نه، همین پیش‌نمایش فقط در پوشه‌ی ‏previews‏ می‌ماند و هیچ فایلی از پکیج دست نمی‌خورد.</p>
+
+<script>
+  var stage=document.getElementById('stage');
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){c.classList.toggle('off');});
+  });
+  document.getElementById('replay').addEventListener('click',function(){
+    stage.classList.remove('play'); void stage.offsetWidth; stage.classList.add('play');
+  });
+  document.getElementById('toggleAll').addEventListener('click',function(){
+    document.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('off');});
+  });
+</script>
+</body>
+</html>
