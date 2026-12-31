@@ -5,6 +5,9 @@
  "name": "SAM POKER READY",
  "scene_order": [
   {
+   "name": "00 CUSTOM LAYOUT"
+  },
+  {
    "name": "01 STARTING B"
   },
   {
@@ -3197,8 +3200,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/21-FOUR-TABLES.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/21-FOUR-TABLES.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/21-FOUR-TABLES.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/21-FOUR-TABLES.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3226,8 +3229,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/4-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3255,8 +3258,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/20-THREE-TABLES.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/20-THREE-TABLES.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/20-THREE-TABLES.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/20-THREE-TABLES.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3284,8 +3287,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/3-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3313,8 +3316,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/19-TWO-TABLES.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/19-TWO-TABLES.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/19-TWO-TABLES.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/19-TWO-TABLES.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3342,8 +3345,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/2-TABLES-2-CAMERAS-NO-GOALS-WITH-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3371,8 +3374,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/00-TRANSITION.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/00-TRANSITION.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/00-TRANSITION.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/00-TRANSITION.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -3744,8 +3747,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-WITH-GOALS.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -4064,8 +4067,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/1-TABLE-2-CAMERAS-WITH-GOALS.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -4830,7 +4833,7 @@
    "versioned_id": "ffmpeg_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/99-FULL-PACK/assets/music/starting-01.ogg",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/99-FULL-PACK/assets/music/starting-01.ogg",
     "looping": true,
     "restart_on_activate": true,
     "clear_on_media_end": false,
@@ -4856,7 +4859,7 @@
    "versioned_id": "ffmpeg_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/99-FULL-PACK/assets/music/ending-01.ogg",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/99-FULL-PACK/assets/music/ending-01.ogg",
     "looping": true,
     "restart_on_activate": true,
     "clear_on_media_end": false,
@@ -4882,7 +4885,7 @@
    "versioned_id": "ffmpeg_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/99-FULL-PACK/assets/music/break-04.ogg",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/99-FULL-PACK/assets/music/break-04.ogg",
     "looping": true,
     "restart_on_activate": true,
     "clear_on_media_end": false,
@@ -4908,8 +4911,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/1-TABLE-1-CAMERA-VERTICAL.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7096,8 +7099,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-1CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7125,8 +7128,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-1CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7154,8 +7157,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-2CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7183,8 +7186,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-2CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7212,8 +7215,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-3CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7241,8 +7244,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-3CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7270,8 +7273,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-4CAM-CHAT-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7299,8 +7302,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/08-NEW-TABLE-LAYOUTS/NT-4CAM-AD.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7357,8 +7360,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/05-STARTING-B-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7415,8 +7418,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/03-ENDING-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/03-ENDING-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/03-ENDING-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/03-ENDING-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7473,8 +7476,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/06-BREAK-B-CHAT.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7502,8 +7505,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/05-STARTING-B.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/05-STARTING-B.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/05-STARTING-B.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/05-STARTING-B.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7667,8 +7670,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/03-ENDING.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/03-ENDING.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/03-ENDING.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/03-ENDING.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7832,8 +7835,8 @@
    "versioned_id": "browser_source",
    "settings": {
     "is_local_file": true,
-    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/06-BREAK-B.html",
-    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/01-MAIN-SCENES/06-BREAK-B.html",
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/06-BREAK-B.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/06-BREAK-B.html",
     "width": 1920,
     "height": 1080,
     "css": "",
@@ -7988,6 +7991,355 @@
    "balance": 0.5,
    "enabled": true,
    "muted": false
+  },
+  {
+   "prev_ver": 503382018,
+   "name": "OVERLAY · 00 CUSTOM BG",
+   "uuid": "57320536-3b03-45b1-a728-f0516782ced8",
+   "id": "browser_source",
+   "versioned_id": "browser_source",
+   "settings": {
+    "is_local_file": true,
+    "local_file": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/00-CUSTOM-BG.html",
+    "url": "file:///C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/01-MAIN-SCENES/00-CUSTOM-BG.html",
+    "width": 1920,
+    "height": 1080,
+    "css": "",
+    "fps": 30,
+    "custom_fps": false,
+    "shutdown": true,
+    "restart_when_active": true,
+    "reroute_audio": false
+   },
+   "hotkeys": {},
+   "mixers": 31,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "monitoring_type": 2
+  },
+  {
+   "prev_ver": 503382018,
+   "name": "💬 CHAT · CUSTOM",
+   "uuid": "d1e57567-0002-42ad-8d67-96f2a2e96d6f",
+   "id": "browser_source",
+   "versioned_id": "browser_source",
+   "settings": {
+    "is_local_file": false,
+    "local_file": "",
+    "url": "https://allch.at/overlay/83b8666d-ad99-4740-9f8d-4b1f9732e458",
+    "width": 668,
+    "height": 238,
+    "css": "",
+    "fps": 30,
+    "custom_fps": false,
+    "shutdown": true,
+    "restart_when_active": true,
+    "reroute_audio": false
+   },
+   "hotkeys": {},
+   "mixers": 31,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "monitoring_type": 2
+  },
+  {
+   "prev_ver": 503382018,
+   "name": "00 CUSTOM LAYOUT",
+   "uuid": "a0d0cf56-c9b9-4698-baff-04387276af18",
+   "id": "scene",
+   "versioned_id": "scene",
+   "settings": {
+    "id_counter": 7,
+    "custom_size": false,
+    "items": [
+     {
+      "name": "OVERLAY · 00 CUSTOM BG",
+      "source_uuid": "57320536-3b03-45b1-a728-f0516782ced8",
+      "visible": true,
+      "locked": true,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 1920.0,
+       "y": 1080.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 0,
+      "group_item_backup": false,
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "MIC",
+      "source_uuid": "7d284669-10ac-4515-9b01-e2887a2f78fa",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 1,
+      "group_item_backup": false,
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#80FF8A3D"
+      }
+     },
+     {
+      "name": "GAME · Table 1",
+      "source_uuid": "f52f1b49-b2c1-4a0e-a12b-e94a30a29b89",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 26.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 1180.0,
+       "y": 664.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 2,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#80E11432"
+      }
+     },
+     {
+      "name": "GAME · Table 2",
+      "source_uuid": "308ef158-5ec6-40b8-94d0-0709d17e90d7",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1226.0,
+       "y": 164.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 668.0,
+       "y": 376.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 3,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#80E11432"
+      }
+     },
+     {
+      "name": "CAM 1",
+      "source_uuid": "06dcd863-7539-4bb8-8d65-ae2256f329da",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1226.0,
+       "y": 560.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 328.0,
+       "y": 185.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 4,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "CAM 2",
+      "source_uuid": "f28825c3-4e0d-440e-a6d5-3275eff6aecf",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1564.0,
+       "y": 560.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 330.0,
+       "y": 185.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 5,
+      "group_item_backup": false,
+      "scale_filter": "lanczos",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#802D7DE8"
+      }
+     },
+     {
+      "name": "💬 CHAT · CUSTOM",
+      "source_uuid": "d1e57567-0002-42ad-8d67-96f2a2e96d6f",
+      "visible": true,
+      "locked": false,
+      "rot": 0.0,
+      "pos": {
+       "x": 1226.0,
+       "y": 762.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0
+      },
+      "align": 5,
+      "bounds_type": 1,
+      "bounds_align": 0,
+      "bounds_crop": false,
+      "bounds": {
+       "x": 668.0,
+       "y": 238.0
+      },
+      "crop_left": 0,
+      "crop_top": 0,
+      "crop_right": 0,
+      "crop_bottom": 0,
+      "id": 6,
+      "group_item_backup": false,
+      "scale_filter": "disable",
+      "blend_method": "default",
+      "blend_type": "normal",
+      "private_settings": {
+       "color-preset": 1,
+       "color": "#801FB955"
+      }
+     }
+    ]
+   },
+   "hotkeys": {
+    "OBSBasic.SelectScene": [
+     {
+      "key": "OBS_KEY_EQUAL",
+      "alt": true
+     }
+    ],
+    "libobs.show_scene_item.6": [
+     {
+      "key": "OBS_KEY_F6"
+     }
+    ],
+    "libobs.hide_scene_item.6": [
+     {
+      "key": "OBS_KEY_F6",
+      "shift": true
+     }
+    ]
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false
   }
  ],
  "transitions": [
@@ -7995,7 +8347,7 @@
    "name": "SAM Stinger",
    "id": "obs_stinger_transition",
    "settings": {
-    "path": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V109/99-FULL-PACK/assets/stinger-transition.webm",
+    "path": "C:/Users/DemonSp/Desktop/sam/SAM-STREAM-V110/99-FULL-PACK/assets/stinger-transition.webm",
     "transition_point": 3600,
     "monitoring_type": 0
    },
