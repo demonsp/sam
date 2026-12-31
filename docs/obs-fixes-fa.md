@@ -949,3 +949,8 @@
 - حذف کامل: `START-OBS.bat`، `START-SAM.bat`، `ALL-IN-ONE.bat`، `start-obs.ps1`، `sam-table-watch.ps1`، `WATCH-TABLES.bat`، پوشه‌ی `ALERTS/`، `START-SAM-ALERTS.bat`، `ALERTS-GUIDE-FA.txt`، دو صفحه‌ی `22-ALERTS-TEST`، `table-cover.js` و سیم‌کشی‌اش در ۱۷ صفحه‌ی مین، CSS ‏`.tcover` و ناب `tableCover` (کانفیگ + SETTINGS-EASY + allow-list).
 - اسکریپت‌های باقی‌مانده (install/fix-paths/assign/diagnose/update/patch/make-share/apply-system-fixes) از ارجاع‌های لانچر/واچر/الرت پاک‌سازی شدند؛ پیام‌هایشان کاربر را به INSTALL-EVERYTHING / ASSIGN-TABLES و «کلیک روی آیکون OBS» هدایت می‌کنند.
 - کالکشن‌ها دست نخورده‌اند (هیچ سورس الرتی در specها نبود)؛ فقط نام پوشه‌ی SAM-STREAM-V140 به‌روز شد.
+
+
+## v141 — مدیای الرت برگشت، سرور نه
+- `ALERTS/custom/` (‏۱۳ GIF، ‏۱۳ JPG، ‏۱۳ WAV؛ همان فایل‌های برنددار قبلی) به پکیج برگشت. `ALERTS/sam-alert-server.ps1` و HTMLهای الرت برنگشتند.
+- docs به‌روز شدند تا «الرت‌ها حذف شدند» در v140 با این اصلاحیه روشن شود: مدیا موجود است، سرور/اجرای خودکار وجود ندارد.
