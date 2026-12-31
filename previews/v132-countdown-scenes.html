@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAM POKER — پیش‌نمایش صحنه‌های شروع با شمارش (v132)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0204;color:#f5e9ea;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:24px;margin:0 0 4px;color:#ffb3b9}
+  .hint{color:#d8b7bc;font-size:14px;margin:0 0 18px}
+  .stage{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid rgba(255,55,55,.5);
+    background:radial-gradient(120% 70% at 50% 0%,rgba(255,45,45,.14),rgba(0,0,0,0) 55%),linear-gradient(160deg,#1c0509,#070103 60%,#150309);
+    box-shadow:0 22px 60px rgba(0,0,0,.6);margin:0 0 14px}
+  .stage .corner{position:absolute;width:120px;height:90px;opacity:.5;pointer-events:none;
+    background:radial-gradient(ellipse 100% 100% at 0% 0%,rgba(255,120,120,.35) 0%,transparent 70%)}
+  .stage .ctl{top:0;left:0}.stage .ctr{top:0;right:0;transform:scaleX(-1)}
+  .stage .cbl{bottom:0;left:0;transform:scaleY(-1)}.stage .cbr{bottom:0;right:0;transform:scale(-1)}
+  .suits{position:absolute;inset:auto;font-size:190px;color:rgba(255,80,80,.05);font-family:Georgia,serif;pointer-events:none;line-height:1}
+  .suits.a{top:6%;left:4%}.suits.b{bottom:2%;right:26%;font-size:150px}
+  .word{position:absolute;top:7%;right:6%;text-align:right;font-family:Georgia,'Times New Roman',serif;font-weight:900;line-height:.95}
+  .word .wm{font-size:clamp(28px,5.2vw,58px);letter-spacing:.08em;color:#fff;text-shadow:0 0 22px rgba(255,30,30,.65)}
+  .word .wm b{color:#ff3b4e}
+  .word .st{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;font-size:clamp(13px,1.8vw,21px);letter-spacing:.4em;color:#ff8080;margin-top:8px}
+  .panel{position:absolute;top:9%;right:3.5%;width:25%;height:76%;border-radius:14px;border:1px solid rgba(255,55,55,.6);
+    background:linear-gradient(165deg,#21060b,#0b0204 55%,#190409);box-shadow:0 0 26px rgba(255,0,0,.35),inset 0 0 40px rgba(0,0,0,.7)}
+  .panel .hd{text-align:center;font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;font-size:clamp(10px,1.2vw,14px);letter-spacing:.36em;color:#ff8080;padding-top:8px}
+  .panel .msg{margin:14% 10% 0;font-size:clamp(9px,1vw,12px);color:#e8c9cd;font-family:Tahoma,sans-serif;line-height:2}
+  .panel .msg b{color:#ff8080}
+  .card{position:absolute;left:4%;bottom:9%;width:52%;max-width:430px;padding:3.2% 4% 4%;border-radius:16px;text-align:center;
+    border:1px solid rgba(255,55,55,.55);font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;
+    background:radial-gradient(130% 60% at 50% 0%,rgba(255,45,45,.16),rgba(0,0,0,0) 60%),linear-gradient(165deg,#21060b,#0b0204 55%,#190409);
+    box-shadow:0 16px 44px rgba(0,0,0,.55),inset 0 0 50px rgba(0,0,0,.7)}
+  .card .top{display:flex;align-items:center;justify-content:center;gap:12px}
+  .card .medal{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:2px dashed rgba(255,120,120,.85);color:#ff5a6e;font-size:20px;box-shadow:0 0 14px rgba(255,0,0,.45)}
+  .card .lbl{font-size:clamp(14px,2vw,24px);letter-spacing:.3em;color:#ffb3b9;text-shadow:0 0 12px rgba(255,0,0,.6)}
+  .card .dig{font-size:clamp(38px,6.4vw,84px);line-height:1.1;color:#fff;text-shadow:0 0 24px rgba(255,30,30,.75);letter-spacing:.06em}
+  .card .sub{font-size:clamp(10px,1.3vw,15px);letter-spacing:.28em;color:#ff8080}
+  .card.live .dig{color:#ff5a6e;animation:pulse 1s ease-in-out infinite}
+  .card.live .lbl{color:#fff}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+  .cap{font-size:14px;color:#d8b7bc;margin:0 0 26px}
+  .cap b{color:#ffb3b9}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 22px}
+  button{background:#c81e35;color:#fff;border:0;border-radius:10px;padding:10px 20px;font-size:15px;font-family:inherit;cursor:pointer}
+  button:hover{background:#e52745}
+  button.ghost{background:#3a1420;border:1px solid #7a2b3a}
+  .note{background:#1e0a10;border:1px solid #571824;border-radius:12px;padding:14px 18px;font-size:14px;color:#d8b7bc}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>دو صحنه‌ی استارتینگ تازه با شمارش شروع — v132</h1>
+  <p class="hint">این پیش‌نمایش زنده است: تایمرها واقعاً می‌شمارند. دکمه‌ی «تست پایان شمارش» چند ثانیه‌ی آخر را نشان می‌دهد تا حالت WE ARE LIVE را ببینی.</p>
+  <div class="btns">
+    <button id="restart">↺ شروع دوباره‌ی شمارش</button>
+    <button id="endtest" class="ghost">⏩ تست پایان شمارش</button>
+  </div>
+
+  <div class="stage" id="st1">
+    <span class="corner ctl"></span><span class="corner ctr"></span><span class="corner cbl"></span><span class="corner cbr"></span>
+    <span class="suits a">♠</span><span class="suits b">♥</span>
+    <div class="word"><div class="wm">SAM<b>POKER</b></div><div class="st">STARTING SOON</div></div>
+    <div class="card">
+      <div class="top"><span class="medal">♠</span><span class="lbl">STREAM STARTS IN</span></div>
+      <div class="dig">05:00</div>
+      <div class="sub">GET READY — SHUFFLING THE DECK</div>
+    </div>
+  </div>
+  <p class="cap"><b>صحنه‌ی 01C — STARTING COUNTDOWN:</b> همان صفحه‌ی استارتینگ قبلی + کارت شمارش؛ بدون چت.</p>
+
+  <div class="stage" id="st2">
+    <span class="corner ctl"></span><span class="corner ctr"></span><span class="corner cbl"></span><span class="corner cbr"></span>
+    <span class="suits a">♦</span><span class="suits b">♣</span>
+    <div class="word" style="right:auto;left:6%;text-align:left"><div class="wm">SAM<b>POKER</b></div><div class="st">STARTING SOON</div></div>
+    <div class="panel"><div class="hd">LIVE CHAT</div>
+      <div class="msg"><b>کاربر۱:</b> سلام، بازی کی شروع می‌شه؟<br><b>کاربر۲:</b> آماده‌ام 🔥<br><b>کاربر۳:</b> امشب می‌گیریم!</div>
+    </div>
+    <div class="card">
+      <div class="top"><span class="medal">♠</span><span class="lbl">STREAM STARTS IN</span></div>
+      <div class="dig">05:00</div>
+      <div class="sub">GET READY — SHUFFLING THE DECK</div>
+    </div>
+  </div>
+  <p class="cap"><b>صحنه‌ی 01D — STARTING COUNTDOWN +CHAT:</b> همان نسخه با قاب چت متحرک (قابل جابه‌جایی در OBS).</p>
+
+  <div class="note">در پکیج واقعی، مدت شمارش از بخش «شمارنده‌ی شروع استریم» در SETTINGS-EASY عوض می‌شود (پیش‌فرض ۵ دقیقه؛ ۰ یعنی کارت پنهان). صحنه‌های قبلی 01 و 01B بدون هیچ تغییری سر جایشان‌اند.</div>
+</div>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  var timers=[];
+  function fmt(s){var m=Math.floor(s/60),x=s%60;return (m<10?'0':'')+m+':'+(x<10?'0':'')+x;}
+  function start(sec){
+    timers.forEach(clearInterval); timers=[];
+    cards.forEach(function(card){
+      var dig=card.querySelector('.dig'),lbl=card.querySelector('.lbl'),sub=card.querySelector('.sub');
+      card.classList.remove('live'); lbl.textContent='STREAM STARTS IN'; sub.textContent='GET READY — SHUFFLING THE DECK';
+      var end=Date.now()+sec*1000;
+      function render(){var left=Math.max(0,Math.round((end-Date.now())/1000)); dig.textContent=fmt(left);
+        if(left<=0){lbl.textContent='WE ARE LIVE'; sub.textContent='GOOD LUCK AT THE TABLES'; card.classList.add('live'); return true;} return false;}
+      if(!render()){ var iv=setInterval(function(){ if(render()) clearInterval(iv); },250); timers.push(iv); }
+    });
+  }
+  start(300);
+  document.getElementById('restart').addEventListener('click',function(){start(300);});
+  document.getElementById('endtest').addEventListener('click',function(){start(3);});
+})();
+</script>
+</body>
+</html>
