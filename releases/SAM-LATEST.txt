@@ -1,3 +1,5 @@
-SAM-STREAM-READY-v121-FIXED.zip
-MD5 f8a55a30e9f333d757f2b5c02917d292
-SIZE 34896662
+version=v122
+file=SAM-STREAM-READY-v122-FIXED.zip
+url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-v122-FIXED.zip
+md5=157f35fcfbe50bee49d9772efb401b02
+size=34906810
