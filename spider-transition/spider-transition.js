@@ -85,6 +85,7 @@
     clone.src = SRC.split('?')[0] + '?t=' + Date.now();
     stage.replaceChild(clone, img);
     img = clone;
+    stage.classList.remove('fading');
     stage.classList.add('playing');
     startAt = performance.now() / 1000;
     if (actx) scheduleSound(actx.currentTime + 0.03);
@@ -95,8 +96,10 @@
   function tick() {
     if (!playing) return;
     var t = performance.now() / 1000 - startAt;
+    if (t >= DUR - 0.45 && !stage.classList.contains('fading')) stage.classList.add('fading');
     if (t >= DUR) {
       playing = false;
+      stage.classList.remove('fading');
       stage.classList.remove('playing');
       if (LOOP) { setTimeout(play, 350); }
       return;

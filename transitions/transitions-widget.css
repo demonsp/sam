@@ -3,9 +3,10 @@ html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
 .pack-stage {
   position: fixed; inset: 0; width: 100vw; height: 100vh;
   opacity: 0; pointer-events: none;
-  transition: opacity 0.12s linear;
+  transition: opacity 0.45s ease;
 }
 .pack-stage.playing { opacity: 1; pointer-events: auto; cursor: pointer; }
+.pack-stage.playing.fading { opacity: 0; }
 .pack-stage img {
   width: 100%; height: 100%; object-fit: cover; display: block;
   user-select: none; -webkit-user-drag: none;

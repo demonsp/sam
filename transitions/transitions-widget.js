@@ -25,21 +25,30 @@ var SOUNDS = ['', '', '', '', '', '', '', '', '', '', '']; // optional hosted mp
 var SUPER_WEBP = 'sam-jackpot.webp';   // the 34s grand finale
 var SUPER_SOUND = '';                  // optional hosted mp3 for SUPER
 var SUPER_MIN = 0; // tip amount >= this plays SUPER instead (0 = never; e.g. 5000000)
+var VOLUME = 1.0; // sound volume 0..1
 
 (function () {
   var stage = document.getElementById('packStage');
   var img = document.getElementById('packImg');
   if (!stage || !img) return;
   var audio = new Audio();
-  var hideTimer = null, last = -1;
+  audio.volume = Math.max(0, Math.min(1, VOLUME));
+  var hideTimer = null, fadeTimer = null, last = -1;
+  var FADE_MS = 450;
+  function armTimers(durMs) {
+    if (hideTimer) clearTimeout(hideTimer);
+    if (fadeTimer) clearTimeout(fadeTimer);
+    stage.classList.remove('fading');
+    fadeTimer = setTimeout(function () { stage.classList.add('fading'); }, Math.max(0, durMs - FADE_MS));
+    hideTimer = setTimeout(function () { stage.classList.remove('playing'); stage.classList.remove('fading'); }, durMs);
+  }
   var DURATIONS = [14, 12, 12, 13, 12, 12, 12, 12, 13, 12, 12];
 
   function playSuper() {
     img.src = SUPER_WEBP.split('?')[0] + '?t=' + Date.now();
     stage.classList.add('playing');
     if (SUPER_SOUND) { audio.src = SUPER_SOUND; audio.currentTime = 0; audio.play().catch(function () {}); }
-    if (hideTimer) clearTimeout(hideTimer);
-    hideTimer = setTimeout(function () { stage.classList.remove('playing'); }, 34000);
+    armTimers(34000);
   }
   function playRandom() {
     var i;
@@ -48,8 +57,7 @@ var SUPER_MIN = 0; // tip amount >= this plays SUPER instead (0 = never; e.g. 50
     img.src = WEBPS[i].split('?')[0] + '?t=' + Date.now();
     stage.classList.add('playing');
     if (SOUNDS[i]) { audio.src = SOUNDS[i]; audio.currentTime = 0; audio.play().catch(function () {}); }
-    if (hideTimer) clearTimeout(hideTimer);
-    hideTimer = setTimeout(function () { stage.classList.remove('playing'); }, (DURATIONS[i] || 12) * 1000);
+    armTimers((DURATIONS[i] || 12) * 1000);
   }
   stage.addEventListener('click', playRandom);
   window.addEventListener('onEventReceived', function (ev) {
