@@ -1,5 +1,5 @@
-version=v128
-file=SAM-STREAM-READY-v128-FIXED.zip
-url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-v128-FIXED.zip
-md5=bd9c75b1c3c3dde2bc2690f69d0d7e14
-size=34914583
+version=v129
+file=SAM-STREAM-READY-v129-FIXED.zip
+url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-v129-FIXED.zip
+md5=0018440493cb716e4ce772711ced5b4f
+size=34915904

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>پیش‌نمایش ایده v129 — مدال عنکبوت گوشه‌ی صحنه</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#060607;font-family:Tahoma,Arial,sans-serif;color:#f0f2f4;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+  h1{font-size:19px;font-weight:700;margin-bottom:6px}
+  .sub{font-size:13px;color:#9aa3ab;margin-bottom:22px;text-align:center;line-height:1.9}
+  .stage{position:relative;width:min(1180px,96vw);aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid #3a1116;
+    background:radial-gradient(ellipse 90% 70% at 50% 35%,#3d0a10 0%,#1c0508 55%,#0a0a0c 100%);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .web{position:absolute;width:320px;height:320px;opacity:.15;pointer-events:none}
+  .web.tl{top:-40px;left:-40px}
+  .web.br{bottom:-40px;right:-40px;transform:rotate(180deg)}
+  .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:20px}
+  /* mock main-overlay topbar */
+  .topbar{width:min(920px,94%);display:flex;align-items:center;justify-content:space-between;direction:ltr;
+    padding:16px 22px;border-radius:18px;background:linear-gradient(180deg,rgba(30,6,10,.85),rgba(10,4,6,.9));border:1px solid rgba(255,65,85,.35)}
+  .brand{display:flex;align-items:center;gap:14px}
+  .bname{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:22px;letter-spacing:.26em;color:#f2f4f7;text-shadow:0 0 10px rgba(255,0,0,.7)}
+  .bname b{color:#ff2a3c}
+  .live{display:inline-flex;align-items:center;gap:9px;padding:8px 18px;border-radius:10px;background:rgba(38,2,2,.92);border:1px solid #ff2a3c;
+    font:700 13px Arial;letter-spacing:.2em;color:#fff;box-shadow:0 0 18px rgba(255,0,0,.45)}
+  .live i{width:9px;height:9px;border-radius:50%;background:#ff2a3c;box-shadow:0 0 10px #ff2a3c}
+  /* ===== the proposed piece: spider badge ===== */
+  .badge{position:relative;border-radius:50%;display:grid;place-items:center;flex:none;
+    background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.14),rgba(0,0,0,.45) 70%);
+    border:2px solid rgba(255,42,60,.85);
+    box-shadow:0 0 22px rgba(255,42,60,.55),inset 0 0 14px rgba(255,42,60,.30)}
+  .badge::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid rgba(255,42,60,.0)}
+  .badge.pulse::after{animation:ringpulse 2.4s ease-out infinite}
+  @keyframes ringpulse{0%{box-shadow:0 0 0 0 rgba(255,42,60,.45)}100%{box-shadow:0 0 0 16px rgba(255,42,60,0)}}
+  .badge svg{width:68%;height:68%}
+  .sizerow{display:flex;align-items:flex-end;gap:36px;direction:ltr}
+  .sizeitem{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .sizeitem small{font:600 11px Arial;color:#9aa3ab;letter-spacing:.1em}
+  .btn{background:#1a0d10;color:#ffd7db;border:1px solid #6e1b25;border-radius:999px;padding:9px 20px;font:700 13px Tahoma,Arial;cursor:pointer}
+  .btn:hover{border-color:#ff2a3c;color:#fff}
+  .note{max-width:780px;margin-top:18px;font-size:12.5px;line-height:2;color:#93a0aa;text-align:center}
+  .note b{color:#ffb3ba}
+</style>
+</head>
+<body>
+  <h1>پیش‌نمایش ایده‌ی v129 — مدال عنکبوت گوشه‌ی صحنه</h1>
+  <p class="sub">یک قطعه‌ی طراحی کوچک: مدال دایره‌ای عنکبوت/تار برای گوشه‌ی بالای صحنه‌های اصلی (کنار اسم برند) با پالس نور ملایم.<br>هنوز وارد پکیج نشده و فقط برای نظر شماست.</p>
+
+  <div class="stage" id="stage">
+    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <div class="centercol">
+      <div class="topbar">
+        <div class="brand">
+          <div class="badge pulse" style="width:56px;height:56px" data-badge></div>
+          <div class="bname">SAM<b>POKER</b></div>
+        </div>
+        <div class="live"><i></i>LIVE</div>
+      </div>
+      <div class="sizerow">
+        <div class="sizeitem"><div class="badge pulse" style="width:72px;height:72px" data-badge></div><small>72 px</small></div>
+        <div class="sizeitem"><div class="badge pulse" style="width:56px;height:56px" data-badge></div><small>56 px (پیشنهادی)</small></div>
+        <div class="sizeitem"><div class="badge pulse" style="width:40px;height:40px" data-badge></div><small>40 px</small></div>
+        <div class="sizeitem"><div class="badge pulse" style="width:28px;height:28px" data-badge></div><small>28 px</small></div>
+      </div>
+      <button class="btn" id="pulseBtn">خاموش/روشن کردن پالس نور</button>
+    </div>
+  </div>
+
+  <p class="note">ایده: مدال عنکبوت با حلقه‌ی نورِ پالس‌زن ملایم کنار اسم برند در نوار بالایی همه‌ی صحنه‌های اصلی؛ پالس را می‌شود خاموش کرد. اگر تأیید کنید، دور بعد این مدال کنار لوگوی فعلی تاپ‌بارها می‌نشیند (یا جایگزین آن می‌شود — نظر شما مهم است) و با انیمیشن خیلی ملایم، حواس‌پرت‌کن نیست. پیش‌نمایش‌های قبلی سر جایشان هستند.</p>
+
+<script>
+  var SPIDER='<svg viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="7"><path d="M100 8 L100 192 M8 100 L192 100 M34 34 L166 166 M166 34 L34 166"/><path d="M52 22 Q100 52 148 22 M30 52 Q100 88 170 52 M22 100 Q100 128 178 100 M30 148 Q100 112 170 148 M52 178 Q100 148 148 178"/></svg>';
+  document.querySelectorAll('[data-badge]').forEach(function(b){b.innerHTML=SPIDER;});
+  document.getElementById('pulseBtn').addEventListener('click',function(){
+    document.querySelectorAll('.badge').forEach(function(b){b.classList.toggle('pulse');});
+  });
+</script>
+</body>
+</html>

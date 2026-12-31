@@ -28,6 +28,10 @@
   @keyframes shine{0%,55%{left:-170px}85%,100%{left:112%}}
   .s-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:13px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);
     color:#eef1f4;font:600 14px Arial,sans-serif;white-space:nowrap;animation:rise .55s cubic-bezier(.2,.8,.25,1) backwards}
+  .s-chip .net{font-weight:800;letter-spacing:.05em}
+  .s-chip[data-net="twitch"] .net{color:#b98cff}
+  .s-chip[data-net="kick"] .net{color:#53fc18}
+  .s-chip[data-net="instagram"] .net{background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);-webkit-background-clip:text;background-clip:text;color:transparent}
   .s-chip svg{width:17px;height:17px;fill:#fff;filter:drop-shadow(0 0 6px rgba(255,255,255,.35))}
   .s-chip .hnd{color:#ffb3ba;font-weight:400}
   .s-chip:nth-child(1){animation-delay:.05s}.s-chip:nth-child(2){animation-delay:.17s}.s-chip:nth-child(3){animation-delay:.29s}
@@ -51,15 +55,15 @@
       <div class="smalline">FRIDAY — 21:00</div>
     </div>
     <div class="socials"><div class="socialbar" dir="ltr">
-      <span class="s-chip"><svg viewBox="0 0 24 24"><path d="M4 3h16v11l-4 4h-4l-3 3H7v-3H4V3zm2 2v10h3v3l3-3h3l3-3V5H6zm6 3h2v5h-2V8zm4 0h2v5h-2V8z"/></svg>TWITCH <span class="hnd">/ SamPoker2026</span></span>
-      <span class="s-chip"><svg viewBox="0 0 24 24"><path d="M3 3h18v14h-5l-3 4-3-4H3V3zm3 3v8h2V9.5l1.5 2 1.5-2V6H6zm8 0v3h3v2h-3v3h-2V6h2z"/></svg>KICK <span class="hnd">/ SamPoker2026</span></span>
-      <span class="s-chip"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1-5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 0 12 9.5zM17.8 6a1.2 1.2 0 1 1-1.2 1.2A1.2 1.2 0 0 1 17.8 6z"/></svg>INSTAGRAM <span class="hnd">/ sampoker.official</span></span>
+      <span class="s-chip" data-net="twitch"><svg viewBox="0 0 24 24"><path d="M4 3h16v11l-4 4h-4l-3 3H7v-3H4V3zm2 2v10h3v3l3-3h3l3-3V5H6zm6 3h2v5h-2V8zm4 0h2v5h-2V8z"/></svg><span class="net">TWITCH</span> <span class="hnd">/ SamPoker2026</span></span>
+      <span class="s-chip" data-net="kick"><svg viewBox="0 0 24 24"><path d="M3 3h18v14h-5l-3 4-3-4H3V3zm3 3v8h2V9.5l1.5 2 1.5-2V6H6zm8 0v3h3v2h-3v3h-2V6h2z"/></svg><span class="net">KICK</span> <span class="hnd">/ SamPoker2026</span></span>
+      <span class="s-chip" data-net="instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.8 6a1.2 1.2 0 1 1-1.2 1.2A1.2 1.2 0 0 1 17.8 6z"/></svg><span class="net">INSTAGRAM</span> <span class="hnd">/ sampoker.official</span></span>
     </div></div>
   </div>
 
   <div class="label">صفحه‌ی استراحت — BREAK ‏(چیپ‌های پیامی شیشه‌ای)</div>
   <div class="stage">
-    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.8 6a1.2 1.2 0 1 1-1.2 1.2A1.2 1.2 0 0 1 17.8 6z"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
     <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
     <div class="centercol">
       <div class="ring"><svg width="36" height="36" viewBox="0 0 24 24" fill="#ff2a3c"><path d="M12 2l1.2 4.2L17 3.4l-.6 4.4L20.5 6l-2.7 3.5 4.2 1-4.2 1 2.7 3.5-4.1-1.8.6 4.4-3.8-2.8L12 21l-1.2-6.2-3.8 2.8.6-4.4-4.1 1.8 2.7-3.5-4.2-1 4.2-1L3.5 6l4.1 1.8L7 3.4l3.8 2.8z"/></svg></div>
