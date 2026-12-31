@@ -1,4 +1,3 @@
-version=v112
-url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-v112-FIXED.zip
-md5=a81e32dc58493b3cdd30291e3028bfbd
-size=34379980
+SAM-STREAM-READY-v113-FIXED.zip
+MD5 e8ad32226d5590414747fe386129a86d
+SIZE 34393401
