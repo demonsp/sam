@@ -1,4 +1,4 @@
-version=v104
-url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-v104-FIXED.zip
-md5=23cd147ee9a21eb8f4d7f4e1c9aa5a27
-size=34362120
+version=v105
+url=https://raw.githubusercontent.com/demonsp/sam/arena/05773d05-sam/releases/SAM-STREAM-READY-v105-FIXED.zip
+md5=3fd0f102bf7b65fc74ca2de6bf8ce5b5
+size=34362282

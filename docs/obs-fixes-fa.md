@@ -655,3 +655,12 @@
 - **اصلاح واقعی v104:** ‏`MAKE-SHARE.bat`‎ و ‎START-SAM.bat‎ (ساخته‌شده در v103) LF-only بودند؛ همه‌ی ‎.bat‎های درخت به CRLF تبدیل و در تست قفل شدند.
 
 تست v104: اسپک برابر v103 به‌جز نام پوشه، داده‌ی user-settings برابر، صفر رشته‌ی auto-detect، بالانس PS صفر (۹ فایل)، CRLF همه‌ی بات‌ها، صفر آیدی تکراری SVG، صفر dir=rtl لاتین، همه‌ی دارایی‌های HTML موجود — PASS؛ jsdom: ALL PASS. ZIP = v103 به‌علاوه‌ی ۵ فایل v103 (بدون تغییر تعداد) با بامپ نسخه.
+## v105 — باگ واقعی نگهبان از اسکرین‌شات کاربر: فضای نام اشتباه ArraySegment
+
+اسکرین‌شات کاربر (پنجره‌ی TABLE WATCHER) هر ~۱۰ ثانیه: ‎OBS websocket handshake failed: Cannot find type [System.Net.WebSockets.ArraySegment[byte]]‎ و ‎Live bind failed (will reconnect)‎. ریشه: در ‎Send-WsText/Recv-WsText‎ اسم نوع به‌صورت ‎'System.Net.WebSockets.ArraySegment[byte]'‎ نوشته شده بود؛ ‎ArraySegment<T>‎ در ‎System‎ است (mscorlib)، نه ‎System.Net.WebSockets‎. پیام «assembly is loaded» گمراه‌کننده بود. این لاین از v85 هرگز روی پاورشل واقعی اجرا نشده بود (فقط mirror پایتون) — دقیقاً همان کلاس مشکلی که در v104 هشدارش را داده بودم.
+
+- اصلاح: هر دو مورد به ‎'System.ArraySegment[byte]'‎؛ به‌علاوه ‎Add-Type System.Net.WebSockets‎ کنار ‎.Client‎ لود می‌شود (اینوم ‎WebSocketMessageType‎ آنجا است).
+- ضد اسپم: تابع ‎WatchLogThrottled‎ (همان خطا حداکثر دقیقه‌ای یک بار) روی handshake/live-bind/chat-sync/loop-error نشست؛ قبلاً فقط خطای اتصال و نبودِ فایل رمز محدود شده بودند.
+- توضیح کاربر: پنجره‌ی نگهبان باید در طول استریم باز بماند (Minimize مجاز است) چون بایند زنده‌ی میزها با ‎SetCurrentScene‎/‎SetSceneItemTransform‎ از همین مسیر انجام می‌شود؛ با بستنش فقط assign ابتدای اجرا کار می‌کند.
+
+تست v105: صفر مورد ‎WebSockets.ArraySegment‎ در کل درخت PS، دو مورد ‎System.ArraySegment[byte]‎، هر دو اسمبلی لود می‌شوند، هر ۴ نقطه‌ی لاگ پرسر‌وصدا throttled، اسپک برابر v104 به‌جز نام پوشه، بالانس PS صفر — PASS.
