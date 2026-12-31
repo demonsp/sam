@@ -86,3 +86,4 @@
 - تحویل هر نسخه: ZIP کامل + ابزار آپدیت (`releases/SAM-UPDATE-TOOL.zip`)؛ آپدیت/پچ هرگز نباید کانفیگ مشتری را پاک کند.
 - ادعای «بی‌نقص/تمام» ممنوع؛ گزارش صادقانه از تست‌ها و موارد باز الزامی است (دفتر باگ: BUG-HUNT-LOG).
 - نوار شیشه‌ای اجتماعی (v127، از پیش‌نمایش تأییدشده‌ی v126): ‏applySocials‏ در config.js فقط ردیف‌های واقعی ‏.socials‏ را داخل ‏<div class="socialbar">‏ می‌پیچد؛ ردیف‌های پیامی END/BRK بدون wrapper می‌مانند (گارد v125). استایل شیشه‌ای انتهای ‏theme.css‏ است (.socials .socialbar + ‏.socials .chip‏). میکروپیج‌های chiprow دست‌نخورده‌اند.
+- ‏CHAT/chat-fallback.html‏ (از v128) مثل بقیه صفحات config/user-settings/apply را لود می‌کند و نام کانال توییچ و اسلاگ کیک را از ‏SAM.settings.socials‏ می‌خواند (samSocialHandle، فال‌بک sampoker2026) — تغییر هندل در SETTINGS-EASY روی چت فال‌بک هم اثر می‌گذارد.
