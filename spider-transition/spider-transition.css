@@ -1,10 +1,12 @@
-html,body{margin:0;padding:0;width:100%;height:100%;background:transparent;overflow:hidden}
-.stage{position:fixed;inset:0;background:transparent}
-.stage svg{width:100%;height:100%;display:block}
-#spiderG{filter:drop-shadow(0 0 22px rgba(255,45,75,.55))}
-#thread{stroke:rgba(255,235,240,.92);stroke-width:3;stroke-linecap:round}
-#threadGlow{stroke:rgba(255,90,110,.28);stroke-width:8;stroke-linecap:round}
-.strand{stroke:#fff0f4;stroke-width:4;stroke-linecap:round}
-.strandGlow{stroke:rgba(255,120,140,.35);stroke-width:13;stroke-linecap:round}
-.cweb{opacity:0}
-.burst{opacity:0}
+/* SAM spider donation transition v2 (photoreal) - transparent full-screen stage */
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+.spider-stage {
+  position: fixed; inset: 0; width: 100vw; height: 100vh;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.12s linear;
+}
+.spider-stage.playing { opacity: 1; pointer-events: auto; cursor: pointer; }
+.spider-stage img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  user-select: none; -webkit-user-drag: none;
+}
