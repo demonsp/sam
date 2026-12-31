@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>پیش‌نمایش ایده v131 — کارت شمارش شروع SAM POKER</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#060607;font-family:Tahoma,Arial,sans-serif;color:#f0f2f4;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+  h1{font-size:19px;font-weight:700;margin-bottom:6px}
+  .sub{font-size:13px;color:#9aa3ab;margin-bottom:22px;text-align:center;line-height:1.9}
+  .stage{position:relative;width:min(1180px,96vw);aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid #3a1116;
+    background:radial-gradient(ellipse 90% 70% at 50% 35%,#3d0a10 0%,#1c0508 55%,#0a0a0c 100%);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .web{position:absolute;width:320px;height:320px;opacity:.15;pointer-events:none}
+  .web.tl{top:-40px;left:-40px}
+  .web.br{bottom:-40px;right:-40px;transform:rotate(180deg)}
+  .embers i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ff5a3c;opacity:.7;animation:float 9s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-46px)}}
+  .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:20px;transform-origin:center center}
+  /* ===== the proposed piece: fully SAM POKER branded countdown card ===== */
+  .cdcard{position:relative;width:min(800px,93%);direction:ltr;padding:20px 28px 36px;border-radius:24px;overflow:hidden;text-align:center;
+    background:linear-gradient(160deg,rgba(52,9,15,.90),rgba(16,4,7,.95));
+    border:1px solid rgba(255,42,60,.75);
+    box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 40px -8px rgba(255,42,60,.75),inset 0 1px 0 rgba(255,255,255,.10);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .cdcard::after{content:"";position:absolute;top:0;bottom:0;left:-180px;width:130px;
+    background:linear-gradient(100deg,transparent,rgba(255,120,130,.12),transparent);transform:skewX(-18deg);animation:shine 4.6s ease-in-out infinite;pointer-events:none}
+  @keyframes shine{0%,50%{left:-180px}82%,100%{left:115%}}
+  .cweb{position:absolute;width:190px;height:190px;opacity:.30;pointer-events:none}
+  .cweb.tl{top:-24px;left:-24px}
+  .cweb.br{bottom:-24px;right:-24px;transform:rotate(180deg)}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,42,60,.12);pointer-events:none;line-height:1}
+  .suit.spade{top:6px;right:20px;font-size:88px}
+  .suit.heart{bottom:32px;left:22px;font-size:58px}
+  .toprow{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;position:relative;z-index:2}
+  .wordmark{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:17px;letter-spacing:.42em;color:#fff;text-shadow:0 0 14px rgba(255,42,60,.8)}
+  .wordmark b{color:#ff2a3c}
+  .tierpill{font:800 10.5px Arial;letter-spacing:.22em;color:#ffd7db;border:2px dashed rgba(255,255,255,.75);border-radius:999px;padding:6px 14px;background:rgba(255,42,60,.16)}
+  .medal{width:84px;height:84px;margin:4px auto 6px;border-radius:50%;display:grid;place-items:center;position:relative;z-index:2;
+    background:radial-gradient(circle at 35% 30%,#7a1220,#2a0409 75%);
+    border:6px dashed rgba(255,240,240,.92);
+    box-shadow:0 0 28px -4px rgba(255,42,60,.8),inset 0 0 16px rgba(0,0,0,.65)}
+  .medal .glyph{font-family:Georgia,serif;font-size:40px;color:#fff;line-height:1;text-shadow:0 2px 10px rgba(255,42,60,.9)}
+  .kicker{font:700 13px Arial;letter-spacing:.38em;color:#ff8a94;position:relative;z-index:2}
+  .timer{font-family:'Arial Black',Arial,sans-serif;font-size:84px;line-height:1.05;letter-spacing:.06em;color:#fff;position:relative;z-index:2;
+    text-shadow:0 6px 30px rgba(0,0,0,.65),0 0 26px rgba(255,42,60,.55);font-variant-numeric:tabular-nums}
+  .timer.tick{animation:tickpulse .5s ease}
+  @keyframes tickpulse{0%{transform:scale(1)}40%{transform:scale(1.035)}100%{transform:scale(1)}}
+  .subline{font:400 15px Arial;color:#d8dde3;position:relative;z-index:2;margin-top:2px}
+  .subline b{color:#fff}
+  .ribbon{position:absolute;left:0;right:0;bottom:0;height:27px;display:flex;align-items:center;justify-content:center;
+    font:800 10.5px Arial;letter-spacing:.32em;color:#fff;background:linear-gradient(90deg,#6d0a1a,#e01e35 50%,#6d0a1a)}
+  .cdcard.live-on{animation:livepulse 1.6s ease-in-out infinite}
+  @keyframes livepulse{0%,100%{box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 40px -8px rgba(255,42,60,.75)}50%{box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 64px -4px rgba(255,42,60,1)}}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;direction:ltr}
+  .typebtn{background:#1a0d10;color:#ffd7db;border:1px solid #6e1b25;border-radius:999px;padding:9px 20px;font:700 13px Tahoma,Arial;cursor:pointer;transition:all .15s}
+  .typebtn:hover{border-color:#ff5560;color:#fff}
+  .typebtn.on{background:#c2142c;border-color:#ff5560;color:#fff;box-shadow:0 0 16px -4px #ff2a3c}
+  .note{max-width:780px;margin-top:18px;font-size:12.5px;line-height:2;color:#93a0aa;text-align:center}
+  .note b{color:#ffb3ba}
+</style>
+</head>
+<body>
+  <h1>پیش‌نمایش ایده‌ی v131 — کارت شمارش شروع استریم</h1>
+  <p class="sub">کارت شمارش معکوس برای صفحات شروع/استراحت، کاملاً با هویت SAM POKER (چیپ پوکر، تار، خال ورق، تم قرمز).<br>هنوز وارد پکیج نشده؛ تایمرش زنده کار می‌کند — وقتی به صفر برسد حالت «WE ARE LIVE» می‌شود.</p>
+
+  <div class="stage" id="stage">
+    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+    <div class="embers">
+      <i style="left:12%;top:72%;animation-delay:0s"></i><i style="left:22%;top:80%;animation-delay:1.4s"></i>
+      <i style="left:78%;top:70%;animation-delay:.7s"></i><i style="left:86%;top:82%;animation-delay:2.1s"></i>
+      <i style="left:64%;top:86%;animation-delay:2.8s"></i><i style="left:36%;top:88%;animation-delay:1.9s"></i>
+    </div>
+    <div class="centercol">
+      <!-- ===== proposed SAM POKER countdown card (demo timer) ===== -->
+      <div class="cdcard" id="card">
+        <svg class="cweb tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1.2"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+        <svg class="cweb br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1.2"><path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/><path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/></svg>
+        <div class="suit spade">&#9824;</div>
+        <div class="suit heart">&#9829;</div>
+        <div class="toprow">
+          <div class="wordmark">SAM<b>POKER</b></div>
+          <div class="tierpill" id="tierpill">STARTING SOON</div>
+        </div>
+        <div class="medal"><div class="glyph">&#9827;</div></div>
+        <div class="kicker" id="kicker">STARTING IN</div>
+        <div class="timer" id="timer">05:00</div>
+        <div class="subline"><b>FRIDAY — 21:00</b> • grab your seat, cards fly soon</div>
+        <div class="ribbon">SAM POKER • SEE YOU AT THE TABLES</div>
+      </div>
+      <div class="controls">
+        <button class="typebtn" data-sec="30">00:30</button>
+        <button class="typebtn on" data-sec="300">05:00</button>
+        <button class="typebtn" data-sec="600">10:00</button>
+        <button class="typebtn" id="pauseBtn">توقف / ادامه</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="note">کاربرد پیشنهادی: کارت شمارش در صفحه‌های شروع و استراحت تا بیننده بداند استریم کی برمی‌گردد/شروع می‌شود؛ زمان از تنظیمات (schedule) می‌آید و در نسخه‌ی واقعی با تایمر واقعی صفحه کار می‌کند. اگر تأیید کنید، با همین هویت کامل برند ساخته می‌شود؛ پیش‌نمایش‌های قبلی سر جایشان هستند تا انتخاب کنی.</p>
+
+<script>
+  var timerEl=document.getElementById('timer'), card=document.getElementById('card'),
+      kickerEl=document.getElementById('kicker'), pillEl=document.getElementById('tierpill');
+  var remaining=300, running=true, timerId=null;
+  function fmt(s){var m=Math.floor(s/60), sec=s%60; return (m<10?'0':'')+m+':'+(sec<10?'0':'')+sec;}
+  function render(){
+    timerEl.textContent=fmt(remaining);
+    if(remaining<=0){
+      kickerEl.textContent='WE ARE LIVE'; pillEl.textContent='LIVE NOW';
+      timerEl.textContent='LIVE';
+      card.classList.add('live-on');
+    }
+  }
+  function step(){
+    if(!running||remaining<=0) return;
+    remaining--;
+    render();
+    timerEl.classList.remove('tick'); void timerEl.offsetWidth; timerEl.classList.add('tick');
+    if(remaining<=0){running=false;}
+  }
+  function startTimer(){ if(timerId) clearInterval(timerId); timerId=setInterval(step,1000); }
+  document.querySelectorAll('[data-sec]').forEach(function(b){
+    b.addEventListener('click',function(){
+      remaining=parseInt(b.dataset.sec,10); running=true;
+      card.classList.remove('live-on');
+      kickerEl.textContent='STARTING IN'; pillEl.textContent='STARTING SOON';
+      document.querySelectorAll('[data-sec]').forEach(function(x){x.classList.toggle('on',x===b);});
+      render(); startTimer();
+    });
+  });
+  document.getElementById('pauseBtn').addEventListener('click',function(){ running=!running; });
+  render(); startTimer();
+  function fitPreview(){
+    var st=document.getElementById('stage'), col=st.querySelector('.centercol');
+    col.style.transform='';
+    var natW=Math.max(card.offsetWidth,320), natH=col.scrollHeight;
+    var s=Math.min(1,(st.clientWidth*0.97)/natW,(st.clientHeight*0.94)/natH);
+    col.style.transform='scale('+s+')';
+  }
+  window.addEventListener('resize',fitPreview); fitPreview(); setTimeout(fitPreview,350);
+</script>
+</body>
+</html>

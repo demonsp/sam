@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>پیش‌نمایش ایده v127 (بازطراحی برندمحور v129) — کارت الرت SAM POKER</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#060607;font-family:Tahoma,Arial,sans-serif;color:#f0f2f4;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 16px 40px}
+  h1{font-size:19px;font-weight:700;margin-bottom:6px}
+  .sub{font-size:13px;color:#9aa3ab;margin-bottom:22px;text-align:center;line-height:1.9}
+  .stage{position:relative;width:min(1180px,96vw);aspect-ratio:16/9;border-radius:22px;overflow:hidden;border:1px solid #3a1116;
+    background:radial-gradient(ellipse 90% 70% at 50% 35%,#3d0a10 0%,#1c0508 55%,#0a0a0c 100%);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .web{position:absolute;width:340px;height:340px;opacity:.16;pointer-events:none}
+  .web.tl{top:-40px;left:-40px}
+  .web.br{bottom:-40px;right:-40px;transform:rotate(180deg)}
+  .embers i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ff5a3c;opacity:.7;animation:float 9s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-46px)}}
+  .centercol{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:20px;transform-origin:center center}
+  /* ===== the proposed piece: fully SAM POKER branded alert card ===== */
+  .alertcard{position:relative;width:min(800px,93%);direction:ltr;padding:20px 28px 34px;border-radius:24px;overflow:hidden;
+    background:linear-gradient(160deg,rgba(52,9,15,.90),rgba(16,4,7,.95));
+    border:1px solid rgba(255,42,60,.75);
+    box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 40px -8px rgba(255,42,60,.75),inset 0 1px 0 rgba(255,255,255,.10);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .alertcard::after{content:"";position:absolute;top:0;bottom:0;left:-180px;width:130px;
+    background:linear-gradient(100deg,transparent,rgba(255,120,130,.12),transparent);transform:skewX(-18deg);animation:shine 4.2s ease-in-out infinite;pointer-events:none}
+  @keyframes shine{0%,50%{left:-180px}82%,100%{left:115%}}
+  .alertcard.pop{animation:pop .6s cubic-bezier(.2,.9,.3,1.25) both}
+  @keyframes pop{0%{opacity:0;transform:scale(.82) translateY(22px)}60%{transform:scale(1.04)}100%{opacity:1;transform:scale(1)}}
+  .cweb{position:absolute;width:190px;height:190px;opacity:.30;pointer-events:none}
+  .cweb.tl{top:-24px;left:-24px}
+  .cweb.br{bottom:-24px;right:-24px;transform:rotate(180deg)}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,42,60,.12);pointer-events:none;line-height:1}
+  .suit.spade{top:6px;right:18px;font-size:92px}
+  .suit.heart{bottom:26px;left:20px;font-size:64px}
+  .toprow{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;position:relative;z-index:2}
+  .wordmark{font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:17px;letter-spacing:.42em;color:#fff;text-shadow:0 0 14px rgba(255,42,60,.8)}
+  .wordmark b{color:#ff2a3c}
+  .tierpill{font:800 10.5px Arial;letter-spacing:.22em;color:#ffd7db;border:2px dashed rgba(255,255,255,.75);border-radius:999px;padding:6px 14px;background:rgba(255,42,60,.16)}
+  .tierpill.hide{display:none}
+  .mainrow{display:flex;align-items:center;gap:24px;position:relative;z-index:2}
+  .medal{width:96px;height:96px;flex:none;border-radius:50%;display:grid;place-items:center;color:#fff;
+    background:radial-gradient(circle at 35% 30%,#7a1220,#2a0409 75%);
+    border:6px dashed rgba(255,240,240,.92);
+    box-shadow:0 0 30px -4px rgba(255,42,60,.8),inset 0 0 18px rgba(0,0,0,.65)}
+  .medal svg{width:46px;height:46px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 2px 8px rgba(255,42,60,.9))}
+  .texts{min-width:0}
+  .kicker{font:700 13px Arial;letter-spacing:.34em;color:#ff8a94;margin-bottom:7px}
+  .title{font-family:'Arial Black',Arial,sans-serif;font-size:38px;line-height:1;letter-spacing:.05em;color:#fff;text-shadow:0 4px 22px rgba(0,0,0,.65),0 0 18px rgba(255,42,60,.45)}
+  .subline{margin-top:9px;font:400 16px Arial;color:#d8dde3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .subline b{color:#fff}
+  .ribbon{position:absolute;left:0;right:0;bottom:0;height:27px;display:flex;align-items:center;justify-content:center;
+    font:800 10.5px Arial;letter-spacing:.32em;color:#fff;background:linear-gradient(90deg,#6d0a1a,#e01e35 50%,#6d0a1a)}
+  .chiprow-demo{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;direction:ltr}
+  .typebtn{background:#1a0d10;color:#ffd7db;border:1px solid #6e1b25;border-radius:999px;padding:9px 20px;font:700 13px Tahoma,Arial;cursor:pointer;transition:all .15s}
+  .typebtn:hover{border-color:#ff5560;color:#fff}
+  .typebtn.on{background:#c2142c;border-color:#ff5560;color:#fff;box-shadow:0 0 16px -4px #ff2a3c}
+  .note{max-width:780px;margin-top:18px;font-size:12.5px;line-height:2;color:#93a0aa;text-align:center}
+  .note b{color:#ffb3ba}
+</style>
+</head>
+<body>
+  <h1>پیش‌نمایش ایده‌ی v127 — کارت الرت (بازطراحی کامل برندمحور)</h1>
+  <p class="sub">طبق بازخورد شما، این‌بار کاملاً با هویت SAM POKER: تم قرمز یکدست، مدال چیپ پوکر، تار عنکبوت، خال‌های ورق و اسم برند روی کارت.<br>هنوز وارد پکیج نشده؛ با دکمه‌ها تایپ الرت را عوض کنید.</p>
+
+  <div class="stage" id="stage">
+    <svg class="web tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1">
+      <path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/>
+      <path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/>
+    </svg>
+    <svg class="web br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1">
+      <path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/>
+      <path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/>
+    </svg>
+    <div class="embers">
+      <i style="left:12%;top:72%;animation-delay:0s"></i><i style="left:22%;top:80%;animation-delay:1.4s"></i>
+      <i style="left:78%;top:70%;animation-delay:.7s"></i><i style="left:86%;top:82%;animation-delay:2.1s"></i>
+      <i style="left:64%;top:86%;animation-delay:2.8s"></i><i style="left:36%;top:88%;animation-delay:1.9s"></i>
+    </div>
+    <div class="centercol">
+      <!-- ===== proposed SAM POKER alert card (demo data mirrors widget defaults) ===== -->
+      <div class="alertcard pop" id="card">
+        <svg class="cweb tl" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1.2">
+          <path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/>
+          <path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/>
+        </svg>
+        <svg class="cweb br" viewBox="0 0 200 200" fill="none" stroke="#ff5560" stroke-width="1.2">
+          <path d="M0 0 L200 30 M0 0 L170 90 M0 0 L110 160 M0 0 L40 200 M0 0 L200 0 M0 0 L0 200"/>
+          <path d="M25 10 Q60 45 120 30 M15 45 Q70 95 160 75 M10 90 Q80 150 185 120 M30 140 Q95 185 195 165"/>
+        </svg>
+        <div class="suit spade">&#9824;</div>
+        <div class="suit heart">&#9829;</div>
+        <div class="toprow">
+          <div class="wordmark">SAM<b>POKER</b></div>
+          <div class="tierpill" id="tierpill">GOLD CHIP</div>
+        </div>
+        <div class="mainrow">
+          <div class="medal" id="medal"></div>
+          <div class="texts">
+            <div class="kicker" id="kicker">NEW DONATION</div>
+            <div class="title" id="title">DONATION</div>
+            <div class="subline" id="subline"><b>NIGHT_CRAWLER</b> donated 250,000 Toman</div>
+          </div>
+        </div>
+        <div class="ribbon" id="ribbon">THANK YOU FOR YOUR SUPPORT</div>
+      </div>
+      <div class="chiprow-demo">
+        <button class="typebtn on" data-type="donation">دونیت</button>
+        <button class="typebtn" data-type="follow">فالو</button>
+        <button class="typebtn" data-type="sub">ساب</button>
+        <button class="typebtn" data-type="raid">رید</button>
+        <button class="typebtn" data-type="cheer">چیر</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="note">تفاوت این نسخه با قبلی: به‌جای رنگ‌های جدا برای هر تایپ، همه‌چیز در تم قرمز برند یکدست است و هویت SAM POKER دارد — مدال چیپ پوکر با لبه‌ی خط‌چین، تار عنکبوت در گوشه‌های کارت، خال‌های ورق به‌صورت واترمارک، اسم برند بالای کارت و نوار پایینی قرمزِ برند. تایپ فقط با آیکون مدال و متن‌ها از هم جدا می‌شود. اگر این مدل را تأیید کنید، همین ظاهر جای کارت فعلی ویجت الرت می‌نشیند؛ صداها و زمان‌بندی ویجت دست نمی‌خورد.</p>
+
+<script>
+  var ICONS={
+    gift:'<svg viewBox="0 0 24 24"><path d="M3 8h18v3H3zM5 11v9h14v-9M12 8v12M12 8s-4 0-4-2.2C8 4 10 3.5 11 4.6c.7.8 1 3.4 1 3.4zm0 0s4 0 4-2.2c0-1.8-2-2.3-3-1.2-.7.8-1 3.4-1 3.4z"/></svg>',
+    heart:'<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15 3.5 9.3C3.5 6.4 5.6 4.5 8 4.5c1.7 0 3.2.9 4 2.2.8-1.3 2.3-2.2 4-2.2 2.4 0 4.5 1.9 4.5 4.8 0 5.7-8.5 11.2-8.5 11.2z"/></svg>',
+    crown:'<svg viewBox="0 0 24 24"><path d="M3 8l4 3 5-6 5 6 4-3v9H3zM3 21h18"/></svg>',
+    users:'<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5S13.9 16 14.5 19"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.7c2.3.2 3.9 1.6 4.4 4.3"/></svg>',
+    bolt:'<svg viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg>'
+  };
+  var TYPES={
+    donation:{icon:'gift',kicker:'NEW DONATION',title:'DONATION',sub:'<b>NIGHT_CRAWLER</b> donated 250,000 Toman',ribbon:'THANK YOU FOR YOUR SUPPORT',pill:'GOLD CHIP'},
+    follow:{icon:'heart',kicker:'NEW FOLLOWER',title:'FOLLOW',sub:'<b>SPIDER_FAN</b> just followed the channel',ribbon:'WELCOME TO SAM POKER',pill:null},
+    sub:{icon:'crown',kicker:'NEW SUBSCRIBER',title:'SUBSCRIBED',sub:'<b>RAISE_ROY</b> became a subscriber',ribbon:'YOU ARE ONE OF US NOW',pill:null},
+    raid:{icon:'users',kicker:'RAID INCOMING',title:'RAID',sub:'<b>WEB_MASTER</b> brought their viewers along',ribbon:'WELCOME RAIDERS',pill:null},
+    cheer:{icon:'bolt',kicker:'CHEER',title:'CHEERS',sub:'<b>ALL_IN_ANDY</b> cheered with bits',ribbon:'BITS SUPPORT',pill:null}
+  };
+  var card=document.getElementById('card');
+  function setType(name){
+    var T=TYPES[name]; if(!T) return;
+    document.getElementById('medal').innerHTML=ICONS[T.icon];
+    document.getElementById('kicker').textContent=T.kicker;
+    document.getElementById('title').textContent=T.title;
+    document.getElementById('subline').innerHTML=T.sub;
+    document.getElementById('ribbon').textContent=T.ribbon;
+    var pill=document.getElementById('tierpill');
+    if(T.pill){pill.textContent=T.pill;pill.classList.remove('hide');}else{pill.classList.add('hide');}
+    document.querySelectorAll('.typebtn').forEach(function(b){b.classList.toggle('on',b.dataset.type===name);});
+    card.classList.remove('pop'); void card.offsetWidth; card.classList.add('pop');
+  }
+  document.querySelectorAll('.typebtn').forEach(function(b){b.addEventListener('click',function(){setType(b.dataset.type);});});
+  setType('donation');
+  function fitPreview(){
+    var st=document.getElementById('stage'), col=st.querySelector('.centercol');
+    col.style.transform='';
+    var natW=Math.max(card.offsetWidth,320), natH=col.scrollHeight;
+    var s=Math.min(1,(st.clientWidth*0.97)/natW,(st.clientHeight*0.94)/natH);
+    col.style.transform='scale('+s+')';
+  }
+  window.addEventListener('resize',fitPreview); fitPreview(); setTimeout(fitPreview,350);
+</script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAM POKER — گالری ایده‌های تازه (v133)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0204;color:#f5e9ea;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 18px 70px}
+  h1{font-size:25px;margin:0 0 4px;color:#ffb3b9}
+  .hint{color:#d8b7bc;font-size:14px;margin:0 0 8px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:18px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  .idea{background:#150409;border:1px solid #571824;border-radius:16px;padding:16px}
+  .idea h2{font-size:17px;margin:0 0 10px;color:#ffb3b9}
+  .idea h2 .no{display:inline-block;background:#c81e35;color:#fff;border-radius:8px;padding:0 9px;margin-left:6px;font-size:14px}
+  .cap{font-size:13.5px;color:#d8b7bc;margin:10px 2px 0}
+  .cap b{color:#ffb3b9}
+  .st{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid rgba(255,55,55,.45);
+    background:radial-gradient(120% 75% at 50% 0%,rgba(255,45,45,.15),rgba(0,0,0,0) 55%),linear-gradient(160deg,#1c0509,#070103 62%,#150309)}
+  .crn{position:absolute;width:96px;height:70px;opacity:.55;pointer-events:none;background:radial-gradient(ellipse 100% 100% at 0% 0%,rgba(255,120,120,.4) 0%,transparent 70%)}
+  .crn.tl{top:0;left:0}.crn.tr{top:0;right:0;transform:scaleX(-1)}.crn.bl{bottom:0;left:0;transform:scaleY(-1)}.crn.br{bottom:0;right:0;transform:scale(-1)}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,80,80,.06);line-height:1;pointer-events:none}
+  .wm{position:absolute;top:6%;right:5.5%;font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:clamp(15px,2.4vw,26px);letter-spacing:.07em;color:#fff;text-shadow:0 0 16px rgba(255,30,30,.65)}
+  .wm b{color:#ff3b4e}
+  .bebas{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif}
+  .card{position:absolute;background:radial-gradient(130% 60% at 50% 0%,rgba(255,45,45,.16),rgba(0,0,0,0) 60%),linear-gradient(165deg,#21060b,#0b0204 55%,#190409);
+    border:1px solid rgba(255,55,55,.55);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.55),inset 0 0 44px rgba(0,0,0,.7)}
+  .medal{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:2px dashed rgba(255,120,120,.85);color:#ff5a6e;font-size:15px;box-shadow:0 0 12px rgba(255,0,0,.45);vertical-align:middle}
+  .lbl{letter-spacing:.3em;color:#ffb3b9;text-shadow:0 0 10px rgba(255,0,0,.6)}
+  /* 1 leaderboard */
+  .lb{top:12%;right:5%;width:44%;padding:4% 5%}
+  .lb h3{margin:0 0 8px;font-size:clamp(11px,1.5vw,16px);letter-spacing:.28em;color:#ffb3b9;font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;text-align:center}
+  .lb .row{display:flex;justify-content:space-between;font-size:clamp(10px,1.4vw,15px);padding:3px 0;border-bottom:1px dashed rgba(255,120,120,.25);color:#f3dfe2}
+  .lb .row b{color:#ff8080}
+  .lb .row.first{color:#fff;font-weight:bold}
+  /* 2 jackpot */
+  .jp{left:50%;top:50%;transform:translate(-50%,-50%);width:62%;padding:4% 6%;text-align:center}
+  .jp .num{font-size:clamp(24px,4.4vw,52px);color:#fff;text-shadow:0 0 22px rgba(255,30,30,.8);letter-spacing:.05em;line-height:1.1}
+  .jp .cap2{font-size:clamp(10px,1.4vw,15px);letter-spacing:.32em;color:#ff8080}
+  /* 3 recent follower ribbon */
+  .rf{left:0;right:0;bottom:0;height:13%;border-top:1px solid rgba(255,55,55,.55);background:linear-gradient(90deg,rgba(200,30,53,.0),rgba(200,30,53,.28),rgba(200,30,53,0));
+    display:flex;align-items:center;justify-content:center;gap:10px;font-size:clamp(11px,1.8vw,20px)}
+  .rf .heart{color:#ff5a6e;text-shadow:0 0 12px rgba(255,30,30,.8);animation:beat 1s ease-in-out infinite}
+  @keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.25)}}
+  /* 4 now playing */
+  .np{left:5%;bottom:8%;width:56%;padding:4% 5%;display:flex;align-items:center;gap:5%}
+  .disc{flex:0 0 auto;width:52px;height:52px;border-radius:50%;border:2px dashed rgba(255,120,120,.8);
+    background:radial-gradient(circle,#3a0a12 0 30%,#16040a 31% 100%);animation:spin 4s linear infinite;position:relative}
+  .disc::after{content:"♠";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#ff5a6e;font-size:18px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .np .tt{font-size:clamp(11px,1.7vw,18px);color:#fff}
+  .np .bar{height:5px;border-radius:3px;background:rgba(255,120,120,.25);margin-top:8px;overflow:hidden}
+  .np .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff5a6e,#ffb3b9)}
+  /* 5 players remaining */
+  .pr{right:5%;top:16%;width:46%;padding:4% 5%;text-align:center}
+  .pr .big{font-size:clamp(22px,4vw,46px);color:#fff;text-shadow:0 0 20px rgba(255,30,30,.8);line-height:1.05}
+  .pr .seats{font-size:clamp(12px,1.8vw,19px);letter-spacing:.4em;color:#ff8080}
+  /* 6 promo rotator */
+  .pm{left:50%;top:50%;transform:translate(-50%,-50%);width:66%;padding:5% 6%;text-align:center}
+  .pm .txt{font-size:clamp(14px,2.4vw,27px);color:#fff;min-height:1.7em;transition:opacity .45s}
+  .pm .tag{font-size:clamp(10px,1.3vw,14px);letter-spacing:.3em;color:#ff8080}
+  /* 7 payouts */
+  .po{left:50%;top:50%;transform:translate(-50%,-50%);width:60%;padding:4% 6%}
+  .po h3{margin:0 0 8px;text-align:center;font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;letter-spacing:.3em;font-size:clamp(12px,1.8vw,19px);color:#ffb3b9}
+  .po .row{display:flex;justify-content:space-between;font-size:clamp(10px,1.5vw,16px);padding:3px 0;border-bottom:1px dashed rgba(255,120,120,.25);color:#f3dfe2}
+  .po .row b{color:#ff8080}
+  /* 8 status pill */
+  .pill{position:absolute;top:6%;left:5%;display:flex;align-items:center;gap:8px;padding:2.2% 4%;border-radius:999px;
+    border:1px solid rgba(255,55,55,.55);background:rgba(20,4,9,.85);font-size:clamp(10px,1.5vw,16px);color:#ffd9dd;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+  .dot{width:10px;height:10px;border-radius:50%;background:#53fc18;box-shadow:0 0 12px #53fc18;animation:beat 1.2s ease-in-out infinite}
+  /* 9 chat spotlight */
+  .sp{left:50%;top:50%;transform:translate(-50%,-50%);width:72%;padding:5% 6%;text-align:center}
+  .sp .q{font-size:clamp(15px,2.6vw,29px);color:#fff;line-height:1.6}
+  .sp .who{font-size:clamp(10px,1.4vw,15px);color:#ff8080;letter-spacing:.2em;margin-top:6px}
+  /* 10 big win */
+  .bw{left:50%;top:50%;transform:translate(-50%,-50%);width:70%;padding:4% 6%;text-align:center;border-color:rgba(255,150,150,.8)}
+  .bw .t{font-size:clamp(26px,5vw,58px);color:#ff5a6e;text-shadow:0 0 26px rgba(255,30,30,.9);letter-spacing:.1em;animation:beat 1s ease-in-out infinite;line-height:1.1}
+  .bw .amt{font-size:clamp(14px,2.2vw,25px);color:#fff;letter-spacing:.14em}
+  /* 11 wall clock */
+  .wc{right:5%;top:18%;width:44%;padding:4% 5%;text-align:center}
+  .wc .time{font-size:clamp(22px,4vw,46px);color:#fff;text-shadow:0 0 20px rgba(255,30,30,.8);line-height:1.1;letter-spacing:.06em}
+  .wc .date{font-size:clamp(10px,1.4vw,15px);color:#ff8080;letter-spacing:.24em}
+  /* 12 rules */
+  .ru{left:5%;top:14%;width:52%;padding:4% 5%}
+  .ru h3{margin:0 0 8px;font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;letter-spacing:.3em;font-size:clamp(12px,1.8vw,19px);color:#ffb3b9;text-align:center}
+  .ru li{font-size:clamp(10px,1.5vw,16px);color:#f3dfe2;margin:4px 0}
+  .ru li b{color:#ff8080}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>گالری ایده‌های تازه‌ی برند SAM POKER — دور v133</h1>
+  <p class="hint">طبق دستور تازه‌تان، از این دور به جای یک ایده، یک دسته ایده می‌سازم. هر مورد زیر یک ماکاپ زنده دارد (بعضی‌ها واقعاً حرکت/شمارش دارند). هیچ‌کدام داخل پکیج نیستند؛ هر کدام را پسندیدی فقط شماره‌اش را بگو تا با تست کامل بسازمش و وارد پکیج کنم. بقیه پیش‌نمایش‌های قبلی هم سر جایشان‌اند.</p>
+
+  <div class="grid">
+
+  <div class="idea"><h2><span class="no">۱</span>جدول صدرنشین‌ها (Leaderboard) روی صحنه‌های شروع/وقفه</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="suit" style="top:8%;left:5%;font-size:120px">♠</span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card lb bebas"><h3>TOP SUPPORTERS</h3>
+        <div class="row first"><span>۱ · ARIA</span><b>2,400,000 T</b></div>
+        <div class="row"><span>۲ · DARIUS</span><b>1,850,000 T</b></div>
+        <div class="row"><span>۳ · NILO</span><b>1,200,000 T</b></div>
+        <div class="row"><span>۴ · KAVEH</span><b>860,000 T</b></div>
+        <div class="row"><span>۵ · SARA</span><b>640,000 T</b></div>
+      </div></div>
+    <p class="cap">رندر جدول الان در کانفیگ هست ولی صفحه‌ی آماده‌اش فقط داخل صحنه‌ی CUSTOM است؛ این ایده آن را به <b>BRB و ENDING</b> هم می‌آورد تا حامی‌ها وقت استراحت دیده شوند.</p></div>
+
+  <div class="idea"><h2><span class="no">۲</span>شمارنده‌ی زنده‌ی جک‌پات</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn bl"></span><span class="suit" style="bottom:4%;right:6%;font-size:110px">♥</span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card jp"><div class="cap2 bebas">JACKPOT <span class="medal">♠</span></div><div class="num bebas" id="jpNum">250,000,000</div><div class="cap2 bebas">TOMAN</div></div></div>
+    <p class="cap">عدد هر ثانیه بالا می‌رود و چشم بیننده را روی جایزه نگه می‌دارد؛ روی صحنه‌های میزی یا BRB. (تنظیم <b>jackpot</b> در کانفیگ الان «رزرو» است — اگر انتخابش کنی واقعی و قابل تنظیم می‌شود.)</p></div>
+
+  <div class="idea"><h2><span class="no">۳</span>روبان «آخرین فالوئر/ساب»</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn br"></span><span class="suit" style="top:10%;left:6%;font-size:100px">♦</span><div class="wm">SAM<b>POKER</b></div>
+      <div style="position:absolute;top:34%;right:6%;font-size:clamp(13px,2vw,22px);color:#ffb3b9">🌶️ تازه‌ترین‌ها را اینجا می‌بینی…</div>
+      <div class="rf"><span class="heart">♥</span><span>NEW FOLLOWER — <b style="color:#fff">xXShadowXx</b></span><span class="heart">♥</span></div></div>
+    <p class="cap">هر فالو/ساب تازه با اسمش پایین صحنه می‌درخشد (قلبش می‌تپد). از سرور الرت‌ها تغذیه می‌شود و با ویجت فعلی هماهنگ است.</p></div>
+
+  <div class="idea"><h2><span class="no">۴</span>کارت «در حال پخش» موزیک</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="suit" style="top:6%;right:34%;font-size:90px">♣</span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card np"><div class="disc"></div><div style="flex:1"><div class="tt">Now Playing — Midnight Shuffle</div><div class="bar"><i id="npBar"></i></div></div></div></div>
+    <p class="cap">صفحه‌ی چرخان با خال ♠ + اسم ترک + نوار پیشرفت؛ جای خالی و یکدست با تم. موزیک پس‌زمینه‌ی STARTING/BRB الان بی‌اسم پخش می‌شود.</p></div>
+
+  <div class="idea"><h2><span class="no">۵</span>بازیکنان باقی‌مانده‌ی تورنمنت</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card pr"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">PLAYERS LEFT</div><div class="big bebas" id="plNum">47</div><div class="seats">●●●●●●●○○○</div><div class="lbl bebas" style="font-size:clamp(10px,1.4vw,15px)">PRIZE POOL 120M T</div></div></div>
+    <p class="cap">عدد بازیکن‌های مانده + جایزه‌ی کل، روی BRB وسط تورنمنت؛ هر بار که حذف می‌شوید دستی/خودکار کم می‌شود. هیجان «نزدیک پول» را زنده نگه می‌دارد.</p></div>
+
+  <div class="idea"><h2><span class="no">۶</span>بنر چرخان تبلیغ/کد تخفیف</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="suit" style="bottom:6%;left:5%;font-size:100px">♠</span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card pm"><div class="tag bebas">SAM POKER CLUB</div><div class="txt" id="pmTxt">کد تخفیف امشب: <b style="color:#ff5a6e">WEB2026</b></div><div class="tag bebas">JOIN THE CLUB ♠</div></div></div>
+    <p class="cap">هر چند ثانیه یک پیام تازه: کد تخفیف، آیدی تلگرام، «استریم بعدی جمعه ۲۱:۰۰». متن‌ها از تنظیمات ساده قابل عوض‌کردن می‌شوند.</p></div>
+
+  <div class="idea"><h2><span class="no">۷</span>جدول پرداخت‌های نهایی (روی ENDING)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card po"><h3>FINAL PAYOUTS</h3>
+        <div class="row"><span>🥇 1st — ARIA</span><b>48,000,000 T</b></div>
+        <div class="row"><span>۲ — DARIUS</span><b>30,000,000 T</b></div>
+        <div class="row"><span>۳ — NILO</span><b>19,200,000 T</b></div>
+        <div class="row"><span>۴ — KAVEH</span><b>12,000,000 T</b></div>
+      </div></div>
+    <p class="cap">صفحه‌ی پایان شفاف و حرفه‌ای: نفرات برتر و جایزه‌شان با مدال چیپ. اسکرین‌شات‌پذیر و مناسب انتشار بعد از استریم.</p></div>
+
+  <div class="idea"><h2><span class="no">۸</span>چراغ وضعیت زنده (OBS/اینترنت سالم)</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn br"></span><span class="suit" style="top:16%;left:8%;font-size:110px">♥</span><div class="wm">SAM<b>POKER</b></div>
+      <div class="pill"><span class="dot"></span><span><b>LIVE</b> — OBS سالم • اینترنت پایدار • ۶۰ فریم</span></div></div>
+    <p class="cap">یک قرص کوچک بالا-گوشه که به بیننده (و خودت) می‌گوید همه‌چیز سر جاست؛ اگر اتصال قطع شود قرمز می‌شود. آرامش‌بخش و حرفه‌ای.</p></div>
+
+  <div class="idea"><h2><span class="no">۹</span>هایلایت پیام چت (Spotlight)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn bl"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card sp"><div style="font-size:22px;color:#ff5a6e">❝</div><div class="q">امشب همه رو می‌بریم! این دست مال ماست 🔥</div><div class="who bebas">— KARBAR2 · HIGHLIGHTED</div></div></div>
+    <p class="cap">بهترین پیام چت روی BRB/بین دست‌ها بزرگ و سینمایی نمایش داده می‌شود؛ چت‌خوانی را تشویق می‌کند و بیننده‌های تازه را درگیر می‌کند.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۰</span>جشن «برد بزرگ» (BIG WIN)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card bw"><div class="t bebas">BIG WIN</div><div class="amt bebas" id="bwAmt">+0</div></div></div>
+    <p class="cap">وقتی پات بزرگ می‌گیری، یک جشن تمام‌صفحه‌ای برندمحور با شمارش مبلغ (مبالغش در کانفیگ هست: bigwin). جایگزین/مکمل الرت فعلی برای لحظه‌های طلایی.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۱</span>ساعت دیواری استریم</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><span class="suit" style="bottom:8%;left:6%;font-size:100px">♦</span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card wc"><div class="time bebas" id="wcTime">--:--:--</div><div class="date bebas" id="wcDate">SAM POKER</div></div></div>
+    <p class="cap">ساعت زنده با فونت Bebas کنار لوگو (الان در صفحه‌ها هست ولی مخفی است) — این نسخه بزرگ، خوانا و هماهنگ با تم؛ روی استارتینگ/وقفه.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۲</span>کارت قوانین بازی (روی BRB)</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ru"><h3>GAME RULES</h3><ul style="margin:0;padding-right:18px">
+        <li><b>No Limit Hold'em</b> — تورنمنت هفتگی</li>
+        <li>بلایندها هر <b>۱۵ دقیقه</b> بالا می‌رود</li>
+        <li>برای ورود بنویس: <b>!JOIN</b></li>
+        <li>استراحت کوتاه، بازی برمی‌گردد ♠</li></ul></div></div>
+    <p class="cap">وقفه خالی نمی‌ماند: قوانین و دستور ورود همیشه جلوی چشم تازه‌واردها؛ متن‌ها از تنظیمات ساده قابل ویرایش.</p></div>
+
+  </div>
+  <p class="hint" style="margin-top:26px">شماره‌ی هر ایده‌ای را که پسندیدی بگو (مثلاً «۲ و ۵») تا همان را کامل بسازم و داخل پکیج بگذارم. ایده‌های قبلی این‌ها هستند: نوار اجتماعی (ادغام‌شده ✓)، کارت الرت، نوار هدف، ماکاپ صفحات، کارت شمارش (ادغام‌شده به‌صورت صحنه‌ی جدا ✓).</p>
+</div>
+<script>
+(function(){try{
+  var fmt=function(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',');};
+  var jp=250000000, jpEl=document.getElementById('jpNum');
+  if(jpEl) setInterval(function(){ jp+=Math.floor(5000+Math.random()*45000); jpEl.textContent=fmt(jp); },1000);
+  var pmMsgs=['کد تخفیف امشب: <b style="color:#ff5a6e">WEB2026</b>','عضویت کلوب: <b style="color:#ff5a6e">t.me/SamPoker</b>','استریم بعدی — جمعه ۲۱:۰۰ ♠']; var pmI=0, pmEl=document.getElementById('pmTxt');
+  if(pmEl) setInterval(function(){ pmEl.style.opacity=0; setTimeout(function(){ pmI=(pmI+1)%pmMsgs.length; pmEl.innerHTML=pmMsgs[pmI]; pmEl.style.opacity=1; },450); },4000);
+  var pl=47, plEl=document.getElementById('plNum');
+  if(plEl) setInterval(function(){ if(pl>12 && Math.random()<0.35){ pl--; plEl.textContent=pl; } },5000);
+  var tEl=document.getElementById('wcTime'), dEl=document.getElementById('wcDate');
+  if(tEl){ var tick=function(){ var n=new Date(); var p=function(x){return (x<10?'0':'')+x;};
+    tEl.textContent=p(n.getHours())+':'+p(n.getMinutes())+':'+p(n.getSeconds());
+    if(dEl) dEl.textContent=n.toLocaleDateString('fa-IR'); }; tick(); setInterval(tick,1000); }
+  var npBar=document.getElementById('npBar'); var prog=0;
+  if(npBar) setInterval(function(){ prog=(prog+2)%100; npBar.style.width=prog+'%'; },120);
+  var bwEl=document.getElementById('bwAmt'); var bwTarget=250000000, bwCur=0;
+  if(bwEl){ var bwIv=setInterval(function(){ bwCur+=Math.ceil((bwTarget-bwCur)/14); if(bwCur>=bwTarget){bwCur=bwTarget; clearInterval(bwIv);} bwEl.textContent='+'+fmt(bwCur)+' T'; },90); }
+}catch(e){}})();
+</script>
+</body>
+</html>

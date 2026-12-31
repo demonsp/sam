@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAM POKER — پیش‌نمایش صحنهٔ بین میزها (v136)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0204;color:#f5e9ea;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:24px;margin:0 0 4px;color:#ffb3b9}
+  .hint{color:#d8b7bc;font-size:14px;margin:0 0 18px}
+  .stage{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid rgba(255,55,55,.5);
+    background:radial-gradient(120% 75% at 50% 0%,rgba(255,45,45,.15),rgba(0,0,0,0) 55%),linear-gradient(160deg,#1c0509,#070103 62%,#150309);
+    box-shadow:0 22px 60px rgba(0,0,0,.6);margin-bottom:16px}
+  .crn{position:absolute;width:130px;height:95px;opacity:.55;background:radial-gradient(ellipse 100% 100% at 0% 0%,rgba(255,120,120,.4) 0%,transparent 70%)}
+  .crn.tl{top:0;left:0}.crn.tr{top:0;right:0;transform:scaleX(-1)}.crn.bl{bottom:0;left:0;transform:scaleY(-1)}.crn.br{bottom:0;right:0;transform:scale(-1)}
+  .stack{position:absolute;left:7%;top:50%;transform:translateY(-50%);max-width:62%}
+  .kicker{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;font-size:clamp(11px,1.8vw,21px);letter-spacing:.45em;color:#ff5a5a}
+  .status{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;font-size:clamp(34px,6vw,84px);letter-spacing:.08em;line-height:.98;color:#fff;text-shadow:0 0 36px rgba(255,30,30,.55);margin:10px 0 12px}
+  .rule{width:62%;height:2px;background:linear-gradient(90deg,#ff3b4e,transparent);box-shadow:0 0 12px rgba(255,0,0,.7);margin-bottom:12px}
+  .sub{font-size:clamp(12px,1.7vw,20px);letter-spacing:.08em;color:#ffb3b9}
+  .btlights{margin-top:18px;padding:14px 20px 8px;border-radius:16px;border:1px solid rgba(255,55,55,.5);background:radial-gradient(130% 60% at 50% 0%,rgba(255,45,45,.14),rgba(0,0,0,0) 60%),linear-gradient(165deg,#21060b,#0b0204 55%,#190409);box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 50px rgba(0,0,0,.7)}
+  .btrow{display:flex;align-items:center;gap:14px;padding:8px 2px;border-bottom:1px dashed rgba(255,120,120,.22)}
+  .btrow:last-child{border-bottom:0}
+  .btdot{flex:0 0 auto;width:16px;height:16px;border-radius:50%;background:#555}
+  .btdot.live{background:#53fc18;box-shadow:0 0 16px #53fc18}
+  .btdot.searching{background:#ffb020;box-shadow:0 0 16px #ffb020;animation:pulse 1.1s ease-in-out infinite}
+  .btdot.closed{background:#ff3b4e;box-shadow:0 0 12px rgba(255,59,78,.6);opacity:.75}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.28)}}
+  .btname{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;font-size:clamp(13px,1.9vw,21px);letter-spacing:.22em;color:#fff;min-width:96px}
+  .btstate{font-size:clamp(11px,1.5vw,16px);letter-spacing:.14em;color:#ffb3b9;min-width:110px}
+  .bttitle{font-size:clamp(10px,1.4vw,15px);color:#d8b7bc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .logo{position:absolute;right:5%;top:50%;transform:translateY(-50%);width:17%;opacity:.92}
+  .steps{background:#1e0a10;border:1px solid #571824;border-radius:14px;padding:16px 20px;font-size:14.5px;color:#e8d5d9;margin-bottom:14px}
+  .steps b{color:#ffb3b9}
+  .steps code{direction:ltr;background:#0d0205;border:1px solid #571824;border-radius:6px;padding:1px 8px;color:#ffb3b9}
+  .note{font-size:13.5px;color:#d8b7bc;background:#150409;border:1px solid #571824;border-radius:12px;padding:13px 18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>صحنهٔ «بین میزها» — راه‌حل مشکل دیده‌شدن لانچر (v136)</h1>
+  <p class="hint">ماکاپ زنده‌ی صحنه‌ی تازه‌ی 🟡 01E BETWEEN TABLES — چراغ‌ها هر چند ثانیه عوض می‌شوند تا حالت‌های مختلف را ببینی. در پکیج واقعی این چراغ‌ها از بودونکننده‌ی میز (TABLE WATCH) و سرور الرت می‌آیند و خودکارند.</p>
+
+  <div class="stage">
+    <span class="crn tl"></span><span class="crn tr"></span><span class="crn bl"></span><span class="crn br"></span>
+    <div class="stack">
+      <div class="kicker">SAM POKER • BETWEEN TABLES</div>
+      <div class="status" id="btMsg">NEXT TABLE<br>OPENING</div>
+      <div class="rule"></div>
+      <div class="sub" id="btSub">LOBBY OPEN — PICK YOUR SEAT ♠ STAY IN THE WEB</div>
+      <div class="btlights">
+        <div class="btrow"><span class="btdot searching" id="btDot1"></span><span class="btname">TABLE 1</span><span class="btstate" id="btState1">SEARCHING</span><span class="bttitle" id="btTitle1"></span></div>
+        <div class="btrow"><span class="btdot searching" id="btDot2"></span><span class="btname">TABLE 2</span><span class="btstate" id="btState2">SEARCHING</span><span class="bttitle" id="btTitle2"></span></div>
+        <div class="btrow"><span class="btdot searching" id="btDot3"></span><span class="btname">TABLE 3</span><span class="btstate" id="btState3">SEARCHING</span><span class="bttitle" id="btTitle3"></span></div>
+        <div class="btrow"><span class="btdot closed" id="btDot4"></span><span class="btname">TABLE 4</span><span class="btstate" id="btState4">CLOSED</span><span class="bttitle" id="btTitle4"></span></div>
+      </div>
+    </div>
+    <div class="logo" style="text-align:center;font-family:Georgia,serif;font-weight:900;font-size:clamp(20px,3.4vw,44px);letter-spacing:.06em;color:#fff;text-shadow:0 0 24px rgba(255,30,30,.7)">SAM<b style="color:#ff3b4e">POKER</b><div style="font-size:.42em;color:#ff8080;font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.4em;margin-top:6px">♠ EST. WEB ♠</div></div>
+  </div>
+
+  <div class="steps">
+    <b>روش استفاده روی استریم:</b><br>
+    ۱) میز تمام شد ← تب گیم را ببند ← روی صحنه‌ی <b>01E BETWEEN TABLES</b> کات کن (لانچر دیگر دیده نمی‌شود) 🔴<br>
+    ۲) در لانچر میز بعدی را انتخاب و باز کن ← چراغ آن میز خودکار سبز می‌شود 🟢<br>
+    ۳) برگرد صحنه‌ی بازی و ادامه بده ♠<br>
+    <span style="color:#d8b7bc;font-size:13px">زنجیره‌ی فنی: TABLE WATCH وضعیت پنجره‌ها را هر لحظه می‌خواند ← سرور الرت روی <code>/table-status</code> سرو می‌کند ← چراغ‌های این صحنه هر ۲ ثانیه به‌روز می‌شوند. اگر واچر/سرور خاموش باشد، چراغ‌ها خاکستری می‌شوند و پیام انتظار نشان داده می‌شود (صفحه خراب نمی‌شود).</span>
+  </div>
+
+  <div class="note">این پیش‌نمایش دمو است (حالت <code>?demo=1</code>)؛ در پکیج واقعی همین صفحه‌ی بین میزها دقیقاً همین‌طوری با داده‌ی زنده کار می‌کند. صادقانه: اینجا ویندوز/OBS نیست، پس زنجیره‌ی زنده روی سیستم واقعی تست نشده — ولی صفحه با ?demo=1 کامل قابل تست است و اگر سرور در دسترس نباشد خودش graceful خراب می‌شود.</div>
+</div>
+<script>
+(function(){try{
+  var msg=document.getElementById('btMsg'),sub=document.getElementById('btSub');
+  var dots=[],states=[],titles=[];
+  for(var i=1;i<=4;i++){dots.push(document.getElementById('btDot'+i));states.push(document.getElementById('btState'+i));titles.push(document.getElementById('btTitle'+i));}
+  function lab(s){return s==='live'?'LIVE':(s==='searching'?'SEARCHING':'CLOSED');}
+  function render(st){var live=0;
+    for(var k=0;k<4;k++){var tt=st.tables[k];dots[k].className='btdot '+tt.state;states[k].textContent=lab(tt.state);titles[k].textContent=tt.title||'';if(tt.state==='live')live++;}
+    if(live>0){msg.innerHTML='BACK TO<br>THE TABLES';sub.textContent='TABLE LIVE — GOOD LUCK ♠';}
+    else if(st.lobby){msg.innerHTML='NEXT TABLE<br>OPENING';sub.textContent='LOBBY OPEN — PICK YOUR SEAT ♠ STAY IN THE WEB';}
+    else{msg.innerHTML='TABLES<br>CLOSED';sub.textContent='NO TABLES OPEN — SEE YOU AT THE NEXT GAME';}}
+  var seq=[
+    {lobby:true,tables:[{state:'searching'},{state:'searching'},{state:'searching'},{state:'searching'}]},
+    {lobby:true,tables:[{state:'live',title:'ClubGG · NLH 50/100'},{state:'searching'},{state:'searching'},{state:'closed'}]},
+    {lobby:true,tables:[{state:'live',title:'ClubGG · NLH 50/100'},{state:'live',title:'ClubGG · PLO 25/50'},{state:'searching'},{state:'closed'}]},
+    {lobby:false,tables:[{state:'live',title:'ClubGG · NLH 50/100'},{state:'live',title:'ClubGG · PLO 25/50'},{state:'live',title:'ClubGG · NLH 10/20'},{state:'closed'}]}];
+  var di=0;render(seq[0]);setInterval(function(){di=(di+1)%seq.length;render(seq[di]);},3500);
+}catch(e){}})();
+</script>
+</body>
+</html>

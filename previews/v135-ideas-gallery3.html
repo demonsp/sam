@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAM POKER — گالری ایده‌های تازهٔ ۳ (v135)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0204;color:#f5e9ea;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 18px 70px}
+  h1{font-size:25px;margin:0 0 4px;color:#ffb3b9}
+  .hint{color:#d8b7bc;font-size:14px;margin:0 0 8px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:18px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr}}
+  .idea{background:#150409;border:1px solid #571824;border-radius:16px;padding:16px}
+  .idea h2{font-size:17px;margin:0 0 10px;color:#ffb3b9}
+  .idea h2 .no{display:inline-block;background:#c81e35;color:#fff;border-radius:8px;padding:0 9px;margin-left:6px;font-size:14px}
+  .cap{font-size:13.5px;color:#d8b7bc;margin:10px 2px 0}
+  .cap b{color:#ffb3b9}
+  .st{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid rgba(255,55,55,.45);
+    background:radial-gradient(120% 75% at 50% 0%,rgba(255,45,45,.15),rgba(0,0,0,0) 55%),linear-gradient(160deg,#1c0509,#070103 62%,#150309)}
+  .crn{position:absolute;width:96px;height:70px;opacity:.55;pointer-events:none;background:radial-gradient(ellipse 100% 100% at 0% 0%,rgba(255,120,120,.4) 0%,transparent 70%)}
+  .crn.tl{top:0;left:0}.crn.tr{top:0;right:0;transform:scaleX(-1)}.crn.bl{bottom:0;left:0;transform:scaleY(-1)}.crn.br{bottom:0;right:0;transform:scale(-1)}
+  .suit{position:absolute;font-family:Georgia,serif;color:rgba(255,80,80,.06);line-height:1;pointer-events:none}
+  .wm{position:absolute;top:6%;right:5.5%;font-family:Georgia,'Times New Roman',serif;font-weight:900;font-size:clamp(15px,2.4vw,26px);letter-spacing:.07em;color:#fff;text-shadow:0 0 16px rgba(255,30,30,.65)}
+  .wm b{color:#ff3b4e}
+  .bebas{font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif}
+  .card{position:absolute;background:radial-gradient(130% 60% at 50% 0%,rgba(255,45,45,.16),rgba(0,0,0,0) 60%),linear-gradient(165deg,#21060b,#0b0204 55%,#190409);
+    border:1px solid rgba(255,55,55,.55);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.55),inset 0 0 44px rgba(0,0,0,.7)}
+  .lbl{letter-spacing:.3em;color:#ffb3b9;text-shadow:0 0 10px rgba(255,0,0,.6)}
+  .medal{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:2px dashed rgba(255,120,120,.85);color:#ff5a6e;font-size:15px;box-shadow:0 0 12px rgba(255,0,0,.45);vertical-align:middle}
+  @keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.15)}}
+  .row{display:flex;justify-content:space-between;font-size:clamp(10px,1.5vw,16px);padding:3px 2px;border-bottom:1px dashed rgba(255,120,120,.25);color:#f3dfe2}
+  .row b{color:#ff8080}
+  h3.ch{margin:0 0 8px;text-align:center;font-family:'Bebas Neue','Arial Narrow',Impact,sans-serif;letter-spacing:.3em;color:#ffb3b9;font-size:clamp(12px,1.8vw,19px)}
+  .big{color:#fff;text-shadow:0 0 20px rgba(255,30,30,.85);line-height:1.1}
+  /* 1 pot */
+  .pot{left:50%;top:50%;transform:translate(-50%,-50%);width:62%;padding:4% 6%;text-align:center}
+  .pot .amt{font-size:clamp(24px,4.2vw,48px)}
+  /* 2 break countdown */
+  .bc{right:5%;top:16%;width:48%;padding:4% 5%;text-align:center}
+  .bc .t{font-size:clamp(22px,3.8vw,44px)}
+  /* 3 recent winners */
+  .rw{left:50%;top:50%;transform:translate(-50%,-50%);width:66%;padding:4% 6%}
+  /* 4 MVP */
+  .mv{left:50%;top:50%;transform:translate(-50%,-50%);width:60%;padding:4% 6%;text-align:center}
+  .mv .star{font-size:clamp(22px,3.6vw,40px);animation:beat 1.2s ease-in-out infinite;display:inline-block}
+  .mv .who{font-size:clamp(18px,3vw,34px)}
+  /* 5 subs tonight */
+  .sb{right:5%;top:16%;width:46%;padding:4% 5%;text-align:center}
+  .sb .n{font-size:clamp(22px,4vw,46px)}
+  /* 6 hype meter */
+  .hy{left:50%;top:50%;transform:translate(-50%,-50%);width:68%;padding:4% 6%}
+  .hy .bar{height:16px;border-radius:8px;background:rgba(255,120,120,.2);overflow:hidden;margin-top:10px}
+  .hy .bar i{display:block;height:100%;width:20%;background:linear-gradient(90deg,#c81e35,#ff5a6e,#ffb3b9);transition:width .8s ease}
+  /* 7 hot table */
+  .ht{left:50%;top:50%;transform:translate(-50%,-50%);width:60%;padding:4% 6%;text-align:center}
+  .ht .fl{font-size:clamp(24px,4vw,44px);animation:beat 1s ease-in-out infinite;display:inline-block}
+  /* 8 next stream */
+  .nx{left:50%;top:50%;transform:translate(-50%,-50%);width:68%;padding:4% 6%;text-align:center}
+  .nx .cd{font-size:clamp(16px,2.6vw,30px);letter-spacing:.1em}
+  /* 9 sponsor */
+  .spo{left:50%;top:50%;transform:translate(-50%,-50%);width:62%;padding:6% 6%;text-align:center;border-style:dashed}
+  .spo .t{font-size:clamp(13px,2vw,22px);color:#ffb3b9;letter-spacing:.24em}
+  /* 10 commands */
+  .cm{left:50%;top:50%;transform:translate(-50%,-50%);width:66%;padding:4% 6%}
+  .cm .cmd{display:flex;justify-content:space-between;font-size:clamp(11px,1.6vw,17px);padding:3px 2px;border-bottom:1px dashed rgba(255,120,120,.25);color:#f3dfe2}
+  .cm .cmd b{color:#ff5a6e;font-family:Consolas,monospace;direction:ltr}
+  /* 11 tables status */
+  .ts{left:50%;top:50%;transform:translate(-50%,-50%);width:64%;padding:4% 6%}
+  .ts .dots{display:flex;justify-content:space-around;margin-top:8px;text-align:center;font-size:clamp(11px,1.6vw,17px);color:#f3dfe2}
+  .ts .d{width:16px;height:16px;border-radius:50%;background:#53fc18;box-shadow:0 0 14px #53fc18;margin:0 auto 5px}
+  .ts .d.bad{background:#ff3b4e;box-shadow:0 0 14px #ff3b4e}
+  /* 12 total paid */
+  .tp{left:50%;top:50%;transform:translate(-50%,-50%);width:64%;padding:4% 6%;text-align:center}
+  .tp .amt{font-size:clamp(22px,3.8vw,44px)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>گالری ایده‌های تازهٔ ۳ — دور v135</h1>
+  <p class="hint">دسته‌ی سوم ایده‌های نو (شماره‌گذاری از ۱). هیچ‌کدام داخل پکیج نیستند. انتخاب‌های بازِ گالری‌های قبلی هم سر جایشان‌اند: از گالری ۱ فقط شماره‌ی ۴ (کارت موزیک) ساخته و ادغام شد؛ بقیه‌ی شماره‌ها — از هر سه گالری — هنوز قابل انتخاب‌اند.</p>
+
+  <div class="grid">
+
+  <div class="idea"><h2><span class="no">۱</span>نمایش پات فعلی (Current Pot)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card pot"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">CURRENT POT <span class="medal">♠</span></div><div class="amt big bebas">202,500 CHIPS</div></div></div>
+    <p class="cap">تنظیم <b>pot</b> در کانفیگ هست ولی هیچ صفحه‌ای آن را نشان نمی‌دهد (در v135 صادقانه «رزرو» علامتش کردم). اگر انتخابش کنی، پات بزرگ و خوانا روی صحنه‌های میزی می‌آید و از همان تنظیم پر می‌شود.</p></div>
+
+  <div class="idea"><h2><span class="no">۲</span>شمارش تا استراحت بعدی</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn bl"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card bc"><div class="lbl bebas" style="font-size:clamp(10px,1.4vw,15px)">NEXT BREAK IN</div><div class="t big bebas" id="bcT">25:00</div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px)">☕ BREAK B — در راه است</div></div></div>
+    <p class="cap">«استراحت بعدی تا چند دقیقه دیگر» با تایمر زنده؛ بیننده می‌داند کی وقفه است و اسپانسر/حامی هم می‌داند کی دیده می‌شود. مدت از تنظیمات ساده.</p></div>
+
+  <div class="idea"><h2><span class="no">۳</span>آخرین برندگان (Recent Winners)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card rw"><h3 class="ch">RECENT WINNERS</h3>
+        <div class="row"><span>♠ ARIA</span><b>+2,400,000</b></div>
+        <div class="row"><span>♥ DARIUS</span><b>+1,150,000</b></div>
+        <div class="row"><span>♦ NILO</span><b>+860,000</b></div>
+      </div></div>
+    <p class="cap">سه برد اخیر همیشه در گوشه‌ی ENDING/BRB؛ حس «شانس همه‌جاست» و تبلیغ بردهای واقعی. از همان رویدادهای برد سرور الرت‌ها.</p></div>
+
+  <div class="idea"><h2><span class="no">۴</span>مدال MVP استریم (بازیکن شب)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn bl"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card mv"><span class="star">⭐</span><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">MVP OF THE NIGHT</div><div class="who big bebas">DARIUS</div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px)">3 WINS · +7.2M T</div></div></div>
+    <p class="cap">کارت افتخار بازیکن شب روی ENDING با آمارش؛ اسکرین‌شاتش را خودش استوری می‌کند (تبلیغ مجانی). اسم و آمار از تنظیمات/سرور.</p></div>
+
+  <div class="idea"><h2><span class="no">۵</span>ساب‌های امشب (Subs Tonight)</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card sb"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">SUBS TONIGHT 💜</div><div class="n big bebas" id="sbN">17</div></div></div>
+    <p class="cap">شمارنده‌ی ساب‌های امشب که با هر ساب تازه یکی بالا می‌رود؛ هدف کوچک و انگیزشی برای چت («۵ تا دیگه تا ۲۵»).</p></div>
+
+  <div class="idea"><h2><span class="no">۶</span>متر هایپ چت (Chat Hype Meter)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card hy"><h3 class="ch">CHAT HYPE 🔥</h3><div class="bar"><i id="hyBar"></i></div><div class="lbl bebas" style="font-size:clamp(10px,1.3vw,14px);text-align:center;margin-top:8px">سرعت پیام‌های چت</div></div></div>
+    <p class="cap">وقتی چت داغ می‌شود نوار پر می‌شود — خودِ بیننده‌ها با پیام‌دادن «هیپ» را بالا می‌برند. از نرخ پیام چت حساب می‌شود.</p></div>
+
+  <div class="idea"><h2><span class="no">۷</span>نشان «میز داغ» (Hot Table)</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ht"><span class="fl">🔥</span><div class="lbl bebas" style="font-size:clamp(11px,1.7vw,18px)">HOT TABLE — TABLE 1</div><div class="big bebas" style="font-size:clamp(18px,3vw,34px);margin-top:6px">پات‌ها داغ‌اند!</div></div></div>
+    <p class="cap">فعال‌ترین میز، شعله می‌گیرد و بیننده می‌داند هیجان کجاست (به گالری جدول میزها وصل می‌شود). انتخاب دستی/خودکار از تنظیمات.</p></div>
+
+  <div class="idea"><h2><span class="no">۸</span>کارت «استریم بعدی» با شمارش معکوس</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card nx"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">NEXT STREAM — FRIDAY 21:00</div><div class="cd big bebas" id="nxT">…</div></div></div>
+    <p class="cap">روی ENDING: «استریم بعدی جمعه ۲۱:۰۰» با شمارش زنده تا آن لحظه (تنظیم schedule در کانفیگ از قبل هست). بیننده برمی‌گردد.</p></div>
+
+  <div class="idea"><h2><span class="no">۹</span>جایگاه حامی/اسپانسر (Sponsor Slot)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn bl"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card spo"><div class="t bebas">♠ YOUR SPONSOR HERE ♠</div><div style="font-size:clamp(10px,1.4vw,15px);color:#d8b7bc;margin-top:6px">جای لوگوی حامی استریم تو</div></div></div>
+    <p class="cap">قاب خالی برندمحور برای لوگوی اسپانسر (تصویرش از پوشه‌ی assets می‌آید) روی STARTING/BRB. اگر اسپانسر نداشتی، خودش مخفی می‌شود.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۰</span>کارت دستورات چت (!JOIN و …)</h2>
+    <div class="st"><span class="crn tr"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card cm"><h3 class="ch">CHAT COMMANDS</h3>
+        <div class="cmd"><span>ورود به بازی</span><b>!JOIN</b></div>
+        <div class="cmd"><span>شرط روی دست</span><b>!BET</b></div>
+        <div class="cmd"><span>قوانین</span><b>!RULES</b></div>
+        <div class="cmd"><span>لینک کلوب</span><b>!CLUB</b></div>
+      </div></div>
+    <p class="cap">دستورهای چت همیشه جلوی چشم روی BRB؛ تازه‌وارد سریع یاد می‌گیرد چطور وارد شود. متن‌ها از تنظیمات ساده قابل ویرایش.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۱</span>وضعیت اتصال میزها (چراغ‌های میز)</h2>
+    <div class="st"><span class="crn tl"></span><span class="crn tr"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card ts"><h3 class="ch">TABLES STATUS</h3><div class="dots">
+        <div><div class="d"></div>T1</div><div><div class="d"></div>T2</div><div><div class="d bad"></div>T3</div><div><div class="d"></div>T4</div>
+      </div><div style="text-align:center;font-size:clamp(10px,1.4vw,15px);color:#d8b7bc;margin-top:8px">سبز = وصل · قرمز = قطع (T3 را دارم درست می‌کنم!)</div></div></div>
+    <p class="cap">چهار چراغ وضعیت میزها روی صحنه (از TABLE-ASSIGN-RESULT)؛ بیننده هم می‌فهمد چرا میزی نیست، خودت هم سریع متوجه می‌شوی. نسخه‌ی تصویری دیاگنوز.</p></div>
+
+  <div class="idea"><h2><span class="no">۱۲</span>مجموع پرداختی‌های امشب (Total Paid)</h2>
+    <div class="st"><span class="crn bl"></span><span class="crn br"></span><div class="wm">SAM<b>POKER</b></div>
+      <div class="card tp"><div class="lbl bebas" style="font-size:clamp(10px,1.5vw,16px)">PAID OUT TONIGHT 💰</div><div class="amt big bebas" id="tpAmt">0</div></div></div>
+    <p class="cap">روی ENDING: مجموع جایزه‌های پرداختی امشب با شمارش بالا رونده؛ جمع‌بندی حرفه‌ای شب و مدرک شفافیت پرداخت‌ها.</p></div>
+
+  </div>
+  <p class="hint" style="margin-top:26px">شماره‌ی هر ایده‌ای را که پسندیدی بگو تا کامل بسازمش و داخل پکیج بگذارم. انتخاب‌های گالری‌های قبلی (۱ و ۲) هم هنوز بازند — فقط بگو از کدام گالری کدام شماره.</p>
+</div>
+<script>
+(function(){try{
+  var fmt=function(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',');};
+  var bcS=25*60, bcEl=document.getElementById('bcT');
+  if(bcEl) setInterval(function(){ if(bcS>0)bcS--; var m=Math.floor(bcS/60),s=bcS%60; bcEl.textContent=(m<10?'0':'')+m+':'+(s<10?'0':'')+s; },1000);
+  var sb=17, sbEl=document.getElementById('sbN');
+  if(sbEl) setInterval(function(){ if(Math.random()<0.4){ sb++; sbEl.textContent=sb; } },4000);
+  var hy=20, hyEl=document.getElementById('hyBar');
+  if(hyEl) setInterval(function(){ hy=Math.max(8,Math.min(100,hy+Math.floor(Math.random()*31)-14)); hyEl.style.width=hy+'%'; },900);
+  var tp=0, tpT=184500000, tpEl=document.getElementById('tpAmt');
+  if(tpEl){ var iv=setInterval(function(){ tp+=Math.ceil((tpT-tp)/16); if(tp>=tpT){tp=tpT;clearInterval(iv);} tpEl.textContent=fmt(tp)+' T'; },110); }
+  var nxEl=document.getElementById('nxT');
+  if(nxEl){ var tick=function(){ var n=new Date(), t=new Date(n); t.setHours(21,0,0,0);
+    var add=(5-n.getDay()+7)%7; t.setDate(n.getDate()+add); if(t<=n) t.setDate(t.getDate()+7);
+    var diff=Math.floor((t-n)/1000), dd=Math.floor(diff/86400), hh=Math.floor(diff%86400/3600), mm=Math.floor(diff%3600/60), ss=diff%60;
+    nxEl.textContent=dd+' روز · '+hh+' ساعت · '+(mm<10?'0':'')+mm+':'+(ss<10?'0':'')+ss; }; tick(); setInterval(tick,1000); }
+}catch(e){}})();
+</script>
+</body>
+</html>
