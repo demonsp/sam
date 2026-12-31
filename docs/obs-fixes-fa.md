@@ -664,3 +664,12 @@
 - توضیح کاربر: پنجره‌ی نگهبان باید در طول استریم باز بماند (Minimize مجاز است) چون بایند زنده‌ی میزها با ‎SetCurrentScene‎/‎SetSceneItemTransform‎ از همین مسیر انجام می‌شود؛ با بستنش فقط assign ابتدای اجرا کار می‌کند.
 
 تست v105: صفر مورد ‎WebSockets.ArraySegment‎ در کل درخت PS، دو مورد ‎System.ArraySegment[byte]‎، هر دو اسمبلی لود می‌شوند، هر ۴ نقطه‌ی لاگ پرسر‌وصدا throttled، اسپک برابر v104 به‌جز نام پوشه، بالانس PS صفر — PASS.
+## v106 — از روی TABLE-ASSIGN-RESULT کاربر: transplant آلوده + ini کالکشن فعال
+
+کاربر فایل نتیجه‌ی assign واقعی روی ویندوزش را فرستاد (اجرا ساعت 11:35 با v104). سالم‌ها: ‎Layout check: OK‎ در همه‌ی فایل‌ها، اشتراک لینک چت ۱۵ سورس، repoint مسیرها ۲۸+۲۸، hardening. مشکلات:
+
+- **اتصال‌های اشتباهِ حفظ‌شده:** ‏`Table 1 slot: bound to 'Arena | ... - Opera:Chrome_WidgetWin_1:opera.exe'`‎ و Table 2 به ‎VMP_b3095_GameProcess.exe‎ — درحالی‌که همزمان ‎ClubGG processes: 0‎ بود. سازوکار: enumeration درست با ‎$pids‎ کلاب‌جی‌جی فیلتر می‌شود (۰ پنجره)، ولی rebuild از pristine تابع transplant در خط ~478 مقدار ‎settings.window‎ فایل زنده را بی‌شرط کپی می‌کرد؛ مقادیر آلوده‌ی قدیمی برای همیشه می‌ماندند و خط گزارش اسلات فقط مقدار نهایی را می‌خواند. اصلاح v106: transplant پنجره فقط اگر ‎*ClubGG*‎ باشد؛ وگرنه پاک و در گزارش ‎Cleared stale non-ClubGG...‎ ثبت می‌شود (یک بار، سراسری). نگهبان از قبل درست فیلتر می‌کرد (پیدهای ClubGG، بدون پروسس برمی‌گردد) — دست نخورد.
+- **کالکشن فعال:** بالای گزارش ‎Active collection: twitch‎ (خوانده‌شده با جست‌وجوی ‎SceneCollection‎ در basic.ini/basic\basic.ini/global.ini) ولی پایینش ‎no ini candidate contained/needed‎. علت: writebackهای v83 (فقط ‎obs-studio\basic.ini‎) و v86 (basic.iniها + پروفایل‌ها) فایل ‎global.ini‎ را نداشتند — روی OBS کاربر اسم کالکشن آنجاست. اصلاح: ‎global.ini‎ به کاندیدها اضافه و هر دو کلید ‎SceneCollection/CurrentSceneCollection‎ خوانده/نوشته می‌شوند؛ پیام نهایی هم صادقانه شد.
+- **صداقت گزارش:** تیتر ‎(v70)‎ به نسخه‌ی جاری؛ هشدار تکراری دوم فقط وقتی پروسس هست ولی پنجره نیست؛ خط ‎NOTE: no ClubGG tables were open...‎ قبل از RESULT؛ RESULT دیگر وقتی میزی نیست «OK» نمی‌گوید (با پاک‌سازی جدید، $anyAssigned هم درست می‌شود).
+
+تست v106: اسپک برابر v105 به‌جز نام پوشه، فیلتر ‎ClubGG‎ در transplant، درج ‎global.ini‎ و ‎CurrentSceneCollection‎ در writeback، تیتر (v106)، NOTE صداقت — PASS.
